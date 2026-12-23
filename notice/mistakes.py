@@ -12,6 +12,11 @@ TO_RADIANS = {"radians", "deg2rad"}
 TO_DEGREES = {"degrees", "rad2deg"}
 BOUNDARIES = {ast.Lt: "<=", ast.LtE: "<", ast.Gt: ">=", ast.GtE: ">"}
 ARRAYS = {"np", "numpy", "scipy", "math", "stats", "xp", "jnp"}
+LIMITS = {"maximum", "minimum", "fmax", "fmin", "max", "min"}
+SIZES = {"abs", "fabs", "absolute"}
+# Numbers that turn one unit into another, besides powers of ten.
+UNITS = {12, 24, 60, 365, 1440, 3600, 8760, 86400, 3.6, 0.0864}
+TABLE = 8  # more numbers than this in one list are data, and count as one place
 
 
 @dataclass(frozen=True)
@@ -36,6 +41,7 @@ def find(source, path):
     for line in source.encode().splitlines(keepends=True):
         starts.append(starts[-1] + len(line))
     data = source.encode()
+    in_tables = _table_entries(tree, parents)
     found = []
 
     def text(node):
@@ -68,7 +74,7 @@ def find(source, path):
                     "boundary", "the edge case falls on the other side")
         elif isinstance(node, ast.Slice) and node.step is None:
             _slices(node, text, add)
-        elif isinstance(node, ast.Constant) and isinstance(node.value, float) and node.value:
+        elif isinstance(node, ast.Constant) and isinstance(node.value, float) and node.value and node not in in_tables:
             add(node, _slipped(text(node)), "decimal point", "a decimal point is in the wrong place")
     return found
 
@@ -80,6 +86,19 @@ def _in_annotation(node, parents):
             return True
         node = parent
     return False
+
+
+def _table_entries(tree, parents):
+    """The numbers in long lists of numbers, apart from the middle one of each list."""
+    lists = (ast.List, ast.Tuple, ast.Dict, ast.Set)
+    entries = set()
+    for table in ast.walk(tree):
+        if isinstance(table, lists) and not isinstance(parents.get(table), lists):
+            numbers = [node for node in ast.walk(table) if isinstance(node, ast.Constant) and isinstance(node.value, float)]
+            if len(numbers) > TABLE:
+                numbers.sort(key=lambda node: (node.lineno, node.col_offset))
+                entries.update(numbers[:len(numbers) // 2] + numbers[len(numbers) // 2 + 1:])
+    return entries
 
 
 def _hides_sign(parent):
@@ -118,6 +137,16 @@ def _calls(node, text, add):
         add(node, _whole(node.args[0], text), "angle", "degrees and radians are mixed up")
     if name == "sqrt" and len(node.args) == 1:
         add(node, _whole(node.args[0], text), "power", "a square root is left out")
+    if name in SIZES and len(node.args) == 1 and (numeric or owner is None):
+        add(node, _whole(node.args[0], text), "sign", "a minus sign is no longer taken off")
+    if name in LIMITS and numeric and len(node.args) == 2:
+        free = [argument for argument in node.args if not _is_number(argument)]
+        if len(free) == 1:
+            add(node, _whole(free[0], text), "limit", "a limit is left out")
+    if name == "clip" and node.args and owner in ARRAYS:
+        add(node, _whole(node.args[0], text), "limit", "a limit is left out")
+    elif name == "clip" and isinstance(node.func, ast.Attribute):
+        add(node, _whole(node.func.value, text), "limit", "a limit is left out")
     if name == "range" and node.args and not node.keywords:
         end = node.args[0] if len(node.args) == 1 else node.args[1]
         add(end, f"{_whole(end, text)} - 1", "off by one", "the last step of a loop is skipped")
@@ -136,6 +165,10 @@ def _arithmetic(node, text, add, sign_hidden):
     if isinstance(node.op, ast.Sub):
         if not sign_hidden:
             add(node, f"({right} - {left})", "sign", "a difference is taken the wrong way round")
+    elif isinstance(node.op, ast.Add):
+        if any(map(_is_calculated, (node.left, node.right))):
+            sum_after = isinstance(node.right, ast.BinOp) and isinstance(node.right.op, (ast.Add, ast.Sub))
+            add(node, f"{text(node.left)} - {right if sum_after else text(node.right)}", "sign", "a plus became a minus")
     elif isinstance(node.op, ast.Pow) and right == "2":
         add(node, left, "power", "a square is left out")
     elif isinstance(node.op, (ast.Mult, ast.Div)):
@@ -146,6 +179,29 @@ def _arithmetic(node, text, add, sign_hidden):
                     return
         if isinstance(node.op, ast.Div):
             add(node, f"({left} * {right})", "conversion", "multiplies where it should divide")
+        elif any(map(_is_unit, (node.left, node.right))):
+            first, second = (right, left) if _is_unit(node.left) else (left, right)
+            add(node, f"({first} / {second})", "conversion", "divides where it should multiply")
+
+
+def _is_number(node):
+    if isinstance(node, ast.UnaryOp):
+        node = node.operand
+    return isinstance(node, ast.Constant) and isinstance(node.value, (int, float))
+
+
+def _is_calculated(node):
+    """True for a decimal number, or for something multiplied, divided or raised to a power."""
+    return isinstance(node, ast.Constant) and isinstance(node.value, float) or (
+        isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Mult, ast.Div, ast.Pow)))
+
+
+def _is_unit(node):
+    """True for a number that changes the unit, such as 1000 or 3600."""
+    if not isinstance(node, ast.Constant) or not isinstance(node.value, (int, float)) or node.value <= 0:
+        return False
+    digits = Decimal(str(node.value)).normalize().as_tuple().digits
+    return node.value in UNITS or digits == (1,) and node.value != 1
 
 
 def _whole(node, text):

@@ -143,6 +143,14 @@ class Mistakes(unittest.TestCase):
             "y = x > 1e-6": "y = x > 0.00001",
             "def f(x, k=0.05): pass": "def f(x, k=0.5): pass",
             "y = np.nanmean(x)": "y = np.mean(x)",
+            "y = x * 1000": "y = (x / 1000)",
+            "y = 3600 * (a + b)": "y = ((a + b) / 3600)",
+            "y = 0.6 + 0.3 * x": "y = 0.6 - 0.3 * x",
+            "y = np.maximum(x, 0)": "y = x",
+            "y = max(0, a - b)": "y = (a - b)",
+            "y = np.clip(x, -1, 1)": "y = x",
+            "y = x.clip(lower=0)": "y = x",
+            "y = np.abs(x)": "y = x",
         }.items():
             self.assertIn(expected, planted(line), line)
 
@@ -153,7 +161,15 @@ class Mistakes(unittest.TestCase):
 
     def test_skips_harmless_sign_changes(self):
         self.assertNotIn("y = (b - a) ** 2", planted("y = (a - b) ** 2"))
-        self.assertEqual(planted("y = abs(a - b)"), [])
+        self.assertNotIn("y = abs((b - a))", planted("y = abs(a - b)"))
+
+    def test_leaves_sums_that_may_be_text_or_counting(self):
+        self.assertEqual(planted("y = name + suffix"), [])
+        self.assertEqual(planted("y = i + 1"), [])
+
+    def test_a_table_of_numbers_is_one_place(self):
+        self.assertEqual(len(planted(f"y = {[[0.5, -1.5], [2.5, 3.5]]}")), 4)
+        self.assertEqual(len(planted(f"y = np.array({[[0.5, -1.5, 2.5]] * 20})")), 1)
 
     def test_leaves_text_and_types_alone(self):
         self.assertEqual(planted("y = '%s' % x"), [])

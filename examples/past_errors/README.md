@@ -14,3 +14,9 @@ The question: do real errors sit where this tool says a mistake would not be not
 6. Compare how often the tests failed to notice.
 
 The cases are in `cases.json`. Run them with `python run.py path/to/pvlib-python`.
+
+## What changed after the first two cases
+
+The first two cases showed that the tool could not make the mistakes that people had really made there: a multiplication that should have been a division, and a limit in the wrong place. So it learned both of those, along with a lost absolute value and a plus that becomes a minus. It also learned to count a long table of numbers as one place, because one table of coefficients had taken up nearly all the random places.
+
+Then every case was run again from the start. That makes this a first look and not a fair trial. In a fair trial the tool would be fixed before anyone had read the errors.
