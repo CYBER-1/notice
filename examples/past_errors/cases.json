@@ -1,0 +1,18 @@
+[
+ {"fix": "01a23e31", "number": 1239, "error": "perez: the horizon part of the sky was kept from going below zero"},
+ {"fix": "5b0b15ae", "number": 1216, "error": "calcparams_cec: ignored the values passed in and used its defaults"},
+ {"fix": "8fe6a43b", "number": 1242, "error": "detect_clearsky: slope was right only for data taken every minute"},
+ {"fix": "0fd5c43a", "number": 1273, "error": "singleaxis: wrong angle when the sun is behind the panel"},
+ {"fix": "79454c4c", "number": 1349, "error": "spectrl2: negative light when the sun is behind the panel"},
+ {"fix": "40e9e978", "number": 1733, "error": "max_power_point: ignored two of the values passed in"},
+ {"fix": "3c7b5dae", "number": 1969, "error": "Solcast water vapour: millimetres to centimetres by multiplying, not dividing"},
+ {"fix": "ec6fd33e", "number": 2019, "error": "sapm: wrong coefficient in the equation for one current"},
+ {"fix": "943fcbe9", "number": 2249, "error": "julian_day_dt: ten days out before the year 1582"},
+ {"fix": "b50b56f6", "number": 2322, "error": "fit_desoto_sandia: lost minus sign in a temperature coefficient"},
+ {"fix": "2ca40aa3", "number": 2359, "error": "infinite_sheds: result of a check was thrown away, so light reached the ground after sunset"},
+ {"fix": "41d6022c", "number": 2550, "error": "detect_clearsky: used the wrong window length"},
+ {"fix": "3ad5a9e5", "number": 2712, "error": "latlon_to_xy: the scale for latitude was used for longitude too"},
+ {"fix": "d559e2ac", "number": 2725, "error": "ERA5 rain: metres to centimetres by dividing, not multiplying"},
+ {"fix": "2f264065", "number": 2745, "error": "fuentes: cut off the decimals when the input was whole numbers"},
+ {"fix": "62cb7b2c", "number": 2978, "error": "haurwitz: cut off the decimals when the input was whole numbers"}
+]
