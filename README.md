@@ -93,6 +93,8 @@ This runs nothing. It lists the calculated numbers that the tests expect and say
 
 `examples/past_errors` is a check on 16 wrong answers that were found and corrected in pvlib, a well-tested package for solar power. It is less flattering. The tool would have marked 5 of the 16. In 4 the tests had the wrong answer written down as the right one, and in 7 no test had tried the input that went wrong. That is why `notice.sources` exists.
 
+`examples/reports` has the reports on all five packages as text: pyet before and after the corrections, HydroErr, windpowerlib, and 200 places each in pingouin and pvlib.
+
 ## Checking the tool itself
 
 ```
