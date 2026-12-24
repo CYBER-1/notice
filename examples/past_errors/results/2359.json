@@ -1,0 +1,345 @@
+{
+ "possible": 3716,
+ "tests": 1422,
+ "planted": 21,
+ "noticed": 15,
+ "wrong_answers": 1,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 90,
+    "start": 3177,
+    "end": 3202,
+    "before": "solar_zenith > max_zenith",
+    "after": "solar_zenith >= max_zenith",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 319,
+    "start": 11983,
+    "end": 12002,
+    "before": "1 + 1/u * (p1 - p0)",
+    "after": "1 - 1/u * (p1 - p0)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 172,
+    "start": 5831,
+    "end": 5880,
+    "before": "sind(surface_tilt) * tan_phi + cosd(surface_tilt)",
+    "after": "sind(surface_tilt) * tan_phi - cosd(surface_tilt)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 38,
+    "start": 1137,
+    "end": 1172,
+    "before": "f_gnd_beam*(1 - df) + df*vf_gnd_sky",
+    "after": "f_gnd_beam*(1 - df) - df*vf_gnd_sky",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 35,
+    "start": 1050,
+    "end": 1081,
+    "before": "solar_azimuth - surface_azimuth",
+    "after": "(surface_azimuth - solar_azimuth)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": false,
+   "tests": 18,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 89,
+    "start": 3105,
+    "end": 3162,
+    "before": "np.abs(cosd(surface_tilt) + sind(surface_tilt) * tan_phi)",
+    "after": "(cosd(surface_tilt) + sind(surface_tilt) * tan_phi)",
+    "kind": "sign",
+    "meaning": "a minus sign is no longer taken off"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 140,
+    "start": 5285,
+    "end": 5301,
+    "before": "gcr * pitch / 2.",
+    "after": "(gcr * pitch)",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 315,
+    "start": 11801,
+    "end": 11807,
+    "before": "1 - x1",
+    "after": "(x1 - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 350,
+    "start": 12995,
+    "end": 13000,
+    "before": "1/gcr",
+    "after": "(1 * gcr)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 317,
+    "start": 11882,
+    "end": 11886,
+    "before": "1e-6",
+    "after": "0.00001",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 390,
+    "start": 14479,
+    "end": 14482,
+    "before": "1/u",
+    "after": "(1 * u)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 390,
+    "start": 14470,
+    "end": 14473,
+    "before": "0.5",
+    "after": "5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 368,
+    "start": 14081,
+    "end": 14088,
+    "before": "1 - f_x",
+    "after": "(f_x - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 5,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 586,
+    "start": 22945,
+    "end": 22956,
+    "before": "180. - tilt",
+    "after": "(tilt - 180.)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 5,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 344,
+    "start": 12867,
+    "end": 12893,
+    "before": "np.clip(dhi / ghi, 0., 1.)",
+    "after": "(dhi / ghi)",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": false,
+   "tests": 5,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 118,
+    "start": 3792,
+    "end": 3794,
+    "before": "1.",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 5,
+   "change": {
+    "test": "pvlib/tests/bifacial/test_infinite_sheds.py::test_get_irradiance_limiting_gcr",
+    "function": "get_irradiance (poa_front_ground_diffuse)",
+    "before": 499.1801966882482,
+    "after": 499.1577334645615,
+    "size": 4.500023004867443e-05
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/infinite_sheds.py",
+    "line": 173,
+    "start": 5896,
+    "end": 5898,
+    "before": "1.",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 314,
+    "start": 11752,
+    "end": 11758,
+    "before": "1 - x0",
+    "after": "(x0 - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 317,
+    "start": 11878,
+    "end": 11886,
+    "before": "u < 1e-6",
+    "after": "u <= 1e-6",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 279,
+    "start": 10470,
+    "end": 10473,
+    "before": "0.5",
+    "after": "5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/bifacial/utils.py",
+    "line": 350,
+    "start": 12995,
+    "end": 13025,
+    "before": "1/gcr * cosd(surface_tilt) + x",
+    "after": "1/gcr * cosd(surface_tilt) - x",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "2ca40aa3",
+ "number": 2359,
+ "error": "infinite_sheds: result of a check was thrown away, so light reached the ground after sunset",
+ "wrong_lines": {
+  "pvlib/bifacial/infinite_sheds.py": [
+   263,
+   264,
+   375
+  ],
+  "pvlib/bifacial/utils.py": [
+   90
+  ]
+ },
+ "already_failing": []
+}

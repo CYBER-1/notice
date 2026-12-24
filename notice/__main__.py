@@ -1,4 +1,7 @@
-"""python -m notice path/to/project package_name"""
+"""python -m notice path/to/project package_name
+
+To see which expected answers name a source, use python -m notice.sources path/to/project
+"""
 
 import argparse
 import sys

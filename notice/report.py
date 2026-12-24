@@ -53,7 +53,7 @@ def _summary(report):
     if unchanged:
         second += f" The other {len(unchanged)} changed no answer that a test was given."
     third = f"The code has {_count(report.possible, 'place')} for mistakes like these in lines that the tests run"
-    third += f", and {len(report.unreached)} more in lines that no test runs." if report.unreached else "."
+    third += f", and {len(report.unreached):,} more in lines that no test runs." if report.unreached else "."
     return first, second, third
 
 
@@ -91,4 +91,4 @@ def _number(value):
 
 
 def _count(number, noun):
-    return f"{number} {noun}{'' if number == 1 else 's'}"
+    return f"{number:,} {noun}{'' if number == 1 else 's'}"

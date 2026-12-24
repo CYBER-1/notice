@@ -1,0 +1,350 @@
+{
+ "possible": 3594,
+ "tests": 1323,
+ "planted": 22,
+ "noticed": 20,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2270,
+    "start": 83155,
+    "end": 83196,
+    "before": "1 + module['Aisc']*(temp_cell - temp_ref)",
+    "after": "1 - module['Aisc']*(temp_cell - temp_ref)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2270,
+    "start": 83175,
+    "end": 83195,
+    "before": "temp_cell - temp_ref",
+    "after": "(temp_ref - temp_cell)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2258,
+    "start": 82734,
+    "end": 82754,
+    "before": "(delta * logEe) ** 2",
+    "after": "(delta * logEe)",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2233,
+    "start": 81896,
+    "end": 81939,
+    "before": "module['N'] * kb * (temp_cell + 273.15) / q",
+    "after": "((module['N'] * kb * (temp_cell + 273.15)) * q)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2852,
+    "start": 104947,
+    "end": 104952,
+    "before": "0.001",
+    "after": "0.01",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 18,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1655,
+    "start": 61544,
+    "end": 61550,
+    "before": "273.15",
+    "after": "2731.5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1940,
+    "start": 71102,
+    "end": 71105,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 132,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2237,
+    "start": 82015,
+    "end": 82021,
+    "before": "np.log",
+    "after": "np.log10",
+    "kind": "logarithm",
+    "meaning": "log10 is used in place of log"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1805,
+    "start": 66883,
+    "end": 66886,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 30,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1669,
+    "start": 62142,
+    "end": 62161,
+    "before": "E_g / (k*(Tcell_K))",
+    "after": "(E_g * (k*(Tcell_K)))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1933,
+    "start": 70824,
+    "end": 70856,
+    "before": "effective_irradiance / irrad_ref",
+    "after": "(effective_irradiance * irrad_ref)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 132,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2265,
+    "start": 82958,
+    "end": 82978,
+    "before": "temp_cell - temp_ref",
+    "after": "(temp_ref - temp_cell)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2853,
+    "start": 104991,
+    "end": 105011,
+    "before": "temp_cell - temp_ref",
+    "after": "(temp_ref - temp_cell)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 18,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1669,
+    "start": 62118,
+    "end": 62138,
+    "before": "EgRef / (k*(Tref_K))",
+    "after": "(EgRef * (k*(Tref_K)))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2264,
+    "start": 82919,
+    "end": 82924,
+    "before": "Ee**2",
+    "after": "Ee",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2905,
+    "start": 106459,
+    "end": 106468,
+    "before": "param/100",
+    "after": "(param * 100)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1698,
+    "start": 63238,
+    "end": 63247,
+    "before": "0.0002677",
+    "after": "0.002677",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2905,
+    "start": 106455,
+    "end": 106468,
+    "before": "1 - param/100",
+    "after": "((param/100) - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": false,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1658,
+    "start": 61615,
+    "end": 61631,
+    "before": "Tcell_K - Tref_K",
+    "after": "(Tref_K - Tcell_K)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1485,
+    "start": 55816,
+    "end": 55825,
+    "before": "0.0002677",
+    "after": "0.002677",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1323,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1944,
+    "start": 71228,
+    "end": 71237,
+    "before": "-R_sh_exp",
+    "after": "R_sh_exp",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 132,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2253,
+    "start": 82551,
+    "end": 82571,
+    "before": "temp_cell - temp_ref",
+    "after": "(temp_ref - temp_cell)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 62,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "ec6fd33e",
+ "number": 2019,
+ "error": "sapm: wrong coefficient in the equation for one current",
+ "wrong_lines": {
+  "pvlib/pvsystem.py": [
+   2267,
+   2270
+  ]
+ },
+ "already_failing": []
+}

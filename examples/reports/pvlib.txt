@@ -1,0 +1,120 @@
+200 mistakes went into the code, one at a time. The tests noticed 157.
+7 times, a test was given a wrong answer and passed. The other 36 changed no answer that a test was given.
+The code has 4,106 places for mistakes like these in lines that the tests run, and 67 more in lines that no test runs.
+
+WRONG ANSWERS THAT PASSED
+
+pvlib/ivtools/utils.py:563  log10 is used in place of log
+    w = logx - np.log(logx)  # initial guess, w = log(x) - log(log(x))
+    np.log  became  np.log10
+    i_from_v gave 4.44e-14, not -3.43e-13. test_i_from_v_from_i[fixture_v_from_i10] passed.
+    A test that checks this number to within 10% would notice.
+
+pvlib/irradiance.py:3669  a decimal point is in the wrong place
+    [0.828750, 0.868090, 0.834920, 0.905510, 0.871530],
+    0.834920  became  8.34920
+    _get_dirint_coeffs gave 8.349, not 0.8349. test_dirint_coeffs passed.
+    A test that checks this number to within 10% would notice.
+
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:543  log10 is used in place of log
+    np.log(rsh[u]) + np.log(io[u]) - np.log(nnsvth[u])
+    np.log  became  np.log10
+    fit_pvsyst_sandia (rs) gave 6.828, not 6.972. test_fit_pvsyst_sandia passed.
+    A test that checks this number to within 1% would notice.
+
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:220  median is used in place of mean
+    R_s = np.mean(rs[np.logical_and(u, ee > 400, ~nans)])
+    np.mean  became  np.median
+    fit_desoto_sandia (R_s) gave 0.9998, not 0.9995. test_fit_desoto_sandia passed.
+    A test that checks this number to within 0.01% would notice.
+
+pvlib/ivtools/sdm/desoto.py:193  multiplies where it should divide
+    y[0] = Isc - IL + Io * np.expm1(Isc * Rs / a) + Isc * Rs / Rsh
+    Isc * Rs / a  became  ((Isc * Rs) * a)
+    fit_desoto gave -2.6e+10, not -2.6e+10. test_fit_desoto passed.
+    A test that checks this number to within 0.01% would notice.
+
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:216  median is used in place of mean
+    I_L_ref = np.mean(y[~nans] - specs['alpha_sc'] * x[~nans])
+    np.mean  became  np.median
+    fit_pvsyst_sandia (I_L_ref) gave 7.662, not 7.663. test_fit_pvsyst_sandia passed.
+    A test that checks this number to within 0.001% would notice.
+
+pvlib/solarposition.py:806  a decimal point is in the wrong place
+    T1 ** 2 - 3e-06 * T1 ** 3), 360)
+    3e-06  became  0.00003
+    get_solarposition (apparent_elevation) gave -0.3357, not -0.3358. test_get_solarposition_microsecond_index[ephemeris-None] passed.
+    A test that checks this number to within 0.0001% would notice.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+pvlib/bifacial/infinite_sheds.py:171  1.0  became  10
+pvlib/iotools/crn.py:120  0  became  1
+pvlib/irradiance.py:552  poa_sky_diffuse.copy()  became  poa_sky_diffuse
+pvlib/irradiance.py:938  np.maximum(dhi * term1 * term2, 0)  became  (dhi * term1 * term2)
+pvlib/irradiance.py:1330  np.maximum(dhi * (term1 + term2 + term3), 0)  became  (dhi * (term1 + term2 + term3))
+pvlib/irradiance.py:2037  kt <= 0.6  became  kt < 0.6
+pvlib/irradiance.py:2282  zenith >= 55  became  zenith > 55
+pvlib/irradiance.py:2593  best_diff <= 1  became  best_diff < 1
+pvlib/irradiance.py:2725  aoi < 80  became  aoi <= 80
+pvlib/ivtools/sde.py:246  io_voc > 0  became  io_voc >= 0
+pvlib/ivtools/sde.py:433  np.mean  became  np.median
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:161  np.mean  became  np.median
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:291  np.max(np.abs(new_io - tio) / tio) * 100.  became  (np.max(np.abs(new_io - tio) / tio) / 100.)
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:372  np.mean  became  np.median
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:374  1  became  0
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:381  np.mean  became  np.median
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:383  1  became  0
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:390  np.mean  became  np.median
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:392  1  became  0
+pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py:579  3  became  3 - 1
+pvlib/ivtools/sdm/villalva.py:200  0.5 * rs_step  became  rs_step
+pvlib/ivtools/utils.py:335  q > 0.  became  q >= 0.
+pvlib/modelchain.py:451  PVWATTS_CONFIG.copy()  became  PVWATTS_CONFIG
+pvlib/modelchain.py:529  SAPM_CONFIG.copy()  became  SAPM_CONFIG
+pvlib/modelchain.py:1326  data[key_list].copy()  became  data[key_list]
+pvlib/modelchain.py:1345  data[key_list].copy()  became  data[key_list]
+pvlib/modelchain.py:2025  data.copy()  became  data
+pvlib/modelchain.py:2026  df.copy()  became  df
+pvlib/scaling.py:198  np.mean  became  np.median
+pvlib/singlediode.py:189  2 * brk_pwr_1  became  brk_pwr_1
+pvlib/singlediode.py:1069  Iph > 0  became  Iph >= 0
+pvlib/snow.py:406  np.clip(loss_fraction, 0, 1)  became  loss_fraction
+pvlib/solarposition.py:696  101325.0  became  1013250
+pvlib/spa.py:1347  (y-1920)**2  became  (y-1920)
+pvlib/tools.py:390  params.copy()  became  params
+pvlib/tools.py:531  index > outputmax  became  index >= outputmax
+
+LINES NO TEST RUNS
+pvlib/iotools/acis.py: 64
+pvlib/iotools/era5.py: 34, 38, 192, 227
+pvlib/iotools/merra2.py: 21, 172
+pvlib/iotools/nasa_power.py: 169, 172
+pvlib/iotools/pvgis.py: 416, 425, 771
+pvlib/iotools/solaranywhere.py: 197
+pvlib/iotools/solargis.py: 183
+pvlib/irradiance.py: 1411, 2937, 2938, 2939, 2940
+pvlib/ivtools/sdm/villalva.py: 198
+pvlib/singlediode.py: 960
+pvlib/solarposition.py: 217, 233
+pvlib/spa.py: 1277
+pvlib/spectrum/mismatch.py: 254, 256, 259, 262, 264, 439, 442, 445, 448, 451
+pvlib/spectrum/spectrl2.py: 25, 40, 54
+pvlib/tools.py: 84
+
+NOTICED, BY KIND
+    angle           15 of 15
+    axis            14 of 15
+    boundary        7 of 15
+    conversion      13 of 15
+    ddof            12 of 15
+    decimal point   10 of 14
+    factor of two   12 of 14
+    limit           11 of 14
+    logarithm       12 of 14
+    off by one      13 of 14
+    power           13 of 14
+    shared data     5 of 13
+    sign            14 of 14
+    summary         6 of 14

@@ -1,0 +1,458 @@
+{
+ "possible": 2940,
+ "tests": 978,
+ "planted": 21,
+ "noticed": 15,
+ "wrong_answers": 4,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1129,
+    "start": 39140,
+    "end": 39157,
+    "before": "np.maximum(F2, 0)",
+    "after": "F2",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1215,
+    "start": 42030,
+    "end": 42035,
+    "before": "0.065",
+    "after": "0.65",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 978,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1108,
+    "start": 38421,
+    "end": 38425,
+    "before": "1.23",
+    "after": "12.3",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2674,
+    "start": 99444,
+    "end": 99452,
+    "before": "0.985820",
+    "after": "9.85820",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 9,
+   "change": {
+    "test": "pvlib/tests/test_irradiance.py::test_dirint_coeffs",
+    "function": "_get_dirint_coeffs",
+    "before": 0.98582,
+    "after": 9.8582,
+    "size": 0.40803357578834665
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 734,
+    "start": 24776,
+    "end": 24831,
+    "before": "1 + F * (cos_tt ** 2) * (tools.sind(solar_zenith) ** 3)",
+    "after": "1 - F * (cos_tt ** 2) * (tools.sind(solar_zenith) ** 3)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 5,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 933,
+    "start": 31945,
+    "end": 31971,
+    "before": "np.maximum(sky_diffuse, 0)",
+    "after": "sky_diffuse",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": false,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1468,
+    "start": 50333,
+    "end": 50338,
+    "before": "0.065",
+    "after": "0.65",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 978,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2773,
+    "start": 104372,
+    "end": 104380,
+    "before": "0.812020",
+    "after": "8.12020",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 9,
+   "change": {
+    "test": "pvlib/tests/test_irradiance.py::test_dirint_coeffs",
+    "function": "_get_dirint_coeffs",
+    "before": 0.81202,
+    "after": 8.1202,
+    "size": 0.3360972836944404
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2791,
+    "start": 105268,
+    "end": 105276,
+    "before": "0.880000",
+    "after": "8.80000",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 9,
+   "change": {
+    "test": "pvlib/tests/test_irradiance.py::test_dirint_coeffs",
+    "function": "_get_dirint_coeffs",
+    "before": 0.88,
+    "after": 8.8,
+    "size": 0.36423439034889243
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2203,
+    "start": 78347,
+    "end": 78352,
+    "before": "kt**2",
+    "after": "kt",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2269,
+    "start": 80274,
+    "end": 80277,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2846,
+    "start": 107911,
+    "end": 107915,
+    "before": "80.0",
+    "after": "800",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 978,
+   "change": {
+    "test": "pvlib/tests/test_irradiance.py::test_dni",
+    "function": "dni",
+    "before": 400.0,
+    "after": 573.685662283493,
+    "size": 0.3027540580187349
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1641,
+    "start": 56668,
+    "end": 56680,
+    "before": "zenith_bin-1",
+    "after": "(1 - zenith_bin)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1098,
+    "start": 37980,
+    "end": 38000,
+    "before": "1 + kappa * (z ** 3)",
+    "after": "1 - kappa * (z ** 3)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1985,
+    "start": 70094,
+    "end": 70138,
+    "before": "np.maximum(_disc_kn(kt, airmass)[0] * I0, 0)",
+    "after": "(_disc_kn(kt, airmass)[0] * I0)",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1642,
+    "start": 56709,
+    "end": 56729,
+    "before": "delta_kt_prime_bin-1",
+    "after": "(1 - delta_kt_prime_bin)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1133,
+    "start": 39273,
+    "end": 39289,
+    "before": "np.maximum(A, 0)",
+    "after": "A",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 1462,
+    "start": 50154,
+    "end": 50161,
+    "before": "1.4e-05",
+    "after": "0.00014",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 13,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 596,
+    "start": 20278,
+    "end": 20337,
+    "before": "ghi * albedo * (1 - np.cos(np.radians(surface_tilt))) * 0.5",
+    "after": "(ghi * albedo * (1 - np.cos(np.radians(surface_tilt))))",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 95,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 931,
+    "start": 31808,
+    "end": 31868,
+    "before": "1 + np.sqrt(hb_to_ghi) * (tools.sind(0.5 * surface_tilt)**3)",
+    "after": "1 - np.sqrt(hb_to_ghi) * (tools.sind(0.5 * surface_tilt)**3)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/irradiance.py",
+    "line": 2202,
+    "start": 78290,
+    "end": 78299,
+    "before": "kt <= 0.8",
+    "after": "kt < 0.8",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 3,
+   "change": null
+  }
+ ],
+ "unreached": [
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 264,
+   "start": 8949,
+   "end": 8979,
+   "before": "cos_poa_zen / cos_solar_zenith",
+   "after": "(cos_poa_zen * cos_solar_zenith)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 299,
+   "start": 9794,
+   "end": 9813,
+   "before": "np.maximum(beam, 0)",
+   "after": "beam",
+   "kind": "limit",
+   "meaning": "a limit is left out"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2328,
+   "start": 82036,
+   "end": 82074,
+   "before": "dhi + dni * np.cos(np.radians(zenith))",
+   "after": "dhi - dni * np.cos(np.radians(zenith))",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2327,
+   "start": 82006,
+   "end": 82024,
+   "before": "np.radians(zenith)",
+   "after": "zenith",
+   "kind": "angle",
+   "meaning": "degrees and radians are mixed up"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2327,
+   "start": 81958,
+   "end": 81961,
+   "before": "0.3",
+   "after": "3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2327,
+   "start": 81965,
+   "end": 81983,
+   "before": "1.0 - tau**airmass",
+   "after": "((tau**airmass) - 1.0)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2328,
+   "start": 82055,
+   "end": 82073,
+   "before": "np.radians(zenith)",
+   "after": "zenith",
+   "kind": "angle",
+   "meaning": "degrees and radians are mixed up"
+  },
+  {
+   "path": "pvlib/irradiance.py",
+   "line": 2327,
+   "start": 81965,
+   "end": 81968,
+   "before": "1.0",
+   "after": "10",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  }
+ ],
+ "fix": "01a23e31",
+ "number": 1239,
+ "error": "perez: the horizon part of the sky was kept from going below zero",
+ "wrong_lines": {
+  "pvlib/irradiance.py": [
+   1129
+  ]
+ },
+ "already_failing": [
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_aod700",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_dni_extra",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_series",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_precipitable_water",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_pressure",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_return_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_neg_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_series_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_small_scalar_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_aod_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_apparent_elevation",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_dni_extra",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_pressure",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_ephem",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_spa"
+ ]
+}

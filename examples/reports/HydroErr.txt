@@ -1,0 +1,85 @@
+447 mistakes went into the code, one at a time. The tests noticed 381.
+0 times, a test was given a wrong answer and passed. The other 66 changed no answer that a test was given.
+The code has 447 places for mistakes like these in lines that the tests run.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+src/HydroErr/HydroErr.py:899  observed_array - simulated_array  became  (simulated_array - observed_array)
+src/HydroErr/HydroErr.py:980  a - b  became  (b - a)
+src/HydroErr/HydroErr.py:1148  np.log1p(simulated_array) - np.log1p(observed_array)  became  (np.log1p(observed_array) - np.log1p(simulated_array))
+src/HydroErr/HydroErr.py:1489  observed_array[1:obs_len] - observed_array[0 : obs_len - 1]  became  (observed_array[0 : obs_len - 1] - observed_array[1:obs_len])
+src/HydroErr/HydroErr.py:1752  np.mean  became  np.median
+src/HydroErr/HydroErr.py:1753  np.mean  became  np.median
+src/HydroErr/HydroErr.py:1833  observed_array - np.mean(observed_array)  became  (np.mean(observed_array) - observed_array)
+src/HydroErr/HydroErr.py:1834  simulated_array - np.mean(simulated_array)  became  (np.mean(simulated_array) - simulated_array)
+src/HydroErr/HydroErr.py:1922  np.mean  became  np.median
+src/HydroErr/HydroErr.py:1923  np.mean  became  np.median
+src/HydroErr/HydroErr.py:1999  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:2076  np.abs(observed_array)  became  observed_array
+src/HydroErr/HydroErr.py:2156  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:2244  np.abs(simulated_array)  became  simulated_array
+src/HydroErr/HydroErr.py:2244  np.abs(observed_array)  became  observed_array
+src/HydroErr/HydroErr.py:2330  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:2495  np.mean  became  np.median
+src/HydroErr/HydroErr.py:2588  a <= b  became  a < b
+src/HydroErr/HydroErr.py:2668  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:2762  np.mean  became  np.median
+src/HydroErr/HydroErr.py:2763  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3045  np.abs(simulated_array - observed_array)  became  (simulated_array - observed_array)
+src/HydroErr/HydroErr.py:3046  np.abs(observed_array - np.mean(observed_array))  became  (observed_array - np.mean(observed_array))
+src/HydroErr/HydroErr.py:3132  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3212  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:3212  np.abs((simulated_array - observed_array) / observed_array)  became  ((simulated_array - observed_array) / observed_array)
+src/HydroErr/HydroErr.py:3213  observed_array - np.mean(observed_array)  became  (np.mean(observed_array) - observed_array)
+src/HydroErr/HydroErr.py:3213  np.abs((observed_array - np.mean(observed_array)) / np.mean(observed_array))  became  ((observed_array - np.mean(observed_array)) / np.mean(observed_array))
+src/HydroErr/HydroErr.py:3349  pr - 1  became  (1 - pr)
+src/HydroErr/HydroErr.py:3349  alpha - 1  became  (1 - alpha)
+src/HydroErr/HydroErr.py:3349  beta - 1  became  (1 - beta)
+src/HydroErr/HydroErr.py:3509  beta - 1  became  (1 - beta)
+src/HydroErr/HydroErr.py:3509  pr - 1  became  (1 - pr)
+src/HydroErr/HydroErr.py:3509  gam - 1  became  (1 - gam)
+src/HydroErr/HydroErr.py:3620  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3715  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3961  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3962  np.mean  became  np.median
+src/HydroErr/HydroErr.py:3964  observed_array - np.mean(observed_array)  became  (np.mean(observed_array) - observed_array)
+src/HydroErr/HydroErr.py:3965  simulated_array - np.mean(simulated_array)  became  (np.mean(simulated_array) - simulated_array)
+src/HydroErr/HydroErr.py:4050  np.log10  became  np.log
+src/HydroErr/HydroErr.py:4050  np.mean  became  np.median
+src/HydroErr/HydroErr.py:4051  np.log10  became  np.log
+src/HydroErr/HydroErr.py:4051  np.mean  became  np.median
+src/HydroErr/HydroErr.py:4319  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:4402  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:4568  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:4651  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:4817  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:4900  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:5066  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:5149  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:5317  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:5402  simulated_array - observed_array  became  (observed_array - simulated_array)
+src/HydroErr/HydroErr.py:5492  1 / k  became  (1 * k)
+src/HydroErr/HydroErr.py:5580  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:5581  1 / k  became  (1 * k)
+src/HydroErr/HydroErr.py:5669  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:5670  1 / k  became  (1 * k)
+src/HydroErr/HydroErr.py:5837  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:5920  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:6086  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:6169  simulated_array / observed_array - 1  became  (1 - (simulated_array / observed_array))
+src/HydroErr/HydroErr.py:6335  np.log1p(simulated_array) - np.log1p(observed_array)  became  (np.log1p(observed_array) - np.log1p(simulated_array))
+src/HydroErr/HydroErr.py:6418  np.log1p(simulated_array) - np.log1p(observed_array)  became  (np.log1p(observed_array) - np.log1p(simulated_array))
+src/HydroErr/HydroErr.py:6579  np.log1p(observed_array) - np.log1p(simulated_array)  became  (np.log1p(simulated_array) - np.log1p(observed_array))
+
+NOTICED, BY KIND
+    boundary        2 of 3
+    conversion      97 of 100
+    ddof            10 of 10
+    decimal point   9 of 9
+    factor of two   11 of 11
+    logarithm       2 of 4
+    off by one      3 of 3
+    power           71 of 71
+    sign            103 of 149
+    summary         73 of 87

@@ -64,7 +64,7 @@ def test_kimberly_penman(given):
 
 
 def test_thom_oliver(given):
-    # The form given by Oudin and others (2005), with a grass surface as in FAO-56.
+    # The form printed in pyet's own manual, after Oudin and others (2005), with a grass surface as in FAO-56.
     assert given["Thom-Oliver"] == pytest.approx(
         (delta * net + 2.5 * gamma * (full - actual) * 2.6 * (1 + 0.536 * WIND))
         / (latent * (delta + gamma * (1 + 70 / (208 / WIND)))), rel=0.01)
@@ -96,5 +96,5 @@ def test_linacre(given):
 
 
 def test_haude(given):
-    # Haude (1955), with the October coefficient for grass of 0.29.
+    # Haude (1955). The October coefficient, 0.29, is the one in pyet's own table, so this checks the rest.
     assert given["Haude"] == pytest.approx(0.29 * 10 * vapour(HIGH) * (1 - HUMIDITY / 100), rel=0.01)

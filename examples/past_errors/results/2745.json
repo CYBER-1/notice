@@ -1,0 +1,326 @@
+{
+ "possible": 3901,
+ "tests": 1534,
+ "planted": 20,
+ "noticed": 18,
+ "wrong_answers": 1,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 730,
+    "start": 28425,
+    "end": 28446,
+    "before": "0.8600 / reynold**0.5",
+    "after": "(0.8600 * (reynold**0.5))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 1454,
+    "start": 55205,
+    "end": 55219,
+    "before": "1.0 - self.eta",
+    "after": "(self.eta - 1.0)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 1404,
+    "start": 53580,
+    "end": 53601,
+    "before": "self.alpha - self.eta",
+    "after": "(self.eta - self.alpha)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 871,
+    "start": 34069,
+    "end": 34093,
+    "before": "timedelta_seconds / 3600",
+    "after": "(timedelta_seconds * 3600)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 897,
+    "start": 35177,
+    "end": 35194,
+    "before": "(tmod + tamb) / 2",
+    "after": "(tmod + tamb)",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 938,
+    "start": 37019,
+    "end": 37021,
+    "before": "6.",
+    "after": "60",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 909,
+    "start": 35901,
+    "end": 35912,
+    "before": "eigen > -10",
+    "after": "eigen >= (-10)",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 1548,
+    "start": 58646,
+    "end": 58649,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 846,
+    "start": 32930,
+    "end": 32951,
+    "before": "tinoct**4 - 282.21**4",
+    "after": "((282.21**4) - (tinoct**4))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 727,
+    "start": 28308,
+    "end": 28368,
+    "before": "0.0282 / reynold**0.2 * densair * windmod * 1007 / 0.71**0.4",
+    "after": "((0.0282 / reynold**0.2 * densair * windmod * 1007) * (0.71**0.4))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 854,
+    "start": 33260,
+    "end": 33298,
+    "before": "2 * tinoct**4 - 282.21**4 - tground**4",
+    "after": "((tground**4) - (2 * tinoct**4 - 282.21**4))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 747,
+    "start": 29112,
+    "end": 29117,
+    "before": "9.144",
+    "after": "91.44",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1534,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 615,
+    "start": 23514,
+    "end": 23535,
+    "before": "poa_global - qrad_sky",
+    "after": "(qrad_sky - poa_global)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 1117,
+    "start": 44044,
+    "end": 44071,
+    "before": "len(temp_cell_prefixed) - 1",
+    "after": "(1 - len(temp_cell_prefixed))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 879,
+    "start": 34358,
+    "end": 34364,
+    "before": "0.0552",
+    "after": "0.552",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 727,
+    "start": 28326,
+    "end": 28329,
+    "before": "0.2",
+    "after": "2",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 862,
+    "start": 33687,
+    "end": 33713,
+    "before": "1 + (tinoct - 321.15) / 12",
+    "after": "1 - (tinoct - 321.15) / 12",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 730,
+    "start": 28482,
+    "end": 28486,
+    "before": "0.67",
+    "after": "6.7",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 1033,
+    "start": 40534,
+    "end": 40537,
+    "before": "5.7",
+    "after": "57",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/temperature.py",
+    "line": 20,
+    "start": 569,
+    "end": 574,
+    "before": ".0750",
+    "after": "0.750",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1534,
+   "change": {
+    "test": "tests/test_pvsystem.py::test_Array__infer_temperature_model_params",
+    "function": "_infer_temperature_model_params (b)",
+    "before": -0.075,
+    "after": -0.75,
+    "size": 9.000000000000002
+   }
+  }
+ ],
+ "unreached": [],
+ "fix": "2f264065",
+ "number": 2745,
+ "error": "fuentes: cut off the decimals when the input was whole numbers",
+ "wrong_lines": {
+  "pvlib/temperature.py": [
+   9,
+   886
+  ]
+ },
+ "already_failing": []
+}

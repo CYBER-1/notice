@@ -1,0 +1,383 @@
+{
+ "possible": 2959,
+ "tests": 1011,
+ "planted": 23,
+ "noticed": 16,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 461,
+    "start": 19010,
+    "end": 19075,
+    "before": "np.degrees(np.arccos(np.abs(np.sum(sun_vec*panel_norm, axis=0))))",
+    "after": "np.arccos(np.abs(np.sum(sun_vec*panel_norm, axis=0)))",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 461,
+    "start": 19031,
+    "end": 19073,
+    "before": "np.abs(np.sum(sun_vec*panel_norm, axis=0))",
+    "after": "np.sum(sun_vec*panel_norm, axis=0)",
+    "kind": "sign",
+    "meaning": "a minus sign is no longer taken off"
+   },
+   "noticed": false,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 461,
+    "start": 19070,
+    "end": 19071,
+    "before": "0",
+    "after": "1",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 615,
+    "start": 23950,
+    "end": 23979,
+    "before": "v[0]*cosd(dg) - v[1]*sind(dg)",
+    "after": "((v[1]*sind(dg)) - (v[0]*cosd(dg)))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 128,
+    "start": 5405,
+    "end": 5407,
+    "before": "1:",
+    "after": ":",
+    "kind": "off by one",
+    "meaning": "the first item is not left out"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 475,
+    "start": 19748,
+    "end": 19765,
+    "before": "-sind(-axis_tilt)",
+    "after": "sind(-axis_tilt)",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 398,
+    "start": 16330,
+    "end": 16369,
+    "before": "x*cos_axis_azimuth - y*sin_axis_azimuth",
+    "after": "((y*sin_axis_azimuth) - (x*cos_axis_azimuth))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 81,
+    "start": 3430,
+    "end": 3433,
+    "before": "7.0",
+    "after": "70",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1011,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 591,
+    "start": 23465,
+    "end": 23472,
+    "before": "-sin_dg",
+    "after": "sin_dg",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 441,
+    "start": 18213,
+    "end": 18221,
+    "before": "temp < 1",
+    "after": "temp <= 1",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 674,
+    "start": 26165,
+    "end": 26183,
+    "before": "np.degrees(beta_c)",
+    "after": "beta_c",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 418,
+    "start": 17323,
+    "end": 17353,
+    "before": "np.degrees(np.arctan2(xp, zp))",
+    "after": "np.arctan2(xp, zp)",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 476,
+    "start": 19799,
+    "end": 19809,
+    "before": "-axis_tilt",
+    "after": "axis_tilt",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": false,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 510,
+    "start": 21186,
+    "end": 21187,
+    "before": "1",
+    "after": "0",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 267,
+    "start": 10342,
+    "end": 10345,
+    "before": "7.0",
+    "after": "70",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1011,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 475,
+    "start": 19735,
+    "end": 19745,
+    "before": "-axis_tilt",
+    "after": "axis_tilt",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": false,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 615,
+    "start": 23949,
+    "end": 24007,
+    "before": "(v[0]*cosd(dg) - v[1]*sind(dg)) * sind(ba) + v[2]*cosd(ba)",
+    "after": "(v[0]*cosd(dg) - v[1]*sind(dg)) * sind(ba) - v[2]*cosd(ba)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 563,
+    "start": 22807,
+    "end": 22843,
+    "before": "np.degrees(np.arctan(tan_axis_tilt))",
+    "after": "np.arctan(tan_axis_tilt)",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 499,
+    "start": 20745,
+    "end": 20815,
+    "before": "np.degrees(np.arctan2(projected_normal[:, 1], projected_normal[:, 0]))",
+    "after": "np.arctan2(projected_normal[:, 1], projected_normal[:, 0])",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 428,
+    "start": 17630,
+    "end": 17661,
+    "before": "1/(gcr * cosd(cross_axis_tilt))",
+    "after": "(1 * (gcr * cosd(cross_axis_tilt)))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 447,
+    "start": 18386,
+    "end": 18431,
+    "before": "np.clip(tracker_theta, -max_angle, max_angle)",
+    "after": "tracker_theta",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 490,
+    "start": 20380,
+    "end": 20427,
+    "before": "np.sqrt(np.nansum(projected_normal**2, axis=1))",
+    "after": "np.nansum(projected_normal**2, axis=1)",
+    "kind": "power",
+    "meaning": "a square root is left out"
+   },
+   "noticed": true,
+   "tests": 20,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/tracking.py",
+    "line": 476,
+    "start": 19817,
+    "end": 19827,
+    "before": "-axis_tilt",
+    "after": "axis_tilt",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": false,
+   "tests": 20,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "0fd5c43a",
+ "number": 1273,
+ "error": "singleaxis: wrong angle when the sun is behind the panel",
+ "wrong_lines": {
+  "pvlib/tracking.py": [
+   461
+  ]
+ },
+ "already_failing": [
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_aod700",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_dni_extra",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_series",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_precipitable_water",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_pressure",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_return_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_neg_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_series_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_small_scalar_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_aod_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_apparent_elevation",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_dni_extra",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_pressure",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_ephem",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_spa"
+ ]
+}

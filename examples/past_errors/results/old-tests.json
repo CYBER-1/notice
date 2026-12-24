@@ -1,0 +1,134 @@
+[
+ {
+  "number": 1216,
+  "error": "calcparams_cec: ignored the values passed in and used its defaults",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 18
+ },
+ {
+  "number": 1239,
+  "error": "perez: the horizon part of the sky was kept from going below zero",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 18
+ },
+ {
+  "number": 1242,
+  "error": "detect_clearsky: slope was right only for data taken every minute",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 18
+ },
+ {
+  "number": 1273,
+  "error": "singleaxis: wrong angle when the sun is behind the panel",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 18
+ },
+ {
+  "number": 1349,
+  "error": "spectrl2: negative light when the sun is behind the panel",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 2
+ },
+ {
+  "number": 1733,
+  "error": "max_power_point: ignored two of the values passed in",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 1969,
+  "error": "Solcast water vapour: millimetres to centimetres by multiplying, not dividing",
+  "fails_on_the_corrected_program": [
+   "pvlib/tests/iotools/test_solcast.py::test_solcast2pvlib[in_df0-out_df0]"
+  ],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2019,
+  "error": "sapm: wrong coefficient in the equation for one current",
+  "fails_on_the_corrected_program": [
+   "pvlib/tests/test_pvsystem.py::test_sapm"
+  ],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2249,
+  "error": "julian_day_dt: ten days out before the year 1582",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2322,
+  "error": "fit_desoto_sandia: lost minus sign in a temperature coefficient",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2359,
+  "error": "infinite_sheds: result of a check was thrown away, so light reached the ground after sunset",
+  "fails_on_the_corrected_program": [
+   "pvlib/tests/bifacial/test_infinite_sheds.py::test_get_irradiance_poa"
+  ],
+  "why": [
+   "pvlib/tests/bifacial/test_infinite_sheds.py:148: AssertionError: assert False"
+  ],
+  "already_failing": 0
+ },
+ {
+  "number": 2550,
+  "error": "detect_clearsky: used the wrong window length",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2712,
+  "error": "latlon_to_xy: the scale for latitude was used for longitude too",
+  "fails_on_the_corrected_program": [
+   "tests/test_scaling.py::test_latlon_to_xy_array",
+   "tests/test_scaling.py::test_latlon_to_xy_list",
+   "tests/test_scaling.py::test_latlon_to_xy_single"
+  ],
+  "why": [
+   "/usr/lib/python3.11/contextlib.py:81: AssertionError:",
+   "/usr/lib/python3.11/contextlib.py:81: AssertionError:",
+   "/usr/lib/python3.11/contextlib.py:81: AssertionError:"
+  ],
+  "already_failing": 0
+ },
+ {
+  "number": 2725,
+  "error": "ERA5 rain: metres to centimetres by dividing, not multiplying",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2745,
+  "error": "fuentes: cut off the decimals when the input was whole numbers",
+  "fails_on_the_corrected_program": [
+   "tests/test_pvsystem.py::test_PVSystem_fuentes_celltemp",
+   "tests/test_temperature.py::test_fuentes_timezone[Etc/GMT+5]",
+   "tests/test_temperature.py::test_fuentes_timezone[None]"
+  ],
+  "why": [],
+  "already_failing": 0
+ },
+ {
+  "number": 2978,
+  "error": "haurwitz: cut off the decimals when the input was whole numbers",
+  "fails_on_the_corrected_program": [],
+  "why": [],
+  "already_failing": 0
+ }
+]

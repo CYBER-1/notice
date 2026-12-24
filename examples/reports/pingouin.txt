@@ -1,0 +1,144 @@
+200 mistakes went into the code, one at a time. The tests noticed 140.
+12 times, a test was given a wrong answer and passed. The other 48 changed no answer that a test was given.
+The code has 1,511 places for mistakes like these in lines that the tests run.
+
+WRONG ANSWERS THAT PASSED
+
+src/pingouin/parametric.py:344  a minus sign is no longer taken off
+    "cohen_d": abs(d),
+    abs(d)  became  d
+    ttest (cohen_d) gave infinity, not infinity. test_constant_difference[greater-False--0.1-x0] passed.
+    A test that checks this number to within 10% would notice.
+
+src/pingouin/parametric.py:331  a decimal point is in the wrong place
+    d=d, n=nx, power=None, alpha=0.05, contrast="two-samples", alternative=alternative
+    0.05  became  0.5
+    ttest (power) gave 0.002242, not 7.96e-06. test_ttest passed.
+    A test that checks this number to within 10% would notice.
+
+src/pingouin/distribution.py:967  a decimal point is in the wrong place
+    return True, np.nan, np.nan, 1, 1.0
+    1.0  became  10
+    sphericity gave 10, not 1. test_sphericity passed.
+    A test that checks this number to within 10% would notice.
+
+src/pingouin/effsize.py:456  divides by n where it should divide by n - 1, or the reverse
+    se = np.std(bootstat, ddof=1)
+    1  became  0
+    compute_bootci gave 68.18, not 16.19. test_compute_boot_esci passed.
+    A test that checks this number to within 10% would notice.
+
+src/pingouin/correlation.py:170  mean is used in place of median
+    thresh = np.median(dis, axis=1) + gval * iqr
+    np.median  became  np.mean
+    pairwise_corr (outliers) gave 12, not 20. test_pairwise_corr passed.
+    A test that checks this number to within 10% would notice.
+
+src/pingouin/effsize.py:424  divides by n where it should divide by n - 1, or the reverse
+    return np.var(x, ddof=1, axis=axis)
+    1  became  0
+    compute_bootci gave 1.67, not 1.757. test_compute_bootci_univariate[basic-var] passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/correlation.py:936  a limit is left out
+    r = float(np.clip(r, -1, 1))
+    np.clip(r, -1, 1)  became  r
+    pairwise_corr (outliers) gave 34, not 35. test_pairwise_corr passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/effsize.py:419  divides by n where it should divide by n - 1, or the reverse
+    return np.std(x, ddof=1, axis=axis)
+    1  became  0
+    compute_bootci gave 1.292, not 1.326. test_compute_bootci_univariate[basic-std] passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/pairwise.py:48  divides by n where it should divide by n - 1, or the reverse
+    std_A=np.nanstd(x, ddof=1),
+    1  became  0
+    pairwise_tests (std_A) gave 1.16, not 1.18. test_pairwise_tests_mixed passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/pairwise.py:50  divides by n where it should divide by n - 1, or the reverse
+    std_B=np.nanstd(y, ddof=1),
+    1  became  0
+    pairwise_tests (std_B) gave 1.057, not 1.075. test_pairwise_tests_mixed passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/regression.py:1342  the last step of a loop is skipped
+    for i in range(n_boot):
+    n_boot  became  n_boot - 1
+    mediation_analysis (se) gave 0.08479, not 0.08331. test_pandas passed.
+    A test that checks this number to within 1% would notice.
+
+src/pingouin/regression.py:1353  divides by n where it should divide by n - 1, or the reverse
+    "se": ab_estimates.std(ddof=1, axis=0),
+    1  became  0
+    mediation_analysis (se) gave 0.08323, not 0.08331. test_pandas passed.
+    A test that checks this number to within 0.01% would notice.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+src/pingouin/bayesian.py:285  1 / k  became  (1 * k)
+src/pingouin/bayesian.py:288  2 / k  became  (2 * k)
+src/pingouin/bayesian.py:466  k > n  became  k >= n
+src/pingouin/circular.py:40  high <= np.pi + tol  became  high < (np.pi + tol)
+src/pingouin/config.py:14  bf <= 1e-4  became  bf < 1e-4
+src/pingouin/contingency.py:163  df < 5  became  df <= 5
+src/pingouin/correlation.py:319  a >= 1  became  a > 1
+src/pingouin/correlation.py:377  (1 - np.abs(u)) > 0  became  (1 - np.abs(u)) >= 0
+src/pingouin/correlation.py:651  np.clip(r, -1, 1)  became  r
+src/pingouin/correlation.py:1021  np.clip(pcor, -1, 1, out=pcor)  became  pcor
+src/pingouin/correlation.py:1164  np.clip(2 * stdtr(dof, -np.abs(tval)), 0, 1)  became  (2 * stdtr(dof, -np.abs(tval)))
+src/pingouin/correlation.py:1419  max(np.vdot(A, B) / n2, 0.0)  became  (np.vdot(A, B) / n2)
+src/pingouin/correlation.py:1422  n_boot > 1  became  n_boot >= 1
+src/pingouin/distribution.py:372  2.5  became  25
+src/pingouin/distribution.py:466  :-1  became  :
+src/pingouin/distribution.py:520  sign > 0  became  sign >= 0
+src/pingouin/multivariate.py:82  X - X.mean(0)  became  (X.mean(0) - X)
+src/pingouin/pairwise.py:47  np.nanmean  became  np.mean
+src/pingouin/pairwise.py:48  np.nanstd  became  np.std
+src/pingouin/pairwise.py:50  np.nanstd  became  np.std
+src/pingouin/pairwise.py:70  0.05  became  0.5
+src/pingouin/pairwise.py:514  1  became  0
+src/pingouin/pairwise.py:669  tvals.copy()  became  tvals
+src/pingouin/pairwise.py:820  np.clip(pval, 0, 1)  became  pval
+src/pingouin/pairwise.py:944  np.clip(pval, 0, 1)  became  pval
+src/pingouin/parametric.py:373  np.mean  became  np.median
+src/pingouin/parametric.py:374  np.abs(diff - mean) <= tol  became  np.abs(diff - mean) < tol
+src/pingouin/parametric.py:397  np.maximum(ddof1 * eps, 1.0)  became  (ddof1 * eps)
+src/pingouin/parametric.py:397  np.maximum(ddof2 * eps, 1.0)  became  (ddof2 * eps)
+src/pingouin/parametric.py:1087  1  became  0
+src/pingouin/parametric.py:1158  1  became  0
+src/pingouin/parametric.py:1399  grp.count() < 2  became  grp.count() <= 2
+src/pingouin/plotting.py:210  100.0  became  1000
+src/pingouin/plotting.py:626  0.6  became  6
+src/pingouin/plotting.py:1001  1.2  became  12
+src/pingouin/power.py:21  1e-07  became  0.000001
+src/pingouin/power.py:194  1e-10  became  1e-9
+src/pingouin/power.py:454  1e-10  became  1e-9
+src/pingouin/power.py:648  func(f_sq, m, n, alpha) - power  became  (power - func(f_sq, m, n, alpha))
+src/pingouin/power.py:655  1e-10  became  1e-9
+src/pingouin/power.py:788  1e-10  became  1e-9
+src/pingouin/power.py:908  1e-10  became  1e-9
+src/pingouin/regression.py:349  n < 3  became  n <= 3
+src/pingouin/regression.py:367  n < 3  became  n <= 3
+src/pingouin/regression.py:625  1:  became  :
+src/pingouin/regression.py:1070  boot > 0  became  boot >= 0
+src/pingouin/regression.py:1071  min(out, 1)  became  out
+src/pingouin/utils.py:167  df.copy()  became  df
+
+NOTICED, BY KIND
+    axis            15 of 18
+    boundary        5 of 18
+    conversion      16 of 18
+    ddof            11 of 17
+    decimal point   5 of 18
+    factor of two   18 of 18
+    limit           6 of 16
+    logarithm       2 of 2
+    off by one      15 of 18
+    power           17 of 17
+    shared data     4 of 6
+    sign            14 of 17
+    summary         12 of 17

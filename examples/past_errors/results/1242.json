@@ -1,0 +1,2148 @@
+{
+ "possible": 2942,
+ "tests": 989,
+ "planted": 25,
+ "noticed": 22,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 664,
+    "start": 21992,
+    "end": 22055,
+    "before": "raw[H[:-1, ]].std(ddof=1, axis=0) / data.values[H].mean(axis=0)",
+    "after": "(raw[H[:-1, ]].std(ddof=1, axis=0) * data.values[H].mean(axis=0))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 664,
+    "start": 22015,
+    "end": 22016,
+    "before": "1",
+    "after": "0",
+    "kind": "ddof",
+    "meaning": "divides by n where it should divide by n - 1, or the reverse"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 664,
+    "start": 22023,
+    "end": 22024,
+    "before": "0",
+    "after": "1",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 664,
+    "start": 22053,
+    "end": 22054,
+    "before": "0",
+    "after": "1",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 664,
+    "start": 21998,
+    "end": 22001,
+    "before": ":-1",
+    "after": ":",
+    "kind": "off by one",
+    "meaning": "the last items are not left out"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 882,
+    "start": 31078,
+    "end": 31092,
+    "before": "max_iterations",
+    "after": "max_iterations - 1",
+    "kind": "off by one",
+    "meaning": "the last step of a loop is skipped"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1033,
+    "start": 36875,
+    "end": 36881,
+    "before": "0.1611",
+    "after": "1.611",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 893,
+    "start": 31616,
+    "end": 31645,
+    "before": "line_diff < upper_line_length",
+    "after": "line_diff <= upper_line_length",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 113,
+    "start": 3877,
+    "end": 3881,
+    "before": "0.01",
+    "after": "0.1",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1060,
+    "start": 38022,
+    "end": 38032,
+    "before": "gh - id_nh",
+    "after": "(id_nh - gh)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 123,
+    "start": 4283,
+    "end": 4287,
+    "before": "0.09",
+    "after": "0.9",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1034,
+    "start": 36956,
+    "end": 36975,
+    "before": "1.0 + 0.044 * am_o3",
+    "after": "1.0 - 0.044 * am_o3",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 121,
+    "start": 4195,
+    "end": 4212,
+    "before": "0.664 + 0.163/fh1",
+    "after": "0.664 - 0.163/fh1",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1055,
+    "start": 37834,
+    "end": 37837,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1048,
+    "start": 37466,
+    "end": 37479,
+    "before": "1.0 - airmass",
+    "after": "(airmass - 1.0)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 109,
+    "start": 3763,
+    "end": 3769,
+    "before": "tl - 1",
+    "after": "(1 - tl)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 676,
+    "start": 22434,
+    "end": 22473,
+    "before": "np.diff(data)**2. + sample_interval**2.",
+    "after": "np.diff(data)**2. - sample_interval**2.",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 8,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 129,
+    "start": 4523,
+    "end": 4556,
+    "before": "np.fmin(np.fmax(bnci_2, 0), 1e20)",
+    "after": "np.fmax(bnci_2, 0)",
+    "kind": "limit",
+    "meaning": "a limit is left out"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1040,
+    "start": 37187,
+    "end": 37193,
+    "before": "0.6828",
+    "after": "6.828",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 912,
+    "start": 32341,
+    "end": 32394,
+    "before": "np.sqrt(np.mean((clear_meas - alpha*clear_clear)**2))",
+    "after": "np.mean((clear_meas - alpha*clear_clear)**2)",
+    "kind": "power",
+    "meaning": "a square root is left out"
+   },
+   "noticed": false,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 407,
+    "start": 13758,
+    "end": 13765,
+    "before": "101325.",
+    "after": "1013250",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 989,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 127,
+    "start": 4440,
+    "end": 4443,
+    "before": "0.2",
+    "after": "2",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 127,
+    "start": 4429,
+    "end": 4474,
+    "before": "1 - (0.1 - 0.2*np.exp(-tl))/(0.1 + 0.882/fh1)",
+    "after": "(((0.1 - 0.2*np.exp(-tl))/(0.1 + 0.882/fh1)) - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 1048,
+    "start": 37502,
+    "end": 37505,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/clearsky.py",
+    "line": 121,
+    "start": 4195,
+    "end": 4200,
+    "before": "0.664",
+    "after": "6.64",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 17,
+   "change": null
+  }
+ ],
+ "unreached": [
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 213,
+   "start": 7482,
+   "end": 7485,
+   "before": "20.",
+   "after": "200",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 328,
+   "start": 10994,
+   "end": 11013,
+   "before": "inputmax - inputmin",
+   "after": "(inputmin - inputmax)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 329,
+   "start": 11026,
+   "end": 11046,
+   "before": "outputmax/inputrange",
+   "after": "(outputmax * inputrange)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 330,
+   "start": 11092,
+   "end": 11116,
+   "before": "inputmin + 1 / scale / 2",
+   "after": "inputmin - 1 / scale / 2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 339,
+   "start": 11585,
+   "end": 11602,
+   "before": "index > outputmax",
+   "after": "index >= outputmax",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 460,
+   "start": 15534,
+   "end": 15552,
+   "before": "np.maximum(w, 0.2)",
+   "after": "w",
+   "kind": "limit",
+   "meaning": "a limit is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 480,
+   "start": 16155,
+   "end": 16213,
+   "before": "np.maximum(1.e-30, np.sin(np.radians(apparent_elevation)))",
+   "after": "np.sin(np.radians(apparent_elevation))",
+   "kind": "limit",
+   "meaning": "a limit is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 499,
+   "start": 16663,
+   "end": 16670,
+   "before": "101325.",
+   "after": "1013250",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 510,
+   "start": 16918,
+   "end": 16925,
+   "before": "101325.",
+   "after": "1013250",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16936,
+   "end": 16980,
+   "before": "1.82 + 0.056*np.log(w) + 0.0071*np.log(w)**2",
+   "after": "1.82 + 0.056*np.log(w) - 0.0071*np.log(w)**2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 16991,
+   "end": 17035,
+   "before": "0.33 + 0.045*np.log(w) + 0.0096*np.log(w)**2",
+   "after": "0.33 + 0.045*np.log(w) - 0.0096*np.log(w)**2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 513,
+   "start": 17046,
+   "end": 17061,
+   "before": "0.0089*w + 0.13",
+   "after": "0.0089*w - 0.13",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 515,
+   "start": 17074,
+   "end": 17109,
+   "before": "tb1*aod700 + tb0 + tbp*np.log(p/p0)",
+   "after": "tb1*aod700 + tb0 - tbp*np.log(p/p0)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17202,
+   "end": 17244,
+   "before": "0.00925*aod700**2 + 0.0148*aod700 - 0.0172",
+   "after": "(0.0172 - (0.00925*aod700**2 + 0.0148*aod700))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17254,
+   "end": 17296,
+   "before": "-0.7565*aod700**2 + 0.5057*aod700 + 0.4557",
+   "after": "-0.7565*aod700**2 + 0.5057*aod700 - 0.4557",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 526,
+   "start": 17306,
+   "end": 17325,
+   "before": "b1 * np.log(w) + b0",
+   "after": "b1 * np.log(w) - b0",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 533,
+   "start": 17422,
+   "end": 17429,
+   "before": "101325.",
+   "after": "1013250",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17440,
+   "end": 17484,
+   "before": "1.24 + 0.047*np.log(w) + 0.0061*np.log(w)**2",
+   "after": "1.24 + 0.047*np.log(w) - 0.0061*np.log(w)**2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17495,
+   "end": 17539,
+   "before": "0.27 + 0.043*np.log(w) + 0.0090*np.log(w)**2",
+   "after": "0.27 + 0.043*np.log(w) - 0.0090*np.log(w)**2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 536,
+   "start": 17550,
+   "end": 17564,
+   "before": "0.0079*w + 0.1",
+   "after": "0.0079*w - 0.1",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 537,
+   "start": 17576,
+   "end": 17611,
+   "before": "tg1*aod700 + tg0 + tgp*np.log(p/p0)",
+   "after": "tg1*aod700 + tg0 - tgp*np.log(p/p0)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17703,
+   "end": 17764,
+   "before": "-0.0147*np.log(w) - 0.3079*aod700**2 + 0.2846*aod700 + 0.3798",
+   "after": "-0.0147*np.log(w) - 0.3079*aod700**2 + 0.2846*aod700 - 0.3798",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 579,
+   "start": 18920,
+   "end": 18921,
+   "before": "1",
+   "after": "0",
+   "kind": "axis",
+   "meaning": "rows and columns are mixed up"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 581,
+   "start": 18933,
+   "end": 18940,
+   "before": "101325.",
+   "after": "1013250",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 595,
+   "start": 19275,
+   "end": 19282,
+   "before": "101325.",
+   "after": "1013250",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 596,
+   "start": 19292,
+   "end": 19311,
+   "before": "1/(18 + 152*aod700)",
+   "after": "(1 * (18 + 152*aod700))",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19320,
+   "end": 19376,
+   "before": "-0.337*aod700**2 + 0.63*aod700 + 0.116 + dp*np.log(p/p0)",
+   "after": "-0.337*aod700**2 + 0.63*aod700 + 0.116 - dp*np.log(p/p0)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 210,
+   "start": 7382,
+   "end": 7396,
+   "before": "time.month - 1",
+   "after": "(1 - time.month)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 330,
+   "start": 11103,
+   "end": 11116,
+   "before": "1 / scale / 2",
+   "after": "(1 / scale)",
+   "kind": "factor of two",
+   "meaning": "a factor of two is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 332,
+   "start": 11209,
+   "end": 11225,
+   "before": "degrees - center",
+   "after": "(center - degrees)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 340,
+   "start": 11615,
+   "end": 11644,
+   "before": "index - outputmax <= 0.500001",
+   "after": "(index - outputmax) < 0.500001",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 344,
+   "start": 11721,
+   "end": 11730,
+   "before": "index < 0",
+   "after": "index <= 0",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 460,
+   "start": 15548,
+   "end": 15551,
+   "before": "0.2",
+   "after": "2",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 480,
+   "start": 16166,
+   "end": 16172,
+   "before": "1.e-30",
+   "after": "1e-29",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 500,
+   "start": 16681,
+   "end": 16685,
+   "before": "1.08",
+   "after": "10.8",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 501,
+   "start": 16708,
+   "end": 16712,
+   "before": "0.97",
+   "after": "9.7",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 502,
+   "start": 16734,
+   "end": 16738,
+   "before": "0.12",
+   "after": "1.2",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16765,
+   "end": 16818,
+   "before": "i02*aod700**2 + i01*aod700 + io0 + 0.071*np.log(p/p0)",
+   "after": "i02*aod700**2 + i01*aod700 + io0 - 0.071*np.log(p/p0)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16936,
+   "end": 16958,
+   "before": "1.82 + 0.056*np.log(w)",
+   "after": "1.82 - 0.056*np.log(w)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 16991,
+   "end": 17013,
+   "before": "0.33 + 0.045*np.log(w)",
+   "after": "0.33 - 0.045*np.log(w)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 513,
+   "start": 17057,
+   "end": 17061,
+   "before": "0.13",
+   "after": "1.3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 515,
+   "start": 17074,
+   "end": 17090,
+   "before": "tb1*aod700 + tb0",
+   "after": "tb1*aod700 - tb0",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17202,
+   "end": 17235,
+   "before": "0.00925*aod700**2 + 0.0148*aod700",
+   "after": "0.00925*aod700**2 - 0.0148*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17238,
+   "end": 17244,
+   "before": "0.0172",
+   "after": "0.172",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17254,
+   "end": 17287,
+   "before": "-0.7565*aod700**2 + 0.5057*aod700",
+   "after": "-0.7565*aod700**2 - 0.5057*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17290,
+   "end": 17296,
+   "before": "0.4557",
+   "after": "4.557",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17440,
+   "end": 17462,
+   "before": "1.24 + 0.047*np.log(w)",
+   "after": "1.24 - 0.047*np.log(w)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17495,
+   "end": 17517,
+   "before": "0.27 + 0.043*np.log(w)",
+   "after": "0.27 - 0.043*np.log(w)",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 536,
+   "start": 17561,
+   "end": 17564,
+   "before": "0.1",
+   "after": "1",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 537,
+   "start": 17576,
+   "end": 17592,
+   "before": "tg1*aod700 + tg0",
+   "after": "tg1*aod700 - tg0",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17703,
+   "end": 17755,
+   "before": "-0.0147*np.log(w) - 0.3079*aod700**2 + 0.2846*aod700",
+   "after": "-0.0147*np.log(w) - 0.3079*aod700**2 - 0.2846*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17758,
+   "end": 17764,
+   "before": "0.3798",
+   "after": "3.798",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 567,
+   "start": 18370,
+   "end": 18374,
+   "before": "0.05",
+   "after": "0.5",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 572,
+   "start": 18584,
+   "end": 18596,
+   "before": "86*w - 13800",
+   "after": "(13800 - (86*w))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 572,
+   "start": 18598,
+   "end": 18612,
+   "before": "-0.21*w + 11.6",
+   "after": "-0.21*w - 11.6",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18623,
+   "end": 18637,
+   "before": "-3.11*w + 79.4",
+   "after": "-3.11*w - 79.4",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18639,
+   "end": 18652,
+   "before": "0.27*w - 20.7",
+   "after": "(20.7 - (0.27*w))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18663,
+   "end": 18677,
+   "before": "-0.23*w + 74.8",
+   "after": "-0.23*w - 74.8",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18679,
+   "end": 18694,
+   "before": "-0.134*w + 15.5",
+   "after": "-0.134*w - 15.5",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18705,
+   "end": 18719,
+   "before": "0.092*w - 8.86",
+   "after": "(8.86 - (0.092*w))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18721,
+   "end": 18736,
+   "before": "0.0554*w - 5.71",
+   "after": "(5.71 - (0.0554*w))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18747,
+   "end": 18762,
+   "before": "0.0042*w + 3.12",
+   "after": "0.0042*w - 3.12",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18764,
+   "end": 18779,
+   "before": "0.0057*w + 2.94",
+   "after": "0.0057*w - 2.94",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 596,
+   "start": 19295,
+   "end": 19310,
+   "before": "18 + 152*aod700",
+   "after": "18 - 152*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19320,
+   "end": 19358,
+   "before": "-0.337*aod700**2 + 0.63*aod700 + 0.116",
+   "after": "-0.337*aod700**2 + 0.63*aod700 - 0.116",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 283,
+   "start": 9459,
+   "end": 9461,
+   "before": "1:",
+   "after": ":",
+   "kind": "off by one",
+   "meaning": "the first item is not left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 291,
+   "start": 9680,
+   "end": 9719,
+   "before": "np.cumsum(mdays) - np.array(mdays) / 2.",
+   "after": "((np.array(mdays) / 2.) - np.cumsum(mdays))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 330,
+   "start": 11103,
+   "end": 11112,
+   "before": "1 / scale",
+   "after": "(1 * scale)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 340,
+   "start": 11615,
+   "end": 11632,
+   "before": "index - outputmax",
+   "after": "(outputmax - index)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 340,
+   "start": 11636,
+   "end": 11644,
+   "before": "0.500001",
+   "after": "5.00001",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 345,
+   "start": 11743,
+   "end": 11761,
+   "before": "-index <= 0.500001",
+   "after": "(-index) < 0.500001",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 480,
+   "start": 16181,
+   "end": 16211,
+   "before": "np.radians(apparent_elevation)",
+   "after": "apparent_elevation",
+   "kind": "angle",
+   "meaning": "degrees and radians are mixed up"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 482,
+   "start": 16238,
+   "end": 16255,
+   "before": "-taub/sin_elev**b",
+   "after": "((-taub) * (sin_elev**b))",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 484,
+   "start": 16333,
+   "end": 16350,
+   "before": "-taud/sin_elev**d",
+   "after": "((-taud) * (sin_elev**d))",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 500,
+   "start": 16691,
+   "end": 16697,
+   "before": "0.0051",
+   "after": "0.051",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 501,
+   "start": 16718,
+   "end": 16723,
+   "before": "0.032",
+   "after": "0.32",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 502,
+   "start": 16744,
+   "end": 16748,
+   "before": "0.56",
+   "after": "5.6",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16936,
+   "end": 16940,
+   "before": "1.82",
+   "after": "18.2",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16961,
+   "end": 16967,
+   "before": "0.0071",
+   "after": "0.071",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16968,
+   "end": 16980,
+   "before": "np.log(w)**2",
+   "after": "np.log(w)",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 16991,
+   "end": 16995,
+   "before": "0.33",
+   "after": "3.3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 17016,
+   "end": 17022,
+   "before": "0.0096",
+   "after": "0.096",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 17023,
+   "end": 17035,
+   "before": "np.log(w)**2",
+   "after": "np.log(w)",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 513,
+   "start": 17046,
+   "end": 17052,
+   "before": "0.0089",
+   "after": "0.089",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 515,
+   "start": 17097,
+   "end": 17103,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 526,
+   "start": 17311,
+   "end": 17317,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17440,
+   "end": 17444,
+   "before": "1.24",
+   "after": "12.4",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17465,
+   "end": 17471,
+   "before": "0.0061",
+   "after": "0.061",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17472,
+   "end": 17484,
+   "before": "np.log(w)**2",
+   "after": "np.log(w)",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17495,
+   "end": 17499,
+   "before": "0.27",
+   "after": "2.7",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17520,
+   "end": 17526,
+   "before": "0.0090",
+   "after": "0.090",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17527,
+   "end": 17539,
+   "before": "np.log(w)**2",
+   "after": "np.log(w)",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 536,
+   "start": 17550,
+   "end": 17556,
+   "before": "0.0079",
+   "after": "0.079",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 537,
+   "start": 17599,
+   "end": 17605,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17703,
+   "end": 17739,
+   "before": "-0.0147*np.log(w) - 0.3079*aod700**2",
+   "after": "((0.3079*aod700**2) - (-0.0147*np.log(w)))",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 572,
+   "start": 18608,
+   "end": 18612,
+   "before": "11.6",
+   "after": "116",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18633,
+   "end": 18637,
+   "before": "79.4",
+   "after": "794",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18648,
+   "end": 18652,
+   "before": "20.7",
+   "after": "207",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18673,
+   "end": 18677,
+   "before": "74.8",
+   "after": "748",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18690,
+   "end": 18694,
+   "before": "15.5",
+   "after": "155",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18715,
+   "end": 18719,
+   "before": "8.86",
+   "after": "88.6",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18732,
+   "end": 18736,
+   "before": "5.71",
+   "after": "57.1",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18758,
+   "end": 18762,
+   "before": "3.12",
+   "after": "31.2",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18775,
+   "end": 18779,
+   "before": "2.94",
+   "after": "29.4",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 583,
+   "start": 19054,
+   "end": 19060,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19320,
+   "end": 19350,
+   "before": "-0.337*aod700**2 + 0.63*aod700",
+   "after": "-0.337*aod700**2 - 0.63*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19353,
+   "end": 19358,
+   "before": "0.116",
+   "after": "1.16",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19364,
+   "end": 19370,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 290,
+   "start": 9626,
+   "end": 9651,
+   "before": "-calendar.mdays[-1] / 2.0",
+   "after": "(-calendar.mdays[-1])",
+   "kind": "factor of two",
+   "meaning": "a factor of two is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 291,
+   "start": 9699,
+   "end": 9719,
+   "before": "np.array(mdays) / 2.",
+   "after": "np.array(mdays)",
+   "kind": "factor of two",
+   "meaning": "a factor of two is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 292,
+   "start": 9744,
+   "end": 9775,
+   "before": "ydays + calendar.mdays[1] / 2.0",
+   "after": "ydays - calendar.mdays[1] / 2.0",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 345,
+   "start": 11743,
+   "end": 11749,
+   "before": "-index",
+   "after": "index",
+   "kind": "sign",
+   "meaning": "a minus sign is lost"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 345,
+   "start": 11753,
+   "end": 11761,
+   "before": "0.500001",
+   "after": "5.00001",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 482,
+   "start": 16238,
+   "end": 16243,
+   "before": "-taub",
+   "after": "taub",
+   "kind": "sign",
+   "meaning": "a minus sign is lost"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 483,
+   "start": 16280,
+   "end": 16297,
+   "before": "-taug/sin_elev**g",
+   "after": "((-taug) * (sin_elev**g))",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 484,
+   "start": 16333,
+   "end": 16338,
+   "before": "-taud",
+   "after": "taud",
+   "kind": "sign",
+   "meaning": "a minus sign is lost"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16765,
+   "end": 16791,
+   "before": "i02*aod700**2 + i01*aod700",
+   "after": "i02*aod700**2 - i01*aod700",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16800,
+   "end": 16805,
+   "before": "0.071",
+   "after": "0.71",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16806,
+   "end": 16812,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16943,
+   "end": 16948,
+   "before": "0.056",
+   "after": "0.56",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16949,
+   "end": 16955,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 511,
+   "start": 16968,
+   "end": 16974,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 16998,
+   "end": 17003,
+   "before": "0.045",
+   "after": "0.45",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 17004,
+   "end": 17010,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 512,
+   "start": 17023,
+   "end": 17029,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 515,
+   "start": 17104,
+   "end": 17108,
+   "before": "p/p0",
+   "after": "(p * p0)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17202,
+   "end": 17209,
+   "before": "0.00925",
+   "after": "0.0925",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17210,
+   "end": 17219,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 523,
+   "start": 17222,
+   "end": 17228,
+   "before": "0.0148",
+   "after": "0.148",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17262,
+   "end": 17271,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17274,
+   "end": 17280,
+   "before": "0.5057",
+   "after": "5.057",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17447,
+   "end": 17452,
+   "before": "0.047",
+   "after": "0.47",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17453,
+   "end": 17459,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 534,
+   "start": 17472,
+   "end": 17478,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17502,
+   "end": 17507,
+   "before": "0.043",
+   "after": "0.43",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17508,
+   "end": 17514,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 535,
+   "start": 17527,
+   "end": 17533,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 537,
+   "start": 17606,
+   "end": 17610,
+   "before": "p/p0",
+   "after": "(p * p0)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17742,
+   "end": 17748,
+   "before": "0.2846",
+   "after": "2.846",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18639,
+   "end": 18643,
+   "before": "0.27",
+   "after": "2.7",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18705,
+   "end": 18710,
+   "before": "0.092",
+   "after": "0.92",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 575,
+   "start": 18721,
+   "end": 18727,
+   "before": "0.0554",
+   "after": "0.554",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18747,
+   "end": 18753,
+   "before": "0.0042",
+   "after": "0.042",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 576,
+   "start": 18764,
+   "end": 18770,
+   "before": "0.0057",
+   "after": "0.057",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 577,
+   "start": 18791,
+   "end": 18795,
+   "before": "0.83",
+   "after": "8.3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 577,
+   "start": 18818,
+   "end": 18822,
+   "before": "0.71",
+   "after": "7.1",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 582,
+   "start": 18953,
+   "end": 19007,
+   "before": "tds[4]*aod700**4 + tds[3]*aod700**3 + tds[2]*aod700**2",
+   "after": "tds[4]*aod700**4 + tds[3]*aod700**3 - tds[2]*aod700**2",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 583,
+   "start": 19061,
+   "end": 19065,
+   "before": "p/p0",
+   "after": "(p * p0)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19371,
+   "end": 19375,
+   "before": "p/p0",
+   "after": "(p * p0)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 290,
+   "start": 9626,
+   "end": 9645,
+   "before": "-calendar.mdays[-1]",
+   "after": "calendar.mdays[-1]",
+   "kind": "sign",
+   "meaning": "a minus sign is lost"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 290,
+   "start": 9648,
+   "end": 9651,
+   "before": "2.0",
+   "after": "20",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 291,
+   "start": 9717,
+   "end": 9719,
+   "before": "2.",
+   "after": "20",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 292,
+   "start": 9752,
+   "end": 9775,
+   "before": "calendar.mdays[1] / 2.0",
+   "after": "calendar.mdays[1]",
+   "kind": "factor of two",
+   "meaning": "a factor of two is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 483,
+   "start": 16280,
+   "end": 16285,
+   "before": "-taug",
+   "after": "taug",
+   "kind": "sign",
+   "meaning": "a minus sign is lost"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16813,
+   "end": 16817,
+   "before": "p/p0",
+   "after": "(p * p0)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 524,
+   "start": 17255,
+   "end": 17261,
+   "before": "0.7565",
+   "after": "7.565",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17711,
+   "end": 17717,
+   "before": "np.log",
+   "after": "np.log10",
+   "kind": "logarithm",
+   "meaning": "log10 is used in place of log"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17723,
+   "end": 17729,
+   "before": "0.3079",
+   "after": "3.079",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17730,
+   "end": 17739,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 572,
+   "start": 18599,
+   "end": 18603,
+   "before": "0.21",
+   "after": "2.1",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 573,
+   "start": 18624,
+   "end": 18628,
+   "before": "3.11",
+   "after": "31.1",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18664,
+   "end": 18668,
+   "before": "0.23",
+   "after": "2.3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 574,
+   "start": 18680,
+   "end": 18685,
+   "before": "0.134",
+   "after": "1.34",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 577,
+   "start": 18810,
+   "end": 18814,
+   "before": "17.2",
+   "after": "172",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 577,
+   "start": 18837,
+   "end": 18841,
+   "before": "15.0",
+   "after": "150",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 582,
+   "start": 18953,
+   "end": 18988,
+   "before": "tds[4]*aod700**4 + tds[3]*aod700**3",
+   "after": "tds[4]*aod700**4 - tds[3]*aod700**3",
+   "kind": "sign",
+   "meaning": "a plus became a minus"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19327,
+   "end": 19336,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19339,
+   "end": 19343,
+   "before": "0.63",
+   "after": "6.3",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 292,
+   "start": 9772,
+   "end": 9775,
+   "before": "2.0",
+   "after": "20",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 503,
+   "start": 16769,
+   "end": 16778,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 545,
+   "start": 17704,
+   "end": 17710,
+   "before": "0.0147",
+   "after": "0.147",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 582,
+   "start": 18998,
+   "end": 19007,
+   "before": "aod700**2",
+   "after": "aod700",
+   "kind": "power",
+   "meaning": "a square is left out"
+  },
+  {
+   "path": "pvlib/clearsky.py",
+   "line": 597,
+   "start": 19321,
+   "end": 19326,
+   "before": "0.337",
+   "after": "3.37",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  }
+ ],
+ "fix": "8fe6a43b",
+ "number": 1242,
+ "error": "detect_clearsky: slope was right only for data taken every minute",
+ "wrong_lines": {
+  "pvlib/clearsky.py": [
+   655,
+   661,
+   663,
+   664,
+   665
+  ]
+ },
+ "already_failing": [
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_aod700",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_dni_extra",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_series",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_precipitable_water",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_pressure",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_return_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_neg_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_series_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_small_scalar_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_aod_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_apparent_elevation",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_dni_extra",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_pressure",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_ephem",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_spa"
+ ]
+}

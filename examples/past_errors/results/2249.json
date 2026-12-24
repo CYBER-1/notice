@@ -1,0 +1,442 @@
+{
+ "possible": 3684,
+ "tests": 1394,
+ "planted": 23,
+ "noticed": 18,
+ "wrong_answers": 1,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 417,
+    "start": 10208,
+    "end": 10214,
+    "before": "1524.5",
+    "after": "15245",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 416,
+    "start": 10135,
+    "end": 10141,
+    "before": "365.25",
+    "after": "3652.5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 416,
+    "start": 10165,
+    "end": 10172,
+    "before": "30.6001",
+    "after": "306.001",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 817,
+    "start": 25131,
+    "end": 25169,
+    "before": "julian_ephemeris_millennium**4 / 15300",
+    "after": "((julian_ephemeris_millennium**4) * 15300)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": false,
+   "tests": 204,
+   "change": {
+    "test": "pvlib/tests/test_solarposition.py::test_spa_array_delta_t[nrel_numba]",
+    "function": "get_solarposition (equation_of_time)",
+    "before": -3.1958742033166345,
+    "after": -3.2038487028403324,
+    "size": 0.0024952482533330193
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1287,
+    "start": 41979,
+    "end": 41991,
+    "before": "(y-1000)/100",
+    "after": "((y-1000) * 100)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 815,
+    "start": 25039,
+    "end": 25069,
+    "before": "julian_ephemeris_millennium**2",
+    "after": "julian_ephemeris_millennium",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 601,
+    "start": 16187,
+    "end": 16198,
+    "before": "e0*1.0/3600",
+    "after": "((e0*1.0) * 3600)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 212,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 800,
+    "start": 24510,
+    "end": 24549,
+    "before": "np.radians(topocentric_sun_declination)",
+    "after": "topocentric_sun_declination",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 607,
+    "start": 16341,
+    "end": 16367,
+    "before": "3600 * earth_radius_vector",
+    "after": "(earth_radius_vector / 3600)",
+    "kind": "conversion",
+    "meaning": "divides where it should multiply"
+   },
+   "noticed": true,
+   "tests": 212,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 703,
+    "start": 20108,
+    "end": 20114,
+    "before": "-xterm",
+    "after": "xterm",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 725,
+    "start": 21134,
+    "end": 21172,
+    "before": "np.radians(geocentric_sun_declination)",
+    "after": "geocentric_sun_declination",
+    "kind": "angle",
+    "meaning": "degrees and radians are mixed up"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 601,
+    "start": 16190,
+    "end": 16193,
+    "before": "1.0",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 212,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 620,
+    "start": 16817,
+    "end": 16837,
+    "before": "julian_day - 2451545",
+    "after": "(2451545 - julian_day)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 212,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1300,
+    "start": 42433,
+    "end": 42439,
+    "before": "y-1700",
+    "after": "(1700 - y)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": false,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 276,
+    "start": 6933,
+    "end": 6936,
+    "before": "1.2",
+    "after": "12",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1394,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 672,
+    "start": 19035,
+    "end": 19071,
+    "before": "8.794 / (3600 * earth_radius_vector)",
+    "after": "(8.794 * (3600 * earth_radius_vector))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1161,
+    "start": 37800,
+    "end": 37815,
+    "before": "m[0] + H0 / 360",
+    "after": "m[0] - H0 / 360",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1173,
+    "start": 38104,
+    "end": 38114,
+    "before": "abs(a) > 2",
+    "after": "abs(a) >= 2",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1186,
+    "start": 38579,
+    "end": 38588,
+    "before": "Hp >= 180",
+    "after": "Hp > 180",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 471,
+    "start": 11783,
+    "end": 11810,
+    "before": "l0 + l1 * jme + l2 * jme**2",
+    "after": "l0 + l1 * jme - l2 * jme**2",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 212,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 825,
+    "start": 25459,
+    "end": 25489,
+    "before": "sun_mean_longitude - 0.0057183",
+    "after": "(0.0057183 - sun_mean_longitude)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 204,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1315,
+    "start": 42974,
+    "end": 42994,
+    "before": "7.62+0.5737*(y-1860)",
+    "after": "7.62 - 0.5737*(y-1860)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spa.py",
+    "line": 1180,
+    "start": 38385,
+    "end": 38390,
+    "before": "b - a",
+    "after": "(a - b)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  }
+ ],
+ "unreached": [
+  {
+   "path": "pvlib/spa.py",
+   "line": 851,
+   "start": 26281,
+   "end": 26298,
+   "before": "unixtime.shape[0]",
+   "after": "unixtime.shape[0] - 1",
+   "kind": "off by one",
+   "meaning": "the last step of a loop is skipped"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 942,
+   "start": 29934,
+   "end": 29954,
+   "before": "ulength < numthreads",
+   "after": "ulength <= numthreads",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 945,
+   "start": 29993,
+   "end": 30008,
+   "before": "numthreads <= 1",
+   "after": "numthreads < 1",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 952,
+   "start": 30313,
+   "end": 30314,
+   "before": "1",
+   "after": "0",
+   "kind": "axis",
+   "meaning": "rows and columns are mixed up"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 409,
+   "start": 9896,
+   "end": 9902,
+   "before": "year-1",
+   "after": "(1 - year)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 1261,
+   "start": 41122,
+   "end": 41133,
+   "before": "year > 3000",
+   "after": "year >= 3000",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  },
+  {
+   "path": "pvlib/spa.py",
+   "line": 1261,
+   "start": 41138,
+   "end": 41150,
+   "before": "year < -1999",
+   "after": "year <= (-1999)",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  }
+ ],
+ "fix": "943fcbe9",
+ "number": 2249,
+ "error": "julian_day_dt: ten days out before the year 1582",
+ "wrong_lines": {
+  "pvlib/spa.py": [
+   416,
+   417
+  ]
+ },
+ "already_failing": []
+}

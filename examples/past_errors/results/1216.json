@@ -1,0 +1,375 @@
+{
+ "possible": 2939,
+ "tests": 979,
+ "planted": 22,
+ "noticed": 17,
+ "wrong_answers": 1,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1997,
+    "start": 73475,
+    "end": 73480,
+    "before": "1.121",
+    "after": "11.21",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 10,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 1997,
+    "start": 73489,
+    "end": 73498,
+    "before": "0.0002677",
+    "after": "0.002677",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 10,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2119,
+    "start": 77200,
+    "end": 77216,
+    "before": "Tcell_K - Tref_K",
+    "after": "(Tref_K - Tcell_K)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2265,
+    "start": 81879,
+    "end": 81895,
+    "before": "n_duplicates > 0",
+    "after": "n_duplicates >= 0",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 11,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2007,
+    "start": 73856,
+    "end": 73861,
+    "before": "1.121",
+    "after": "11.21",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 979,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 3014,
+    "start": 109624,
+    "end": 109625,
+    "before": "1",
+    "after": "0",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 84,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2113,
+    "start": 77056,
+    "end": 77069,
+    "before": "1.6021766e-19",
+    "after": "1.6021766e-18",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2974,
+    "start": 108220,
+    "end": 108229,
+    "before": "size <= 1",
+    "after": "size < 1",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": true,
+   "tests": 14,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2132,
+    "start": 77649,
+    "end": 77666,
+    "before": "R_sh_0 - Rsh_base",
+    "after": "(Rsh_base - R_sh_0)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2129,
+    "start": 77518,
+    "end": 77585,
+    "before": "(R_sh_ref - R_sh_0 * np.exp(-R_sh_exp)) / (1.0 - np.exp(-R_sh_exp))",
+    "after": "((R_sh_ref - R_sh_0 * np.exp(-R_sh_exp)) * (1.0 - np.exp(-R_sh_exp)))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 3063,
+    "start": 111233,
+    "end": 111238,
+    "before": "0.001",
+    "after": "0.01",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 18,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 3019,
+    "start": 109784,
+    "end": 109787,
+    "before": "25.",
+    "after": "250",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 979,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2117,
+    "start": 77144,
+    "end": 77162,
+    "before": "temp_cell + 273.15",
+    "after": "temp_cell - 273.15",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2415,
+    "start": 87803,
+    "end": 87808,
+    "before": "Ee**2",
+    "after": "Ee",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 61,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2977,
+    "start": 108354,
+    "end": 108363,
+    "before": "size <= 1",
+    "after": "size < 1",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 14,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2716,
+    "start": 98375,
+    "end": 98378,
+    "before": "2.0",
+    "after": "20",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2400,
+    "start": 87340,
+    "end": 87358,
+    "before": "temp_cell + 273.15",
+    "after": "temp_cell - 273.15",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 61,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2129,
+    "start": 77574,
+    "end": 77583,
+    "before": "-R_sh_exp",
+    "after": "R_sh_exp",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 15,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2426,
+    "start": 88197,
+    "end": 88217,
+    "before": "temp_cell - temp_ref",
+    "after": "(temp_ref - temp_cell)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 61,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2722,
+    "start": 98548,
+    "end": 98610,
+    "before": "(11.0 - np.logspace(np.log10(11.0), 0.0, ivcurve_pnts)) / 10.0",
+    "after": "((11.0 - np.logspace(np.log10(11.0), 0.0, ivcurve_pnts)) * 10.0)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": {
+    "test": "pvlib/tests/test_singlediode.py::test_newton_fs_495[brentq]",
+    "function": "singlediode (v)",
+    "before": 14.223266150754975,
+    "after": Infinity,
+    "size": Infinity
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 3012,
+    "start": 109484,
+    "end": 109485,
+    "before": "1",
+    "after": "0",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 84,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/pvsystem.py",
+    "line": 2431,
+    "start": 88311,
+    "end": 88349,
+    "before": "module['C4']*Ee + module['C5']*(Ee**2)",
+    "after": "module['C4']*Ee - module['C5']*(Ee**2)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 61,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "5b0b15ae",
+ "number": 1216,
+ "error": "calcparams_cec: ignored the values passed in and used its defaults",
+ "wrong_lines": {
+  "pvlib/pvsystem.py": [
+   1997,
+   1998
+  ]
+ },
+ "already_failing": [
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_aod700",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_dni_extra",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_nans_series",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_precipitable_water",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_pressure",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_return_arrays",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_scalar_neg_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_series_elevation",
+  "pvlib/tests/test_clearsky.py::test_simplified_solis_small_scalar_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_aod_pw",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_apparent_elevation",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_dni_extra",
+  "pvlib/tests/test_location.py::test_get_clearsky_simplified_solis_pressure",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_ephem",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_spa"
+ ]
+}

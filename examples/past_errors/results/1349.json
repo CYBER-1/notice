@@ -1,0 +1,371 @@
+{
+ "possible": 3135,
+ "tests": 1030,
+ "planted": 21,
+ "noticed": 20,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 363,
+    "start": 17424,
+    "end": 17440,
+    "before": "cosd(aoi) / cosZ",
+    "after": "(cosd(aoi) * cosZ)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 124,
+    "start": 6753,
+    "end": 6797,
+    "before": "relative_airmass * surface_pressure / 101300",
+    "after": "((relative_airmass * surface_pressure) * 101300)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 320,
+    "start": 15423,
+    "end": 15428,
+    "before": "1.459",
+    "after": "14.59",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 319,
+    "start": 15371,
+    "end": 15377,
+    "before": "0.3824",
+    "after": "3.824",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 145,
+    "start": 7725,
+    "end": 7737,
+    "before": "-ozone_coeff",
+    "after": "ozone_coeff",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 129,
+    "start": 7060,
+    "end": 7096,
+    "before": "115.6406 - 1.3366 / wavelength_um**2",
+    "after": "((1.3366 / wavelength_um**2) - 115.6406)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 319,
+    "start": 15386,
+    "end": 15392,
+    "before": "0.5874",
+    "after": "5.874",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 322,
+    "start": 15551,
+    "end": 15554,
+    "before": "0.5",
+    "after": "5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 151,
+    "start": 8039,
+    "end": 8043,
+    "before": "0.45",
+    "after": "4.5",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 321,
+    "start": 15486,
+    "end": 15525,
+    "before": "0.5 * np.exp((AFS + BFS * cosZ) * cosZ)",
+    "after": "np.exp((AFS + BFS * cosZ) * cosZ)",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 322,
+    "start": 15584,
+    "end": 15587,
+    "before": "1.8",
+    "after": "18",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 129,
+    "start": 7028,
+    "end": 7098,
+    "before": "-airmass / (wavelength_um**4 * (115.6406 - 1.3366 / wavelength_um**2))",
+    "after": "((-airmass) * (wavelength_um**4 * (115.6406 - 1.3366 / wavelength_um**2)))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 352,
+    "start": 17036,
+    "end": 17050,
+    "before": "Id * cosZ + Ir",
+    "after": "Id * cosZ - Ir",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 303,
+    "start": 14658,
+    "end": 14664,
+    "before": "np.log",
+    "after": "np.log10",
+    "kind": "logarithm",
+    "meaning": "log10 is used in place of log"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 129,
+    "start": 7028,
+    "end": 7036,
+    "before": "-airmass",
+    "after": "airmass",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 320,
+    "start": 15438,
+    "end": 15459,
+    "before": "0.1595 + ALG * 0.4129",
+    "after": "0.1595 - ALG * 0.4129",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 319,
+    "start": 15354,
+    "end": 15393,
+    "before": "0.0783 + ALG * (-0.3824 - ALG * 0.5874)",
+    "after": "0.0783 - ALG * (-0.3824 - ALG * 0.5874)",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 318,
+    "start": 15296,
+    "end": 15324,
+    "before": "1 - aerosol_asymmetry_factor",
+    "after": "(aerosol_asymmetry_factor - 1)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 129,
+    "start": 7060,
+    "end": 7068,
+    "before": "115.6406",
+    "after": "1156.406",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 371,
+    "start": 17807,
+    "end": 17821,
+    "before": "Id * cosZ + Is",
+    "after": "Id * cosZ - Is",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": false,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/spectrum/spectrl2.py",
+    "line": 347,
+    "start": 16869,
+    "end": 16905,
+    "before": "common_factor * (1 - Tr**0.95) * 0.5",
+    "after": "(common_factor * (1 - Tr**0.95))",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  }
+ ],
+ "unreached": [
+  {
+   "path": "pvlib/spectrum/spectrl2.py",
+   "line": 25,
+   "start": 977,
+   "end": 982,
+   "before": "980.0",
+   "after": "9800",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/spectrum/spectrl2.py",
+   "line": 40,
+   "start": 2026,
+   "end": 2031,
+   "before": "0.767",
+   "after": "7.67",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/spectrum/spectrl2.py",
+   "line": 54,
+   "start": 2942,
+   "end": 2946,
+   "before": "1.48",
+   "after": "14.8",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  }
+ ],
+ "fix": "79454c4c",
+ "number": 1349,
+ "error": "spectrl2: negative light when the sun is behind the panel",
+ "wrong_lines": {
+  "pvlib/spectrum/spectrl2.py": [
+   360,
+   361,
+   362,
+   363
+  ]
+ },
+ "already_failing": [
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_ephem",
+  "pvlib/tests/test_solarposition.py::test_sun_rise_set_transit_spa"
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "possible": 3716,
+ "tests": 1420,
+ "planted": 21,
+ "noticed": 14,
+ "wrong_answers": 3,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 881,
+    "start": 33277,
+    "end": 33286,
+    "before": "0.0002677",
+    "after": "0.002677",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 1,
+   "change": {
+    "test": "pvlib/tests/ivtools/test_sdm.py::test_fit_desoto_sandia",
+    "function": "fit_desoto_sandia (dEgdT)",
+    "before": 0.0002677,
+    "after": 0.002677,
+    "size": 9.0
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1080,
+    "start": 40231,
+    "end": 40232,
+    "before": "0",
+    "after": "1",
+    "kind": "axis",
+    "meaning": "rows and columns are mixed up"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1104,
+    "start": 41300,
+    "end": 41352,
+    "before": "convergeparam['vmperrstd'] / prevparams['vmperrstd']",
+    "after": "(convergeparam['vmperrstd'] * prevparams['vmperrstd'])",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1175,
+    "start": 44513,
+    "end": 44524,
+    "before": "(1 + z) / z",
+    "after": "((1 + z) * z)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 10,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1114,
+    "start": 41983,
+    "end": 41985,
+    "before": "1.",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 448,
+    "start": 16833,
+    "end": 16844,
+    "before": "tc + 273.15",
+    "after": "tc - 273.15",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 311,
+    "start": 11472,
+    "end": 11533,
+    "before": "1.0 + (Io * Rs / a) * np.exp((Vmp + Imp * Rs) / a) + Rs / Rsh",
+    "after": "1.0 + (Io * Rs / a) * np.exp((Vmp + Imp * Rs) / a) - Rs / Rsh",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 773,
+    "start": 29135,
+    "end": 29137,
+    "before": "1.",
+    "after": "10",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 912,
+    "start": 34282,
+    "end": 34290,
+    "before": "ee > 400",
+    "after": "ee >= 400",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": {
+    "test": "pvlib/tests/ivtools/test_sdm.py::test_fit_desoto_sandia",
+    "function": "fit_desoto_sandia (R_s)",
+    "before": 0.9995297746791284,
+    "after": 0.9990205965674198,
+    "size": 0.0005094176527878256
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 845,
+    "start": 32044,
+    "end": 32067,
+    "before": "const['q'] / const['k']",
+    "after": "(const['q'] * const['k'])",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 310,
+    "start": 11406,
+    "end": 11457,
+    "before": "(Io / a) * np.exp((Vmp + Imp * Rs) / a) + 1.0 / Rsh",
+    "after": "(Io / a) * np.exp((Vmp + Imp * Rs) / a) - 1.0 / Rsh",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 746,
+    "start": 28260,
+    "end": 28305,
+    "before": "isc[j] + io[j] * np.expm1(isc[j] / nnsvth[j])",
+    "after": "isc[j] - io[j] * np.expm1(isc[j] / nnsvth[j])",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": {
+    "test": "pvlib/tests/ivtools/test_sdm.py::test_fit_pvsyst_sandia",
+    "function": "fit_pvsyst_sandia (rsh)",
+    "before": 246.2860925536879,
+    "after": 246.3013568882415,
+    "size": 2.7318388481698883e-06
+   }
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1175,
+    "start": 44552,
+    "end": 44568,
+    "before": "nnsvth * z / imp",
+    "after": "((nnsvth * z) * imp)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 10,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1001,
+    "start": 36935,
+    "end": 36946,
+    "before": "rsho - rshb",
+    "after": "(rshb - rsho)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 311,
+    "start": 11525,
+    "end": 11533,
+    "before": "Rs / Rsh",
+    "after": "(Rs * Rsh)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1286,
+    "start": 49033,
+    "end": 49047,
+    "before": "1. - np.log(x)",
+    "after": "(np.log(x) - 1.)",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": false,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 679,
+    "start": 25558,
+    "end": 25581,
+    "before": "const['q'] / const['k']",
+    "after": "(const['q'] * const['k'])",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 1069,
+    "start": 39659,
+    "end": 39679,
+    "before": "result['i_mp'] - imp",
+    "after": "(imp - result['i_mp'])",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": false,
+   "tests": 2,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 319,
+    "start": 11887,
+    "end": 11906,
+    "before": "EgRef/Tref - Eg2/T2",
+    "after": "((Eg2/T2) - (EgRef/Tref))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 626,
+    "start": 23414,
+    "end": 23437,
+    "before": "const['k'] / const['q']",
+    "after": "(const['k'] * const['q'])",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/ivtools/sdm.py",
+    "line": 860,
+    "start": 32615,
+    "end": 32618,
+    "before": "5.5",
+    "after": "55",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 1,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "b50b56f6",
+ "number": 2322,
+ "error": "fit_desoto_sandia: lost minus sign in a temperature coefficient",
+ "wrong_lines": {
+  "pvlib/ivtools/sdm.py": [
+   881
+  ]
+ },
+ "already_failing": []
+}

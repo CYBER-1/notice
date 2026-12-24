@@ -1,0 +1,137 @@
+373 mistakes went into the code, one at a time. The tests noticed 309.
+9 times, a test was given a wrong answer and passed. The other 55 changed no answer that a test was given.
+The code has 373 places for mistakes like these in lines that the tests run, and 57 more in lines that no test runs.
+
+WRONG ANSWERS THAT PASSED
+
+pyet/radiation.py:280  a decimal point is in the wrong place
+    def abtew(tmean, rs, k=0.53, clip_zero=True):
+    0.53  became  5.3
+    calculate_all (Abtew) gave 21.21, not 2.121. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:317  a decimal point is in the wrong place
+    def makkink(tmean, rs, pressure=None, elevation=None, k=0.65, clip_zero=True):
+    0.65  became  6.5
+    calculate_all (Makkink) gave 19.27, not 1.927. The tests that share given passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/rad_utils.py:206  a decimal point is in the wrong place
+    tmp3 = clip(tmp3, 0.05, 1)
+    0.05  became  0.5
+    calculate_all (Priestley-Taylor) gave 0.7722, not 1.738. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:942  a decimal point is in the wrong place
+    a=1.35,
+    1.35  became  13.5
+    calculate_all (Thom-Oliver) gave 0.3079, not 1.82. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:800  a decimal point is in the wrong place
+    a=1.35,
+    1.35  became  13.5
+    calculate_all (Kimberly-Penman) gave 1.752, not 3.557. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:911  multiplies where it should divide
+    + 1.4 * exp(-(((j - 173) / 58) ** 2))
+    (j - 173) / 58  became  ((j - 173) * 58)
+    calculate_all (Kimberly-Penman) gave 3.906, not 4.659. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:273  a square is left out
+    - 0.0011 * wind**2
+    wind**2  became  wind
+    calculate_all (FAO-24) gave 1.957, not 1.913. test_calculate_all passed.
+    A test that checks this number to within 1% would notice.
+
+pyet/rad_utils.py:313  a factor of two is left out
+    return (0.75 + (2 * 10**-5) * elevation) * ra
+    2 * 10**-5  became  (10**-5)
+    priestley_taylor gave 3.626, not 3.629. test_pt passed.
+    A test that checks this number to within 0.01% would notice.
+
+pyet/meteo_utils.py:519  a decimal point is in the wrong place
+    wind = wind.where(wind != 0, 0.0001)
+    0.0001  became  0.001
+    calculate_all (Thom-Oliver) gave 0.883, not 0.8832. test_calculate_all passed.
+    A test that checks this number to within 0.001% would notice.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+pyet/combination.py:38  2.042  became  20.42
+pyet/combination.py:40  4.903  became  49.03
+pyet/combination.py:67  0.25  became  2.5
+pyet/combination.py:68  0.5  became  5
+pyet/combination.py:206  0.25  became  2.5
+pyet/combination.py:207  0.5  became  5
+pyet/combination.py:356  0.0009  became  0.009
+pyet/combination.py:360  0.25  became  2.5
+pyet/combination.py:361  0.5  became  5
+pyet/combination.py:487  gamma * a_sh / a_s  became  ((gamma * a_sh) * a_s)
+pyet/combination.py:545  0.25  became  2.5
+pyet/combination.py:546  0.5  became  5
+pyet/combination.py:678  0.25  became  2.5
+pyet/combination.py:679  0.5  became  5
+pyet/combination.py:805  0.25  became  2.5
+pyet/combination.py:806  0.5  became  5
+pyet/combination.py:911  j - 173  became  (173 - j)
+pyet/combination.py:912  j - 243  became  (243 - j)
+pyet/combination.py:950  0.0009  became  0.009
+pyet/combination.py:955  0.25  became  2.5
+pyet/combination.py:956  0.5  became  5
+pyet/meteo_utils.py:8  1.013  became  10.13
+pyet/meteo_utils.py:362  dl / dl  became  (dl * dl)
+pyet/meteo_utils.py:363  sol_dec > 0  became  sol_dec >= 0
+pyet/meteo_utils.py:364  sol_dec < 0  became  sol_dec <= 0
+pyet/meteo_utils.py:424  0.12  became  1.2
+pyet/meteo_utils.py:424  0.002  became  0.02
+pyet/meteo_utils.py:456  co2 - 300  became  (300 - co2)
+pyet/meteo_utils.py:456  1 + srs * (co2 - 300)  became  1 - srs * (co2 - 300)
+pyet/meteo_utils.py:496  0.12  became  1.2
+pyet/rad_utils.py:13  2.042  became  20.42
+pyet/rad_utils.py:32  1.35  became  13.5
+pyet/rad_utils.py:33  0.35  became  3.5
+pyet/rad_utils.py:35  0.23  became  2.3
+pyet/rad_utils.py:36  0.25  became  2.5
+pyet/rad_utils.py:37  0.5  became  5
+pyet/rad_utils.py:196  0.001  became  0.01
+pyet/rad_utils.py:211  0.25  became  2.5
+pyet/rad_utils.py:211  0.23  became  2.3
+pyet/rad_utils.py:211  0.5  became  5
+pyet/radiation.py:50  check_rh(rh) >= 50  became  check_rh(rh) > 50
+pyet/radiation.py:450  (tmean + k2) >= 0  became  (tmean + k2) > 0
+pyet/temperature.py:18  0.65  became  6.5
+pyet/temperature.py:186  218.527  became  2185.27
+pyet/temperature.py:261  tmean / tmean  became  (tmean * tmean)
+pyet/utils.py:43  numpy.nanmax(rad) < 100  became  numpy.nanmax(rad) <= 100
+pyet/utils.py:56  numpy.nanmax(rh) > 1.0  became  numpy.nanmax(rh) >= 1.0
+pyet/utils.py:56  1.0  became  10
+pyet/utils.py:75  len(shape) > 1  became  len(shape) >= 1
+pyet/utils.py:78  numpy.mean  became  numpy.median
+pyet/utils.py:78  1.6  became  16
+pyet/utils.py:78  1.6  became  16
+pyet/utils.py:89  s >= 0  became  s > 0
+pyet/utils.py:119  arr.copy()  became  arr
+pyet/utils.py:121  arr.copy()  became  arr
+
+LINES NO TEST RUNS
+pyet/combination.py: 318, 620
+pyet/meteo_utils.py: 42, 460, 482, 484, 486, 487, 488, 491, 492, 493, 522, 523, 524, 525
+pyet/rad_utils.py: 203, 246
+pyet/radiation.py: 108
+pyet/temperature.py: 105, 113, 114, 115, 116, 117, 118, 263, 271, 273, 274
+pyet/utils.py: 37
+
+NOTICED, BY KIND
+    axis            3 of 3
+    boundary        2 of 10
+    conversion      81 of 85
+    decimal point   123 of 166
+    factor of two   5 of 6
+    power           12 of 13
+    shared data     0 of 2
+    sign            83 of 87
+    summary         0 of 1

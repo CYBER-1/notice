@@ -1,0 +1,34 @@
+99 mistakes went into the code, one at a time. The tests noticed 91.
+1 time, a test was given a wrong answer and passed. The other 7 changed no answer that a test was given.
+The code has 99 places for mistakes like these in lines that the tests run.
+
+WRONG ANSWERS THAT PASSED
+
+windpowerlib/power_curves.py:142  the edge case falls on the other side
+    while power_curve_wind_speeds.values[-1] < maximum_value:
+    power_curve_wind_speeds.values[-1] < maximum_value  became  power_curve_wind_speeds.values[-1] <= maximum_value
+    the length of smooth_power_curve (wind_speed) gave 41, not 40. test_smooth_power_curve passed.
+    A test that checks this number to within 1% would notice.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+windpowerlib/data.py:277  len(_) > 0  became  len(_) >= 0
+windpowerlib/data.py:281  len(_) < threshold * len(turbine_data)  became  len(_) <= (threshold * len(turbine_data))
+windpowerlib/data.py:285  len(broken_turbines_dict[curve_type]) > 0  became  len(broken_turbines_dict[curve_type]) >= 0
+windpowerlib/data.py:380  len(wt.power_curve) < min_pc_length  became  len(wt.power_curve) <= min_pc_length
+windpowerlib/power_curves.py:194  power_curve_wind_speed - wind_speed  became  (wind_speed - power_curve_wind_speed)
+windpowerlib/wind_farm.py:430  0.5  became  5
+windpowerlib/wind_speed.py:80  0.7 * obstacle_height > wind_speed_height  became  (0.7 * obstacle_height) >= wind_speed_height
+
+NOTICED, BY KIND
+    axis            7 of 7
+    boundary        1 of 7
+    conversion      18 of 18
+    decimal point   20 of 21
+    factor of two   3 of 3
+    logarithm       11 of 11
+    off by one      8 of 8
+    power           4 of 4
+    shared data     1 of 1
+    sign            18 of 19

@@ -1,0 +1,69 @@
+{
+ "possible": 3887,
+ "tests": 1528,
+ "planted": 0,
+ "noticed": 0,
+ "wrong_answers": 0,
+ "outcomes": [],
+ "unreached": [
+  {
+   "path": "pvlib/iotools/era5.py",
+   "line": 32,
+   "start": 624,
+   "end": 639,
+   "before": "temp_k - 273.15",
+   "after": "(273.15 - temp_k)",
+   "kind": "sign",
+   "meaning": "a difference is taken the wrong way round"
+  },
+  {
+   "path": "pvlib/iotools/era5.py",
+   "line": 36,
+   "start": 669,
+   "end": 677,
+   "before": "j / 3600",
+   "after": "(j * 3600)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/iotools/era5.py",
+   "line": 40,
+   "start": 708,
+   "end": 715,
+   "before": "m / 100",
+   "after": "(m * 100)",
+   "kind": "conversion",
+   "meaning": "multiplies where it should divide"
+  },
+  {
+   "path": "pvlib/iotools/era5.py",
+   "line": 32,
+   "start": 633,
+   "end": 639,
+   "before": "273.15",
+   "after": "2731.5",
+   "kind": "decimal point",
+   "meaning": "a decimal point is in the wrong place"
+  },
+  {
+   "path": "pvlib/iotools/era5.py",
+   "line": 168,
+   "start": 4920,
+   "end": 4955,
+   "before": "num_polls * poll_interval > timeout",
+   "after": "(num_polls * poll_interval) >= timeout",
+   "kind": "boundary",
+   "meaning": "the edge case falls on the other side"
+  }
+ ],
+ "fix": "d559e2ac",
+ "number": 2725,
+ "error": "ERA5 rain: metres to centimetres by dividing, not multiplying",
+ "wrong_lines": {
+  "pvlib/iotools/era5.py": [
+   40
+  ]
+ },
+ "already_failing": []
+}

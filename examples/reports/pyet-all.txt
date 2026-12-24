@@ -1,0 +1,508 @@
+370 mistakes went into the code, one at a time. The tests noticed 245.
+71 times, a test was given a wrong answer and passed. The other 54 changed no answer that a test was given.
+The code has 370 places for mistakes like these in lines that the tests run, and 57 more in lines that no test runs.
+
+WRONG ANSWERS THAT PASSED
+
+pyet/combination.py:912  multiplies where it should divide
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    (j - 243) / 80  became  ((j - 243) * 80)
+    calculate_all (Kimberly-Penman) gave infinity, not 0.4754. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:266  a decimal point is in the wrong place
+    pt = 4.95 * exp(0.062 * tmean) / 100
+    0.062  became  0.62
+    calculate_all (Hamon) gave 192,673, not 2.784. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:267  multiplies where it should divide
+    pet = c * (dl / 12) ** 2 * pt
+    dl / 12  became  (dl * 12)
+    calculate_all (Hamon) gave 63,560, not 3.065. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:266  multiplies where it should divide
+    pt = 4.95 * exp(0.062 * tmean) / 100
+    4.95 * exp(0.062 * tmean) / 100  became  ((4.95 * exp(0.062 * tmean)) * 100)
+    calculate_all (Hamon) gave 30,652, not 3.065. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:449  multiplies where it should divide
+    pet = ra * (tmean + k2) / lambd / k1
+    ra * (tmean + k2) / lambd / k1  became  ((ra * (tmean + k2) / lambd) * k1)
+    calculate_all (Oudin) gave 32,309, not 3.231. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1059  a plus became a minus
+    gamma1 = gamma * (1 + res_s / res_a)
+    1 + res_s / res_a  became  1 - res_s / res_a
+    calculate_all (Thom-Oliver) gave 624.9, not 1.298. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:911  a minus sign is lost
+    + 0.14 * exp(-(((j - 173) / 58) ** 2))
+    -(((j - 173) / 58) ** 2)  became  (((j - 173) / 58) ** 2)
+    calculate_all (Kimberly-Penman) gave 141, not 0.308. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:268  a decimal point is in the wrong place
+    1.066
+    1.066  became  10.66
+    calculate_all (FAO-24) gave 18.56, not 1.567. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:280  a decimal point is in the wrong place
+    def abtew(tmean, rs, k=0.53, clip_zero=True):
+    0.53  became  5.3
+    calculate_all (Abtew) gave 21.21, not 2.121. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:317  a decimal point is in the wrong place
+    def makkink(tmean, rs, pressure=None, elevation=None, k=0.65, clip_zero=True):
+    0.65  became  6.5
+    calculate_all (Makkink) gave 14.95, not 1.495. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:185  a decimal point is in the wrong place
+    c=13.97,
+    13.97  became  139.7
+    calculate_all (Hamon) gave 30.65, not 3.065. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:266  a decimal point is in the wrong place
+    pt = 4.95 * exp(0.062 * tmean) / 100
+    4.95  became  49.5
+    calculate_all (Hamon) gave 30.65, not 3.065. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:912  a difference is taken the wrong way round
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    j - 243  became  (243 - j)
+    calculate_all (Kimberly-Penman) gave 18.62, not 0.7037. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1088  a decimal point is in the wrong place
+    num2 = 2.5 * gamma * (es - ea) * w / den
+    2.5  became  25
+    calculate_all (Thom-Oliver) gave 25.21, not 3.229. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:940  a decimal point is in the wrong place
+    aw=2.6,
+    2.6  became  26
+    calculate_all (Thom-Oliver) gave 25.21, not 3.229. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:275  multiplies where it should divide
+    pet = -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd  became  ((dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w) * lambd)
+    calculate_all (FAO-24) gave 11.03, not 1.568. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:449  multiplies where it should divide
+    pet = ra * (tmean + k2) / lambd / k1
+    ra * (tmean + k2) / lambd  became  ((ra * (tmean + k2)) * lambd)
+    calculate_all (Oudin) gave 19.54, not 3.231. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:941  a decimal point is in the wrong place
+    bw=0.536,
+    0.536  became  5.36
+    calculate_all (Thom-Oliver) gave 17.45, not 3.324. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a decimal point is in the wrong place
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.52  became  5.2
+    calculate_all (Linacre) gave 14.47, not 0. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a decimal point is in the wrong place
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.6  became  6
+    calculate_all (Linacre) gave 13.6, not 0. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:61  a decimal point is in the wrong place
+    bw=0.537,
+    0.537  became  5.37
+    calculate_all (Penman) gave 10.04, not 2.624. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a decimal point is in the wrong place
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.009  became  0.09
+    calculate_all (Linacre) gave 14.21, not 4.411. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:270  a decimal point is in the wrong place
+    + 0.045 * wind
+    0.045  became  0.45
+    calculate_all (FAO-24) gave 4.809, not 1.514. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a difference is taken the wrong way round
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2  became  ((0.009 * tmax**2) - (0.52 * tmin + 0.6 * tmax))
+    calculate_all (Linacre) gave 13.51, not 4.411. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a difference is taken the wrong way round
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2  became  (2 - (0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2))
+    calculate_all (Linacre) gave 12.51, not 4.411. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:912  a decimal point is in the wrong place
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    0.605  became  6.05
+    calculate_all (Kimberly-Penman) gave 5.448, not 2.046. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a plus became a minus
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    0.52 * tmin + 0.6 * tmax  became  0.52 * tmin - 0.6 * tmax
+    calculate_all (Linacre) gave 11.01, not 4.411. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:912  a decimal point is in the wrong place
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    0.345  became  3.45
+    calculate_all (Kimberly-Penman) gave 3.671, not 0.49. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:910  a decimal point is in the wrong place
+    0.4
+    0.4  became  4
+    calculate_all (Kimberly-Penman) gave 4.295, not 2.046. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:275  multiplies where it should divide
+    pet = -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    dlt / (dlt + gamma)  became  (dlt * (dlt + gamma))
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:275  a difference is taken the wrong way round
+    pet = -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    1 - albedo  became  (albedo - 1)
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:223  a decimal point is in the wrong place
+    tmean, wind, rs, rh, pressure=None, elevation=None, albedo=0.23, clip_zero=True
+    0.23  became  2.3
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:269  multiplies where it should divide
+    - 0.13 * check_rh(rh) / 100
+    0.13 * check_rh(rh) / 100  became  ((0.13 * check_rh(rh)) * 100)
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:916  a difference is taken the wrong way round
+    num1 = dlt * (rn - g) / den
+    rn - g  became  (g - rn)
+    calculate_all (Kimberly-Penman) gave 0, not 2.248. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:272  multiplies where it should divide
+    - 0.315 * (rh / 100) ** 2
+    rh / 100  became  (rh * 100)
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:271  multiplies where it should divide
+    - 0.02 * rh / 100 * wind
+    0.02 * rh / 100  became  ((0.02 * rh) * 100)
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:275  a plus became a minus
+    pet = -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd  became  -0.3 - dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1088  a difference is taken the wrong way round
+    num2 = 2.5 * gamma * (es - ea) * w / den
+    es - ea  became  (ea - es)
+    calculate_all (Thom-Oliver) gave 0, not 3.327. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:275  a decimal point is in the wrong place
+    pet = -0.3 + dlt / (dlt + gamma) * check_rad(rs) * (1 - albedo) * w / lambd
+    0.3  became  3
+    calculate_all (FAO-24) gave 0, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:65  a decimal point is in the wrong place
+    albedo=0.23,
+    0.23  became  2.3
+    calculate_all (Penman) gave 0, not 2.72. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:803  a decimal point is in the wrong place
+    albedo=0.23,
+    0.23  became  2.3
+    calculate_all (Kimberly-Penman) gave 0, not 2.248. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1059  multiplies where it should divide
+    gamma1 = gamma * (1 + res_s / res_a)
+    res_s / res_a  became  (res_s * res_a)
+    calculate_all (Thom-Oliver) gave 0.003639, not 3.327. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:272  a decimal point is in the wrong place
+    - 0.315 * (rh / 100) ** 2
+    0.315  became  3.15
+    calculate_all (FAO-24) gave 0, not 1.533. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:953  a decimal point is in the wrong place
+    albedo=0.23,
+    0.23  became  2.3
+    calculate_all (Thom-Oliver) gave 0.008953, not 3.185. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1084  a plus became a minus
+    w = aw * (1 + bw * wind)
+    1 + bw * wind  became  1 - bw * wind
+    calculate_all (Thom-Oliver) gave 0.1842, not 3.324. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:800  a decimal point is in the wrong place
+    a=1.35,
+    1.35  became  13.5
+    calculate_all (Kimberly-Penman) gave 0.003054, not 1.791. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:269  a decimal point is in the wrong place
+    - 0.13 * check_rh(rh) / 100
+    0.13  became  1.3
+    calculate_all (FAO-24) gave 0.3723, not 1.514. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1087  a difference is taken the wrong way round
+    num1 = dlt * (rn - g) / den
+    rn - g  became  (g - rn)
+    calculate_all (Thom-Oliver) gave 0.9313, not 3.062. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:916  multiplies where it should divide
+    num1 = dlt * (rn - g) / den
+    dlt * (rn - g) / den  became  ((dlt * (rn - g)) * den)
+    calculate_all (Kimberly-Penman) gave 0.8183, not 2.157. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:917  a difference is taken the wrong way round
+    num2 = gamma * (es - ea) * w / den
+    es - ea  became  (ea - es)
+    calculate_all (Kimberly-Penman) gave 0.8255, not 2.136. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:271  a decimal point is in the wrong place
+    - 0.02 * rh / 100 * wind
+    0.02  became  0.2
+    calculate_all (FAO-24) gave 0.6136, not 1.448. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/rad_utils.py:206  a decimal point is in the wrong place
+    tmp3 = clip(tmp3, 0.05, 1)
+    0.05  became  0.5
+    calculate_all (Priestley-Taylor) gave 0.7722, not 1.738. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:942  a decimal point is in the wrong place
+    a=1.35,
+    1.35  became  13.5
+    calculate_all (Thom-Oliver) gave 0.3079, not 1.82. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1088  multiplies where it should divide
+    num2 = 2.5 * gamma * (es - ea) * w / den
+    2.5 * gamma * (es - ea) * w / den  became  ((2.5 * gamma * (es - ea) * w) * den)
+    calculate_all (Thom-Oliver) gave 0.9829, not 2.489. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:945  a decimal point is in the wrong place
+    croph=0.12,
+    0.12  became  1.2
+    calculate_all (Thom-Oliver) gave 3.931, not 2.585. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:171  a difference is taken the wrong way round
+    fk1 = asarray([fk[x - 1] for x in index.month])
+    x - 1  became  (1 - x)
+    calculate_all (Haude) gave 4.442, not 5.973. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:383  a square is left out
+    tdew = 0.52 * tmin + 0.6 * tmax - 0.009 * tmax**2 - 2
+    tmax**2  became  tmax
+    calculate_all (Linacre) gave 3.371, not 4.411. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:911  a decimal point is in the wrong place
+    + 0.14 * exp(-(((j - 173) / 58) ** 2))
+    0.14  became  1.4
+    calculate_all (Kimberly-Penman) gave 2.569, not 2.061. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:912  a plus became a minus
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    0.605 + 0.345 * exp((j - 243) / 80) ** 2  became  0.605 - 0.345 * exp((j - 243) / 80) ** 2
+    calculate_all (Kimberly-Penman) gave 0, not 0.5082. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:917  multiplies where it should divide
+    num2 = gamma * (es - ea) * w / den
+    gamma * (es - ea) * w / den  became  ((gamma * (es - ea) * w) * den)
+    calculate_all (Kimberly-Penman) gave 1.75, not 2.247. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:911  a square is left out
+    + 0.14 * exp(-(((j - 173) / 58) ** 2))
+    ((j - 173) / 58) ** 2  became  ((j - 173) / 58)
+    calculate_all (Kimberly-Penman) gave 1.452, not 0.9729. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/temperature.py:267  a square is left out
+    pet = c * (dl / 12) ** 2 * pt
+    (dl / 12) ** 2  became  (dl / 12)
+    calculate_all (Hamon) gave 2.11, not 2.74. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:1087  multiplies where it should divide
+    num1 = dlt * (rn - g) / den
+    dlt * (rn - g) / den  became  ((dlt * (rn - g)) * den)
+    calculate_all (Thom-Oliver) gave 2.041, not 2.585. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:912  a square is left out
+    + (0.605 + 0.345 * exp((j - 243) / 80) ** 2)
+    exp((j - 243) / 80) ** 2  became  exp((j - 243) / 80)
+    calculate_all (Kimberly-Penman) gave 0.2516, not 0.5073. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/combination.py:801  a decimal point is in the wrong place
+    b=-0.35,
+    0.35  became  3.5
+    calculate_all (Kimberly-Penman) gave 1.264, not 1.026. test_calculate_all passed.
+    A test that checks this number to within 10% would notice.
+
+pyet/radiation.py:272  a square is left out
+    - 0.315 * (rh / 100) ** 2
+    (rh / 100) ** 2  became  (rh / 100)
+    calculate_all (FAO-24) gave 1.43, not 1.569. test_calculate_all passed.
+    A test that checks this number to within 1% would notice.
+
+pyet/combination.py:943  a decimal point is in the wrong place
+    b=-0.35,
+    0.35  became  3.5
+    calculate_all (Thom-Oliver) gave 2.827, not 2.641. test_calculate_all passed.
+    A test that checks this number to within 1% would notice.
+
+pyet/radiation.py:273  a decimal point is in the wrong place
+    - 0.0011 * wind
+    0.0011  became  0.011
+    calculate_all (FAO-24) gave 1.434, not 1.514. test_calculate_all passed.
+    A test that checks this number to within 1% would notice.
+
+pyet/combination.py:911  multiplies where it should divide
+    + 0.14 * exp(-(((j - 173) / 58) ** 2))
+    (j - 173) / 58  became  ((j - 173) * 58)
+    calculate_all (Kimberly-Penman) gave 2.005, not 2.061. test_calculate_all passed.
+    A test that checks this number to within 1% would notice.
+
+pyet/rad_utils.py:313  a factor of two is left out
+    return (0.75 + (2 * 10**-5) * elevation) * ra
+    2 * 10**-5  became  (10**-5)
+    priestley_taylor gave 3.626, not 3.629. test_pt passed.
+    A test that checks this number to within 0.01% would notice.
+
+pyet/meteo_utils.py:519  a decimal point is in the wrong place
+    wind = wind.where(wind != 0, 0.0001)
+    0.0001  became  0.001
+    calculate_all (Thom-Oliver) gave 0.883, not 0.8832. test_calculate_all passed.
+    A test that checks this number to within 0.001% would notice.
+
+NO ANSWER CHANGED
+Either the mistake is harmless, or no test uses data that would show it.
+
+pyet/combination.py:38  2.042  became  20.42
+pyet/combination.py:40  4.903  became  49.03
+pyet/combination.py:67  0.25  became  2.5
+pyet/combination.py:68  0.5  became  5
+pyet/combination.py:206  0.25  became  2.5
+pyet/combination.py:207  0.5  became  5
+pyet/combination.py:356  0.0009  became  0.009
+pyet/combination.py:360  0.25  became  2.5
+pyet/combination.py:361  0.5  became  5
+pyet/combination.py:487  gamma * a_sh / a_s  became  ((gamma * a_sh) * a_s)
+pyet/combination.py:545  0.25  became  2.5
+pyet/combination.py:546  0.5  became  5
+pyet/combination.py:678  0.25  became  2.5
+pyet/combination.py:679  0.5  became  5
+pyet/combination.py:805  0.25  became  2.5
+pyet/combination.py:806  0.5  became  5
+pyet/combination.py:911  j - 173  became  (173 - j)
+pyet/combination.py:950  0.0009  became  0.009
+pyet/combination.py:955  0.25  became  2.5
+pyet/combination.py:956  0.5  became  5
+pyet/meteo_utils.py:8  1.013  became  10.13
+pyet/meteo_utils.py:362  dl / dl  became  (dl * dl)
+pyet/meteo_utils.py:363  sol_dec > 0  became  sol_dec >= 0
+pyet/meteo_utils.py:364  sol_dec < 0  became  sol_dec <= 0
+pyet/meteo_utils.py:424  0.12  became  1.2
+pyet/meteo_utils.py:424  0.002  became  0.02
+pyet/meteo_utils.py:456  1 + srs * (co2 - 300)  became  1 - srs * (co2 - 300)
+pyet/meteo_utils.py:456  co2 - 300  became  (300 - co2)
+pyet/meteo_utils.py:496  0.12  became  1.2
+pyet/rad_utils.py:13  2.042  became  20.42
+pyet/rad_utils.py:32  1.35  became  13.5
+pyet/rad_utils.py:33  0.35  became  3.5
+pyet/rad_utils.py:35  0.23  became  2.3
+pyet/rad_utils.py:36  0.25  became  2.5
+pyet/rad_utils.py:37  0.5  became  5
+pyet/rad_utils.py:196  0.001  became  0.01
+pyet/rad_utils.py:211  0.25  became  2.5
+pyet/rad_utils.py:211  0.5  became  5
+pyet/rad_utils.py:211  0.23  became  2.3
+pyet/radiation.py:50  check_rh(rh) >= 50  became  check_rh(rh) > 50
+pyet/radiation.py:450  (tmean + k2) >= 0  became  (tmean + k2) > 0
+pyet/temperature.py:18  0.65  became  6.5
+pyet/temperature.py:186  218.527  became  2185.27
+pyet/temperature.py:261  tmean / tmean  became  (tmean * tmean)
+pyet/utils.py:43  numpy.nanmax(rad) < 100  became  numpy.nanmax(rad) <= 100
+pyet/utils.py:56  numpy.nanmax(rh) > 1.0  became  numpy.nanmax(rh) >= 1.0
+pyet/utils.py:56  1.0  became  10
+pyet/utils.py:75  len(shape) > 1  became  len(shape) >= 1
+pyet/utils.py:78  numpy.mean  became  numpy.median
+pyet/utils.py:78  1.6  became  16
+pyet/utils.py:78  1.6  became  16
+pyet/utils.py:89  s >= 0  became  s > 0
+pyet/utils.py:119  arr.copy()  became  arr
+pyet/utils.py:121  arr.copy()  became  arr
+
+LINES NO TEST RUNS
+pyet/combination.py: 318, 620
+pyet/meteo_utils.py: 42, 460, 482, 484, 486, 487, 488, 491, 492, 493, 522, 523, 524, 525
+pyet/rad_utils.py: 203, 246
+pyet/radiation.py: 108
+pyet/temperature.py: 105, 113, 114, 115, 116, 117, 118, 263, 271, 273, 274
+pyet/utils.py: 37
+
+NOTICED, BY KIND
+    axis            3 of 3
+    boundary        2 of 10
+    conversion      66 of 85
+    decimal point   94 of 165
+    factor of two   5 of 6
+    power           7 of 12
+    shared data     0 of 2
+    sign            68 of 86
+    summary         0 of 1

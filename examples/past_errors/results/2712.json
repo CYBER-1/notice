@@ -1,0 +1,319 @@
+{
+ "possible": 3887,
+ "tests": 1528,
+ "planted": 20,
+ "noticed": 18,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 147,
+    "start": 4942,
+    "end": 4957,
+    "before": "2 * np.sum(rho)",
+    "after": "np.sum(rho)",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 196,
+    "start": 6619,
+    "end": 6628,
+    "before": "np.pi/180",
+    "after": "(np.pi * 180)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": false,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 266,
+    "start": 9332,
+    "end": 9352,
+    "before": "np.log(dt)/np.log(2)",
+    "after": "(np.log(dt) * np.log(2))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 74,
+    "start": 2443,
+    "end": 2464,
+    "before": "i < len(tmscales) - 1",
+    "after": "i <= (len(tmscales) - 1)",
+    "kind": "boundary",
+    "meaning": "the edge case falls on the other side"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 191,
+    "start": 6385,
+    "end": 6406,
+    "before": "r_earth * np.pi / 180",
+    "after": "((r_earth * np.pi) * 180)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 292,
+    "start": 10634,
+    "end": 10667,
+    "before": "csi_mean[i, :] - csi_mean[i+1, :]",
+    "after": "(csi_mean[i+1, :] - csi_mean[i, :])",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 75,
+    "start": 2538,
+    "end": 2568,
+    "before": "wavelet[i, :] / np.sqrt(vr[i])",
+    "after": "(wavelet[i, :] * np.sqrt(vr[i]))",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 148,
+    "start": 4983,
+    "end": 4994,
+    "before": "n_dist ** 2",
+    "after": "n_dist",
+    "kind": "power",
+    "meaning": "a square is left out"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 147,
+    "start": 4942,
+    "end": 4966,
+    "before": "2 * np.sum(rho) + n_dist",
+    "after": "2 * np.sum(rho) - n_dist",
+    "kind": "sign",
+    "meaning": "a plus became a minus"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 138,
+    "start": 4569,
+    "end": 4585,
+    "before": "np.sqrt(n_pairs)",
+    "after": "n_pairs",
+    "kind": "power",
+    "meaning": "a square root is left out"
+   },
+   "noticed": false,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 256,
+    "start": 8868,
+    "end": 8917,
+    "before": "clearsky_index.index[1] - clearsky_index.index[0]",
+    "after": "(clearsky_index.index[0] - clearsky_index.index[1])",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 136,
+    "start": 4487,
+    "end": 4521,
+    "before": "np.abs((x ** 2 - x) / 2 - n_pairs)",
+    "after": "((x ** 2 - x) / 2 - n_pairs)",
+    "kind": "sign",
+    "meaning": "a minus sign is no longer taken off"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 190,
+    "start": 6317,
+    "end": 6329,
+    "before": "6371008.7714",
+    "after": "63710087.714",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 136,
+    "start": 4495,
+    "end": 4505,
+    "before": "x ** 2 - x",
+    "after": "(x - (x ** 2))",
+    "kind": "sign",
+    "meaning": "a difference is taken the wrong way round"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 266,
+    "start": 9332,
+    "end": 9338,
+    "before": "np.log",
+    "after": "np.log10",
+    "kind": "logarithm",
+    "meaning": "log10 is used in place of log"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 75,
+    "start": 2554,
+    "end": 2568,
+    "before": "np.sqrt(vr[i])",
+    "after": "vr[i]",
+    "kind": "power",
+    "meaning": "a square root is left out"
+   },
+   "noticed": true,
+   "tests": 3,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 141,
+    "start": 4652,
+    "end": 4667,
+    "before": "cloud_speed / 2",
+    "after": "cloud_speed",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": true,
+   "tests": 4,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 257,
+    "start": 8948,
+    "end": 8967,
+    "before": "dt.microseconds/1e6",
+    "after": "(dt.microseconds * 1e6)",
+    "kind": "conversion",
+    "meaning": "multiplies where it should divide"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 257,
+    "start": 8964,
+    "end": 8967,
+    "before": "1e6",
+    "after": "1e+7",
+    "kind": "decimal point",
+    "meaning": "a decimal point is in the wrong place"
+   },
+   "noticed": true,
+   "tests": 7,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/scaling.py",
+    "line": 266,
+    "start": 9343,
+    "end": 9349,
+    "before": "np.log",
+    "after": "np.log10",
+    "kind": "logarithm",
+    "meaning": "log10 is used in place of log"
+   },
+   "noticed": true,
+   "tests": 9,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "3ad5a9e5",
+ "number": 2712,
+ "error": "latlon_to_xy: the scale for latitude was used for longitude too",
+ "wrong_lines": {
+  "pvlib/scaling.py": [
+   199
+  ]
+ },
+ "already_failing": []
+}

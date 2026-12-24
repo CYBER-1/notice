@@ -1,0 +1,4135 @@
+[
+ {
+  "path": "tests/bifacial/test_ants2d.py",
+  "line": 537,
+  "name": "test_get_irradiance_regression",
+  "numbers": [
+   "1006.3548761345762",
+   "833.3333333333335",
+   "173.0215428012428",
+   "172.27247024391784",
+   "0.7490725573249604",
+   "0.035915234551783914",
+   "23.626216052516494",
+   "23.626216052516494",
+   "8.509173579096064",
+   "15.11704247342043",
+   "0.035915234551784025",
+   "1124.2311927022897",
+   "1078.4313725490197",
+   "45.79982015327015",
+   "45.60153624103707",
+   "0.19828391223307773",
+   "0.035915234551783914",
+   "6.2539983668426",
+   "6.2539983668426",
+   "2.252428300348958",
+   "4.001570066493642",
+   "0.035915234551784025",
+   "1060.3368384162613",
+   "945.5770264984124",
+   "114.75981191784896",
+   "114.26297537137229",
+   "0.4968365464766687",
+   "0.035915234551783914",
+   "15.670534816764919",
+   "15.670534816764919",
+   "5.643870374194696",
+   "10.026664442570222",
+   "0.035915234551784025",
+   "1064.6127452995743",
+   "954.4678403911828",
+   "110.14490490839144",
+   "109.66804795601284",
+   "0.47685695237859554",
+   "0.035915234551783914",
+   "15.040365947024998",
+   "15.040365947024998",
+   "5.416909938175634",
+   "9.623456008849365",
+   "0.035915234551784025"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/bifacial/test_infinite_sheds.py",
+  "line": 291,
+  "name": "test_get_irradiance_with_haydavies",
+  "numbers": [
+   "151.38",
+   "848.62"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/bifacial/test_losses_models.py",
+  "line": 8,
+  "name": "test_power_mismatch_deline",
+  "numbers": [
+   "0.0151",
+   "0.0462",
+   "0.0933",
+   "0.1564",
+   "0.2355"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/bifacial/test_pvfactors.py",
+  "line": 69,
+  "name": "test_pvfactors_scalar_orientation",
+  "numbers": [
+   "800.6524022701132",
+   "81.72135884745822"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py",
+  "line": 26,
+  "name": "test__update_rsh_fixed_pt_vmp0",
+  "numbers": [
+   "502."
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py",
+  "line": 32,
+  "name": "test__update_rsh_fixed_pt_vector",
+  "numbers": [
+   "502."
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py",
+  "line": 50,
+  "name": "test__update_io",
+  "numbers": [
+   "0.5911",
+   "0.5911",
+   "1.0161e-4",
+   "17.9436"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py",
+  "line": 69,
+  "name": "test__calc_theta_phi_exact",
+  "numbers": [
+   "1.8726",
+   "1.8726",
+   "3.4537",
+   "1.2650",
+   "0.8526",
+   "1.5571"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py",
+  "line": 92,
+  "name": "test__calc_theta_phi_exact_vector",
+  "numbers": [
+   "2.2079"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test_cec.py",
+  "line": 12,
+  "name": "test_fit_cec_sam",
+  "numbers": [
+   "5.056",
+   "9.121e-11",
+   "822.9",
+   "1.008",
+   "2.358",
+   "1.507"
+  ],
+  "source": "values from"
+ },
+ {
+  "path": "tests/ivtools/sdm/test_desoto.py",
+  "line": 14,
+  "name": "test_fit_desoto",
+  "numbers": [
+   "9.45232",
+   "3.22460e-10",
+   "0.297814",
+   "125.798",
+   "1.59128",
+   "1.121",
+   "0.0002677"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/sdm/test_desoto.py",
+  "line": 60,
+  "name": "test_fit_desoto_sandia",
+  "numbers": [
+   "0.0002677",
+   "1.3112547292120638"
+  ],
+  "source": "compares"
+ },
+ {
+  "path": "tests/ivtools/sdm/test_desoto.py",
+  "line": 97,
+  "name": "test_fit_desoto_batzelis",
+  "numbers": [
+   "1.7257632483733483",
+   "15.985408866796396",
+   "3.594308384705643e-12",
+   "389.4379947026243",
+   "0.13181590981241956"
+  ],
+  "source": "calculated with"
+ },
+ {
+  "path": "tests/ivtools/sdm/test_pvsyst.py",
+  "line": 186,
+  "name": "test_pvsyst_temperature_coeff",
+  "numbers": [
+   "0.004886706494879083"
+  ],
+  "source": "estimated with"
+ },
+ {
+  "path": "tests/ivtools/sdm/test_villalva.py",
+  "line": 6,
+  "name": "test_fit_villalva_roundtrip",
+  "numbers": [
+   "5.113999993730909",
+   "8.196000001605032e-10",
+   "1.065",
+   "381.68001775625714",
+   "2.6373"
+  ],
+  "source": "values archived from"
+ },
+ {
+  "path": "tests/ivtools/test_sde.py",
+  "line": 43,
+  "name": "test_fit_sandia_simple_bad_iv",
+  "numbers": [
+   "2.4322856072799985",
+   "8.826830831727355",
+   "111.18558915546389",
+   "63.56227601452038",
+   "137.9965046659527",
+   "2.62405311949227",
+   "5.075520636620032",
+   "65.652554411442",
+   "110.35202827739991",
+   "174.49362093001415"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_sde.py",
+  "line": 68,
+  "name": "test__fit_sandia_cocontent",
+  "numbers": [
+   "2.3392",
+   "11.6865",
+   ".2596",
+   ".232",
+   ".7119",
+   "22.0795",
+   "27.1196",
+   "4.2076",
+   ".0498"
+  ],
+  "source": "Matlab"
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 74,
+  "name": "test__schmumaker_qspline",
+  "numbers": [
+   "0.375",
+   "0.125",
+   "1.25",
+   "2.5625",
+   "0.375",
+   "1.375",
+   "0.0278",
+   "0.3333",
+   "2.1667",
+   "1.625",
+   "1.375",
+   "0.1667",
+   "0.375",
+   "2.5625",
+   "0.375",
+   "1.375",
+   "2.1667",
+   "1.625",
+   "1.375",
+   "2.2727",
+   "9.0909",
+   "63.0303",
+   "10.9091",
+   "72.7273",
+   "17.2121",
+   ".297",
+   "11.8182",
+   "2.6667",
+   "6.0606",
+   ".303",
+   ".3485",
+   "122.7273",
+   "2.7273",
+   ".297",
+   ".3485"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 105,
+  "name": "test_astm_e1036",
+  "numbers": [
+   "0.6195097477985162",
+   "8.093986320386227",
+   "0.494283417170082",
+   "7.626088301548568",
+   "3.7694489853302127",
+   "0.7517393078504361",
+   "3.6260726",
+   "0.49124176",
+   "0.24644747",
+   "0.26442383",
+   "0.1223237"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 120,
+  "name": "test_astm_e1036_fit_order",
+  "numbers": [
+   "3.64081697",
+   "0.49124176",
+   "0.3720477",
+   "0.26442383"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 128,
+  "name": "test_astm_e1036_est_isc_voc",
+  "numbers": [
+   "8.093975598317805",
+   "0.494283417170082",
+   "7.626088301548568",
+   "3.7694489853302127",
+   "0.751024747526615"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 148,
+  "name": "test_astm_e1036_mpfit_limits",
+  "numbers": [
+   "0.6195097477985162",
+   "8.093986320386227",
+   "0.49464214190725303",
+   "7.620032530519718",
+   "3.769189212299219",
+   "0.7516875014460312"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 163,
+  "name": "test_astm_e1036_fit_points",
+  "numbers": [
+   "0.619337073271274",
+   "8.093160893325297",
+   "0.494283417170082",
+   "7.626088301548568",
+   "3.7694489853302127",
+   "0.7520255886236707"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/ivtools/test_utils.py",
+  "line": 177,
+  "name": "test_lambertw_pvlib",
+  "numbers": [
+   "9.9999999989999997e-11",
+   "5.6714329040978384e-01",
+   "1.7455280027406994e+00",
+   "3.3856301402900502e+00",
+   "2.0028685413304952e+01",
+   "2.2484310644511851e+02",
+   "6.8424720862976085e+02"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 10,
+  "name": "test_get_reference_spectra_am15g",
+  "numbers": [
+   "1002.88",
+   "0.893720",
+   "0.147260",
+   "0.448250",
+   "0.4371025"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 38,
+  "name": "test_get_reference_spectra",
+  "numbers": [
+   "1356.15",
+   "1002.88",
+   "887.65"
+  ],
+  "source": "comparison"
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 48,
+  "name": "test_get_reference_spectra_custom_wavelengths",
+  "numbers": [
+   "2.23266",
+   "1.68952",
+   "1.58480"
+  ],
+  "source": "ASTM"
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 71,
+  "name": "test_average_photon_energy_series",
+  "numbers": [
+   "1.45017"
+  ],
+  "source": "calculated correctly with"
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 82,
+  "name": "test_average_photon_energy_dataframe",
+  "numbers": [
+   "1.36848",
+   "1.45017",
+   "1.40885"
+  ],
+  "source": "calculated correctly with"
+ },
+ {
+  "path": "tests/spectrum/test_irradiance.py",
+  "line": 120,
+  "name": "test_average_photon_energy_zero_irr",
+  "numbers": [
+   "1.36848",
+   "1.40885"
+  ],
+  "source": "values with"
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 10,
+  "name": "test_calc_spectral_mismatch_field",
+  "numbers": [
+   "0.992397",
+   "0.972982",
+   "0.995581",
+   "0.899782",
+   "0.992397"
+  ],
+  "source": "calculated correctly with"
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 67,
+  "name": "test_spectral_factor_firstsolar",
+  "numbers": [
+   "0.99051020",
+   "0.97640320",
+   "0.93975028",
+   "1.02928735",
+   "1.01881074",
+   "0.98578821",
+   "1.04750335",
+   "1.03814456",
+   "1.00623986",
+   "0.97769770",
+   "1.02043409",
+   "1.03574032",
+   "0.98630905",
+   "1.03055092",
+   "1.04736262",
+   "0.98828494",
+   "1.03299036",
+   "1.05026561",
+   "0.97704080",
+   "1.01705849",
+   "1.02613202",
+   "0.98992828",
+   "1.03173953",
+   "1.04260662",
+   "0.99352435",
+   "1.03588785",
+   "1.04730718",
+   "0.97459190",
+   "1.02821696",
+   "1.05067895",
+   "0.97529378",
+   "1.02967497",
+   "1.05289307",
+   "0.97269159",
+   "1.02730558",
+   "1.05075651",
+   "1.05552750",
+   "0.87707583",
+   "0.72243772",
+   "1.11225204",
+   "0.93665901",
+   "0.78487953",
+   "1.14555295",
+   "0.97084011",
+   "0.81994083"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 75,
+  "name": "test_spectral_factor_firstsolar_supplied",
+  "numbers": [
+   "0.99134828"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 117,
+  "name": "test_spectral_factor_firstsolar_range",
+  "numbers": [
+   "0.96080878",
+   "1.03055092",
+   "0.96080878",
+   "1.03055092",
+   "1.04932727"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 135,
+  "name": "test_spectral_factor_sapm",
+  "numbers": [
+   "1.00028714375",
+   "0.999535",
+   "1.0387675"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 153,
+  "name": "test_spectral_factor_caballero",
+  "numbers": [
+   "0.9108",
+   "0.9897",
+   "0.9707",
+   "1.0265",
+   "1.0798",
+   "0.9537",
+   "0.9422",
+   "0.9932",
+   "0.9868",
+   "1.0183",
+   "1.0604",
+   "0.9737",
+   "0.9824",
+   "1.0065",
+   "1.0117",
+   "1.042",
+   "0.9979",
+   "0.9907",
+   "0.9979",
+   "1.0203",
+   "1.0081",
+   "1.0058",
+   "1.019",
+   "0.9935",
+   "0.9987",
+   "1.0264",
+   "1.0074",
+   "0.9999",
+   "1.0263",
+   "1.0014",
+   "1.0011",
+   "1.0270",
+   "1.0082",
+   "1.0029",
+   "1.026"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 162,
+  "name": "test_spectral_factor_caballero_supplied",
+  "numbers": [
+   "1.0021964"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 197,
+  "name": "test_spectral_factor_pvspec",
+  "numbers": [
+   "1.15534029",
+   "1.1123772",
+   "1.08286684",
+   "1.01915462",
+   "1.0694323",
+   "1.04948777",
+   "1.03556288",
+   "0.9881471",
+   "1.05234725",
+   "1.037771",
+   "1.0275516",
+   "0.98820533",
+   "1.03310403",
+   "1.02391703",
+   "1.01744833",
+   "0.97947605",
+   "1.03225083",
+   "1.02335353",
+   "1.01708734",
+   "0.97950110",
+   "1.01475834",
+   "1.01143927",
+   "1.00909094",
+   "0.97852966"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 213,
+  "name": "test_spectral_factor_pvspec_series",
+  "numbers": [
+   "1.15534029",
+   "1.1123772",
+   "1.08286684",
+   "1.01915462",
+   "1.0694323",
+   "1.04948777",
+   "1.03556288",
+   "0.9881471",
+   "1.05234725",
+   "1.037771",
+   "1.0275516",
+   "0.98820533",
+   "1.03310403",
+   "1.02391703",
+   "1.01744833",
+   "0.97947605",
+   "1.03225083",
+   "1.02335353",
+   "1.01708734",
+   "0.97950110",
+   "1.01475834",
+   "1.01143927",
+   "1.00909094",
+   "0.97852966"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 222,
+  "name": "test_spectral_factor_pvspec_supplied",
+  "numbers": [
+   "1.00860641"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 249,
+  "name": "test_spectral_factor_jrc",
+  "numbers": [
+   "1.06129",
+   "1.03098",
+   "1.01155",
+   "0.99849",
+   "1.09657",
+   "1.05594",
+   "1.02763",
+   "0.97740"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 261,
+  "name": "test_spectral_factor_jrc_series",
+  "numbers": [
+   "1.06129",
+   "1.03098",
+   "1.01155",
+   "0.99849",
+   "1.09657",
+   "1.05594",
+   "1.02763",
+   "0.97740"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 270,
+  "name": "test_spectral_factor_jrc_supplied",
+  "numbers": [
+   "1.01052106"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 303,
+  "name": "test_spectral_factor_polo",
+  "numbers": [
+   "0.992801",
+   "1.00004",
+   "1.011576",
+   "0.995003",
+   "0.950156",
+   "0.975665",
+   "1.000152",
+   "0.969588",
+   "0.984636",
+   "1.015405",
+   "1.024238",
+   "1.005061",
+   "1.004621",
+   "0.956719",
+   "0.971668",
+   "1.0254",
+   "1.060066",
+   "1.020196",
+   "0.986968",
+   "1.049725",
+   "1.051978",
+   "0.957968",
+   "0.842258",
+   "0.941927"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 325,
+  "name": "test_spectral_factor_polo_coefficients",
+  "numbers": [
+   "0.969588"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_mismatch.py",
+  "line": 344,
+  "name": "test_spectral_factor_polo_types",
+  "numbers": [
+   "0.969588",
+   "0.969588",
+   "0.969588"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/spectrum/test_response.py",
+  "line": 8,
+  "name": "test_get_example_spectral_response",
+  "numbers": [
+   "107.6116",
+   "0.92778"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_albedo.py",
+  "line": 30,
+  "name": "test_inland_water_dvoracek_ndarray",
+  "numbers": [
+   "0.12875",
+   "0.06278"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_albedo.py",
+  "line": 41,
+  "name": "test_inland_water_dvoracek_series",
+  "numbers": [
+   "0.12875",
+   "0.06278"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_albedo.py",
+  "line": 54,
+  "name": "test_inland_water_dvoracek_series_mix_with_array",
+  "numbers": [
+   "0.08555",
+   "0.07787"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 13,
+  "name": "test_pres2alt",
+  "numbers": [
+   "15797.638",
+   "988.637",
+   "0.124"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 19,
+  "name": "test_alt2pres",
+  "numbers": [
+   "102532.073",
+   "101324.999",
+   "89874.750",
+   "35600.496"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 40,
+  "name": "test_airmass",
+  "numbers": [
+   "572.958",
+   "5.759",
+   "35.365",
+   "5.580",
+   "0.999",
+   "2.251358367165932e+05",
+   "5.5365",
+   "36.467",
+   "5.586",
+   "36.431",
+   "5.581",
+   "30.733",
+   "5.541",
+   "37.064",
+   "5.581",
+   "36.676",
+   "5.590"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 62,
+  "name": "test_get_absolute_airmass",
+  "numbers": [
+   "35.529",
+   "1.776",
+   "0.887"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 75,
+  "name": "test_gueymard94_pw",
+  "numbers": [
+   "0.33702061",
+   "1.12340202",
+   "1.12040963",
+   "3.73469877",
+   "3.44859767",
+   "11.49532557"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 249,
+  "name": "test_kasten96_lt",
+  "numbers": [
+   "1.3802",
+   "2.4102",
+   "11.6802",
+   "1.16303976",
+   "2.37303976",
+   "13.26303976",
+   "1.12101907",
+   "2.51101907",
+   "15.02101907",
+   "2.95546945",
+   "3.98546945",
+   "13.25546945",
+   "2.17435443",
+   "3.38435443",
+   "14.27435443",
+   "1.99821967",
+   "3.38821967",
+   "15.89821967",
+   "3.37410769",
+   "4.40410769",
+   "13.67410769",
+   "2.44311797",
+   "3.65311797",
+   "14.54311797",
+   "2.23134152",
+   "3.62134152",
+   "16.13134152"
+  ],
+  "source": "calculated from"
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 271,
+  "name": "test_angstrom_aod",
+  "numbers": [
+   "1.3513924317859232",
+   "0.10828110997681031"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_atmosphere.py",
+  "line": 281,
+  "name": "test_bird_hulstrom80_aod_bb",
+  "numbers": [
+   "0.11738229553812768"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 20,
+  "name": "test_ineichen_series",
+  "numbers": [
+   "65.49426624",
+   "321.16092181",
+   "25.54562017",
+   "704.6968125",
+   "888.90147035",
+   "87.73601277",
+   "1044.1230677",
+   "953.24925854",
+   "107.03109696",
+   "853.02065704",
+   "922.06124712",
+   "96.42909484",
+   "251.99427693",
+   "655.44925241",
+   "53.9901349"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 48,
+  "name": "test_ineichen_series_perez_enhancement",
+  "numbers": [
+   "91.1249279",
+   "321.16092171",
+   "51.17628184",
+   "716.46580547",
+   "888.9014706",
+   "99.50500553",
+   "1053.42066073",
+   "953.24925905",
+   "116.3286895",
+   "863.54692748",
+   "922.06124652",
+   "106.9553658",
+   "271.06382275",
+   "655.44925213",
+   "73.05968076"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 76,
+  "name": "test_ineichen_scalar_input",
+  "numbers": [
+   "1038.159219",
+   "942.2081860378344",
+   "110.26529293612793"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 87,
+  "name": "test_ineichen_nans",
+  "numbers": [
+   "1042.72590228",
+   "946.35279683",
+   "110.75033088"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 117,
+  "name": "test_ineichen_arrays",
+  "numbers": [
+   "1095.77074798",
+   "1054.17449885",
+   "1014.15727338",
+   "839.40909243",
+   "807.54451692",
+   "776.88954373",
+   "190.27859353",
+   "183.05548067",
+   "176.10656239",
+   "773.49041181",
+   "625.19479557",
+   "505.33080493",
+   "592.52803177",
+   "478.92699901",
+   "387.10585505",
+   "134.31520045",
+   "108.56393694",
+   "87.74977339",
+   "545.9968869",
+   "370.78162375",
+   "251.79449885",
+   "418.25788117",
+   "284.03520249",
+   "192.88577665",
+   "94.81136442",
+   "64.38555328",
+   "43.72365587",
+   "1014.38807396",
+   "942.20818604",
+   "861.11344424",
+   "1014.38807396",
+   "942.20818604",
+   "861.11344424",
+   "1014.38807396",
+   "942.20818604",
+   "861.11344424",
+   "687.61305142",
+   "419.14891162",
+   "255.50098235",
+   "687.61305142",
+   "419.14891162",
+   "255.50098235",
+   "687.61305142",
+   "419.14891162",
+   "255.50098235",
+   "458.62196014",
+   "186.46177428",
+   "75.80970012",
+   "458.62196014",
+   "186.46177428",
+   "75.80970012",
+   "458.62196014",
+   "186.46177428",
+   "75.80970012",
+   "81.38267402",
+   "111.96631281",
+   "153.04382915",
+   "62.3427452",
+   "85.77117175",
+   "117.23837487",
+   "14.13195304",
+   "19.44274618",
+   "26.57578203",
+   "85.87736039",
+   "206.04588395",
+   "249.82982258",
+   "65.78587472",
+   "157.84030442",
+   "191.38074731",
+   "14.91244713",
+   "35.77949226",
+   "43.38249342",
+   "87.37492676",
+   "184.31984947",
+   "175.98479873",
+   "66.93307711",
+   "141.19719644",
+   "134.81217714",
+   "15.17249681",
+   "32.00680597",
+   "30.5594396"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 172,
+  "name": "test_ineichen_dni_extra",
+  "numbers": [
+   "1042.72590228",
+   "946.35279683",
+   "110.75033088"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 181,
+  "name": "test_ineichen_altitude",
+  "numbers": [
+   "1134.24312405",
+   "994.95377835",
+   "154.40492924"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 190,
+  "name": "test_lookup_linke_turbidity",
+  "numbers": [
+   "3.11803278689",
+   "3.11803278689",
+   "3.13114754098"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 202,
+  "name": "test_lookup_linke_turbidity_leapyear",
+  "numbers": [
+   "3.11803278689",
+   "3.11803278689",
+   "3.13114754098"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 224,
+  "name": "test_lookup_linke_turbidity_months",
+  "numbers": [
+   "2.89918032787",
+   "2.97540983607",
+   "3.19672131148"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 235,
+  "name": "test_lookup_linke_turbidity_months_leapyear",
+  "numbers": [
+   "2.89918032787",
+   "2.97540983607",
+   "3.19672131148"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 246,
+  "name": "test_lookup_linke_turbidity_nointerp_months",
+  "numbers": [
+   "2.85",
+   "2.95"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 263,
+  "name": "test_haurwitz",
+  "numbers": [
+   "48.6298687941956",
+   "135.741748091813",
+   "487.894132885425",
+   "778.766689344363",
+   "1035.09203253450"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 283,
+  "name": "test_haurwitz_int_and_nan_zenith",
+  "numbers": [
+   "888.271335"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 291,
+  "name": "test_simplified_solis_scalar_elevation",
+  "numbers": [
+   "1064.653145",
+   "959.335463",
+   "129.125602"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 313,
+  "name": "test_simplified_solis_series_elevation",
+  "numbers": [
+   "959.335463",
+   "1064.653145",
+   "129.125602"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 323,
+  "name": "test_simplified_solis_dni_extra",
+  "numbers": [
+   "963.555414",
+   "1069.33637",
+   "129.693603"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 332,
+  "name": "test_simplified_solis_pressure",
+  "numbers": [
+   "964.26930718",
+   "1067.96543669",
+   "127.22841797",
+   "961.88811874",
+   "1066.36847963",
+   "128.1402539",
+   "959.58112234",
+   "1064.81837558",
+   "129.0304193"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 345,
+  "name": "test_simplified_solis_aod700",
+  "numbers": [
+   "1056.61710493",
+   "1105.7229086",
+   "64.41747323",
+   "1007.50558875",
+   "1085.74139063",
+   "102.96233698",
+   "959.3354628",
+   "1064.65314509",
+   "129.12560167",
+   "342.45810926",
+   "638.63409683",
+   "77.71786575",
+   "55.24140911",
+   "7.5413313"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 360,
+  "name": "test_simplified_solis_precipitable_water",
+  "numbers": [
+   "1001.15353307",
+   "1107.84678941",
+   "128.58887606",
+   "1001.15353307",
+   "1107.84678941",
+   "128.58887606",
+   "983.51027357",
+   "1089.62306672",
+   "129.08755996",
+   "959.3354628",
+   "1064.65314509",
+   "129.12560167",
+   "872.02335029",
+   "974.18046717",
+   "125.63581346"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 375,
+  "name": "test_simplified_solis_small_scalar_pw",
+  "numbers": [
+   "1107.84678941",
+   "1001.15353307",
+   "128.58887606"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 387,
+  "name": "test_simplified_solis_return_arrays",
+  "numbers": [
+   "1148.40081325",
+   "913.42330823",
+   "965.48550828",
+   "760.04527609",
+   "1099.25706525",
+   "656.24601381",
+   "915.31689149",
+   "530.31697378",
+   "64.1063074",
+   "254.6186615",
+   "62.75642216",
+   "232.21931597"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 410,
+  "name": "test_simplified_solis_nans_arrays",
+  "numbers": [
+   "1096.022736",
+   "990.306854",
+   "128.664594"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 448,
+  "name": "test_simplified_solis_nans_series",
+  "numbers": [
+   "1096.022736",
+   "990.306854",
+   "128.664594"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 487,
+  "name": "test_linke_turbidity_corners",
+  "numbers": [
+   "2.05",
+   "2.05",
+   "1.95",
+   "1.35",
+   "1.45",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "2.05",
+   "2.05",
+   "1.95",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35",
+   "1.35"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 570,
+  "name": "test_clearsky_get_threshold",
+  "numbers": [
+   "58.75",
+   "64.375",
+   "0.009375",
+   "58.75"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_clearsky.py",
+  "line": 605,
+  "name": "test_detect_clearsky_components",
+  "numbers": [
+   "0.9633903181941296"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 18,
+  "name": "test_ashrae",
+  "numbers": [
+   "0.9193437",
+   "0.97928932",
+   "0.99588039",
+   "0.99588039",
+   "0.97928932",
+   "0.9193437"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 29,
+  "name": "test_ashrae_scalar",
+  "numbers": [
+   "0.97928932"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 40,
+  "name": "test_physical",
+  "numbers": [
+   "0.8893998",
+   "0.98797788",
+   "0.99926198",
+   "0.99926198",
+   "0.98797788",
+   "0.8893998"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 67,
+  "name": "test_physical_ar",
+  "numbers": [
+   "0.99944171",
+   "0.9917463",
+   "0.91506158"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 83,
+  "name": "test_physical_scalar",
+  "numbers": [
+   "0.98797788"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 94,
+  "name": "test_martin_ruiz",
+  "numbers": [
+   "0.98986965",
+   "0.9414631",
+   "0.9414631"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 133,
+  "name": "test_martin_ruiz_diffuse",
+  "numbers": [
+   "0.9549735",
+   "0.7944426",
+   "0.9407678",
+   "0.9452250",
+   "0.9407678",
+   "0.9055541",
+   "0.7610849",
+   "0.9407678",
+   "0.9483508",
+   "0.9407678"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 176,
+  "name": "test_iam_interp",
+  "numbers": [
+   "0.8878062"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 289,
+  "name": "test_sapm",
+  "numbers": [
+   "0.9975036250000002",
+   "1.007572",
+   "0.597472"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 310,
+  "name": "test_marion_diffuse_model",
+  "numbers": [
+   "0.9596085829811408",
+   "0.8329070417832541",
+   "0.719823559106309",
+   "0.9539178294437575",
+   "0.7652650139134007",
+   "0.6387140117795903"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 340,
+  "name": "test_marion_diffuse_kwargs",
+  "numbers": [
+   "0.967489994422575",
+   "0.8647842827418412",
+   "0.7700443455928433"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 363,
+  "name": "test_marion_integrate_scalar",
+  "numbers": [
+   "0.9596085829811408",
+   "0.8329070417832541",
+   "0.719823559106309"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 378,
+  "name": "test_marion_integrate_list",
+  "numbers": [
+   "0.9523611991069362",
+   "0.9596085829811408",
+   "0.9619811198105501",
+   "0.8329070417832541",
+   "0.8987287652347437",
+   "0.719823559106309",
+   "0.8186360238536674"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 392,
+  "name": "test_marion_integrate_series",
+  "numbers": [
+   "0.9523611991069362",
+   "0.9596085829811408",
+   "0.9619811198105501",
+   "0.8329070417832541",
+   "0.8987287652347437",
+   "0.719823559106309",
+   "0.8186360238536674"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 421,
+  "name": "test_schlick",
+  "numbers": [
+   "0.99784451",
+   "0.99784451"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 440,
+  "name": "test_schlick_diffuse",
+  "numbers": [
+   "0.95238092",
+   "0.96249934",
+   "0.96228167",
+   "0.95238094",
+   "0.62693858",
+   "0.93218737",
+   "0.95238094"
+  ],
+  "source": "values calculated with"
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 465,
+  "name": "test_schlick_diffuse_near_0_and_180",
+  "numbers": [
+   "2.44073643107e-2",
+   "4.92686113684e-3",
+   "4.93712941647e-4",
+   "4.93826018196e-6",
+   "4.93827147824e-8",
+   "4.93826018180e-6",
+   "4.93815737467e-5",
+   "4.93712941647e-4",
+   "4.92686113684e-3",
+   "2.44073643107e-2"
+  ],
+  "source": "Eq"
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 499,
+  "name": "test_convert",
+  "numbers": [
+   "0.174037",
+   "0.042896",
+   "0.991457",
+   "0.037813",
+   "0.302390",
+   "1.240190",
+   "0.002791055",
+   "0.025458"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 518,
+  "name": "test_convert_ashrae_physical_no_fix_n",
+  "numbers": [
+   "0.989019",
+   "0.037382"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 529,
+  "name": "test_convert_reverse_order_in_physical",
+  "numbers": [
+   "1.691398",
+   "0.071633"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 538,
+  "name": "test_convert_xtol",
+  "numbers": [
+   "0.9914568914",
+   "0.0378126985"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_iam.py",
+  "line": 548,
+  "name": "test_convert_custom_weight_func",
+  "numbers": [
+   "16.39724"
+  ],
+  "source": "value calculated from"
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 13,
+  "name": "test_adr",
+  "numbers": [
+   "1161.5745",
+   "1116.4459",
+   "382.6679"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 22,
+  "name": "test_adr_vtol",
+  "numbers": [
+   "104.8223",
+   "1161.5745",
+   "1116.4459",
+   "382.6679",
+   "513.3385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 31,
+  "name": "test_adr_float",
+  "numbers": [
+   "1161.5745"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 50,
+  "name": "test_sandia",
+  "numbers": [
+   "132.004308"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 59,
+  "name": "test_sandia_float",
+  "numbers": [
+   "132.004278"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 89,
+  "name": "test_sandia_Pnt_micro",
+  "numbers": [
+   "132.545914746"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 119,
+  "name": "test_sandia_multi",
+  "numbers": [
+   "132.004278",
+   "132.004278",
+   "132.004278"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 145,
+  "name": "test_sandia_multi_array",
+  "numbers": [
+   "132.004278"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 153,
+  "name": "test_pvwatts_scalars",
+  "numbers": [
+   "85.58556604752516"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 171,
+  "name": "test_pvwatts_arrays",
+  "numbers": [
+   "47.60843624"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 182,
+  "name": "test_pvwatts_series",
+  "numbers": [
+   "47.608436"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 190,
+  "name": "test_pvwatts_multi",
+  "numbers": [
+   "47.608436"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_inverter.py",
+  "line": 222,
+  "name": "test_fit_sandia",
+  "numbers": [
+   "333000.",
+   "343251.",
+   "1427.746",
+   "5.768e-08",
+   "3.596e-05",
+   "1.038e-03",
+   "2.978e-05",
+   "1050."
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 100,
+  "name": "test_get_extra_radiation_epoch_year",
+  "numbers": [
+   "1382.4926804890767"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 106,
+  "name": "test_get_extra_radiation_nrel_numba",
+  "numbers": [
+   "1322.332316",
+   "1322.296282",
+   "1322.261205",
+   "1322.227091"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 123,
+  "name": "test_get_ground_diffuse_simple_float",
+  "numbers": [
+   "26.32000014911496"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 154,
+  "name": "test_get_ground_diffuse_albedo_surface",
+  "numbers": [
+   "3.731058",
+   "48.778813",
+   "12.035025"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 160,
+  "name": "test_isotropic_float",
+  "numbers": [
+   "88.30222215594891"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 165,
+  "name": "test_isotropic_series",
+  "numbers": [
+   "35.728402",
+   "104.601328",
+   "54.777191"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 170,
+  "name": "test_isotropic_components",
+  "numbers": [
+   "35.728402",
+   "104.601328",
+   "54.777191",
+   "35.728402",
+   "104.601328",
+   "54.777191"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 222,
+  "name": "test_klucher_series",
+  "numbers": [
+   "36.789794",
+   "109.209347",
+   "56.965916"
+  ],
+  "source": "matlab"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 237,
+  "name": "test_haydavies",
+  "numbers": [
+   "27.1775",
+   "102.9949",
+   "33.1909"
+  ],
+  "source": "values from"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 245,
+  "name": "test_haydavies_components",
+  "numbers": [
+   "27.1775",
+   "102.9949",
+   "33.1909",
+   "27.1775",
+   "30.1818",
+   "27.9837",
+   "72.8130",
+   "5.2071"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 278,
+  "name": "test_reindl",
+  "numbers": [
+   "27.9412",
+   "104.1317",
+   "34.1663"
+  ],
+  "source": "values from"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 286,
+  "name": "test_reindl_components",
+  "numbers": [
+   "27.941170",
+   "104.131724",
+   "34.166258",
+   "27.177514",
+   "30.181807",
+   "27.983728",
+   "72.813055",
+   "5.207138",
+   "0.763656",
+   "1.136862",
+   "0.975393"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 325,
+  "name": "test_king",
+  "numbers": [
+   "44.629352",
+   "115.182626",
+   "79.719855"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 332,
+  "name": "test_perez",
+  "numbers": [
+   "31.46046871",
+   "45.45539877"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 344,
+  "name": "test_perez_driesse",
+  "numbers": [
+   "29.991",
+   "47.397"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 356,
+  "name": "test_perez_driesse_airmass",
+  "numbers": [
+   "29.991",
+   "47.397"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 369,
+  "name": "test_perez_components",
+  "numbers": [
+   "31.46046871",
+   "45.45539877",
+   "26.84138589",
+   "31.72696071",
+   "4.47966439",
+   "4.62212181",
+   "9.25316454"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 394,
+  "name": "test_perez_driesse_components",
+  "numbers": [
+   "29.991",
+   "47.397",
+   "25.806",
+   "33.181",
+   "4.197",
+   "4.184",
+   "10.018"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 421,
+  "name": "test_perez_negative_horizon",
+  "numbers": [
+   "281.410185",
+   "152.20879",
+   "123.867898",
+   "82.836412",
+   "43.517015",
+   "166.785419",
+   "142.24475",
+   "119.173875",
+   "83.525150",
+   "45.725931",
+   "113.548755",
+   "16.09757",
+   "9.956174",
+   "3.142467",
+   "1.076010",
+   "6.13353",
+   "5.262151",
+   "3.831230",
+   "2.208923"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 468,
+  "name": "test_perez_arrays",
+  "numbers": [
+   "31.46046871",
+   "45.45539877"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 481,
+  "name": "test_perez_driesse_arrays",
+  "numbers": [
+   "29.990",
+   "47.396"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 496,
+  "name": "test_perez_scalar",
+  "numbers": [
+   "109.084332"
+  ],
+  "source": "copied values from"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 516,
+  "name": "test_perez_driesse_scalar",
+  "numbers": [
+   "110.341"
+  ],
+  "source": "copied values from"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 558,
+  "name": "test_get_sky_diffuse_missing_airmass",
+  "numbers": [
+   "31.46046871",
+   "45.45539877"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 572,
+  "name": "test_campbell_norman",
+  "numbers": [
+   "863.859736967",
+   "653.123094076",
+   "220.65905025"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 705,
+  "name": "test_poa_components",
+  "numbers": [
+   "35.19456561",
+   "35.19456561",
+   "31.4635077",
+   "3.73105791",
+   "956.18253696",
+   "798.31939281",
+   "157.86314414",
+   "109.08433162",
+   "48.77881252",
+   "90.99624896",
+   "33.50143401",
+   "57.49481495",
+   "45.45978964",
+   "12.03502531"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 730,
+  "name": "test_poa_components_diffuse_components_perez",
+  "numbers": [
+   "35.19456561",
+   "35.19456561",
+   "31.4635077",
+   "3.73105791",
+   "26.841386",
+   "4.622122",
+   "956.18253696",
+   "798.31939281",
+   "157.86314414",
+   "109.08433162",
+   "48.77881252",
+   "41.621826",
+   "61.619987",
+   "5.842518",
+   "90.99624896",
+   "33.50143401",
+   "57.49481495",
+   "45.45978964",
+   "12.03502531",
+   "31.726961",
+   "4.479664",
+   "9.253165"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 758,
+  "name": "test_poa_components_diffuse_components_isotropic",
+  "numbers": [
+   "39.459460",
+   "39.459460",
+   "35.728402",
+   "3.731058",
+   "35.728402",
+   "951.699533",
+   "798.319393",
+   "153.380140",
+   "104.601328",
+   "48.778813",
+   "104.601328",
+   "100.313650",
+   "33.501434",
+   "66.812216",
+   "54.777191",
+   "12.035025",
+   "54.777191"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 791,
+  "name": "test_disc_value",
+  "numbers": [
+   "830.46567",
+   "0.79742",
+   "0.93505",
+   "676.18340",
+   "0.63782",
+   "3.02102",
+   "868.72425",
+   "0.79742",
+   "1.01664",
+   "680.73800",
+   "0.63782",
+   "3.28463",
+   "868.72425",
+   "0.79742",
+   "1.01664",
+   "680.73800",
+   "0.63782",
+   "3.28463"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 807,
+  "name": "test_disc_overirradiance",
+  "numbers": [
+   "8.72544336e+02",
+   "9.99493933e-01"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 821,
+  "name": "test_disc_min_cos_zenith_max_zenith",
+  "numbers": [
+   "1.16046346e-02",
+   "1.16046346e-02",
+   "277.50185968",
+   "36.39544757",
+   "6.68577449e+03",
+   "1.16046346e-02",
+   "3.63954476e+01",
+   "7.21238390e+03",
+   "3.63954476e+01"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 883,
+  "name": "test_dirint_value",
+  "numbers": [
+   "868.8",
+   "699.7"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 893,
+  "name": "test_dirint_nans",
+  "numbers": [
+   "888.1",
+   "893.1"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 944,
+  "name": "test_dirint_tdew",
+  "numbers": [
+   "882.1",
+   "672.6"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 955,
+  "name": "test_dirint_no_delta_kt",
+  "numbers": [
+   "861.9",
+   "670.4"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 966,
+  "name": "test_dirint_coeffs",
+  "numbers": [
+   "0.385230",
+   "0.229970",
+   "1.032260"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 973,
+  "name": "test_dirint_min_cos_zenith_max_zenith",
+  "numbers": [
+   "144.264507",
+   "144.264507"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1004,
+  "name": "test_ghi_from_poa_driesse",
+  "numbers": [
+   "22.089",
+   "304.088",
+   "931.143"
+  ],
+  "source": "copied from"
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1071,
+  "name": "test_gti_dirint",
+  "numbers": [
+   "21.05796198",
+   "21.05796198",
+   "291.40037163",
+   "63.41290679",
+   "246.56067523",
+   "931.04078010",
+   "695.94965324",
+   "277.06172442",
+   "21.05796198",
+   "21.05796198",
+   "293.21310935",
+   "63.27500913",
+   "248.47092131",
+   "932.46756378",
+   "648.05001357",
+   "323.49974813",
+   "21.3592591",
+   "21.3592591",
+   "294.4985420",
+   "66.25848451",
+   "247.64671830",
+   "941.7943404",
+   "727.50552952",
+   "258.16276278",
+   "21.05796198",
+   "21.05796198",
+   "295.06070190",
+   "38.20346345",
+   "268.0467738",
+   "931.79627208",
+   "689.81549269",
+   "283.5817439"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1172,
+  "name": "test_erbs",
+  "numbers": [
+   "9.67192672e+01",
+   "4.15703604e+01",
+   "4.05723511e-01",
+   "7.94205651e+02",
+   "2.17860117e+02",
+   "7.18132729e-01",
+   "8.42001578e+02",
+   "1.70790318e+02",
+   "7.68214312e-01"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1188,
+  "name": "test_erbs_driesse",
+  "numbers": [
+   "9.67192672e+01",
+   "4.15703604e+01",
+   "4.05723511e-01",
+   "7.94205651e+02",
+   "2.17860117e+02",
+   "7.18132729e-01",
+   "8.42001578e+02",
+   "1.70790318e+02",
+   "7.68214312e-01"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1216,
+  "name": "test_boland",
+  "numbers": [
+   "81.9448546",
+   "42.8580353",
+   "0.405723511",
+   "723.764990",
+   "287.230626",
+   "0.718132729",
+   "805.020419",
+   "207.209650",
+   "0.768214312"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1232,
+  "name": "test_orgill_hollands",
+  "numbers": [
+   "108.731366",
+   "40.5234370",
+   "0.405723511",
+   "776.155771",
+   "235.635779",
+   "0.718132729",
+   "835.696102",
+   "177.000000",
+   "0.768214312"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1248,
+  "name": "test_erbs_min_cos_zenith_max_zenith",
+  "numbers": [
+   "6.00115286e+03",
+   "9.98952601e-01",
+   "1.16377640e-02",
+   "4.78419761e+03",
+   "1.65000000e-01",
+   "0.01163776"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1286,
+  "name": "test_erbs_all_scalar",
+  "numbers": [
+   "8.42358014e+02",
+   "1.70439297e+02",
+   "7.68919470e-01"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1302,
+  "name": "test_dirindex",
+  "numbers": [
+   "748.31562800",
+   "630.73752100"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1410,
+  "name": "test_dni",
+  "numbers": [
+   "146.190220008",
+   "573.685662283",
+   "573.685662283",
+   "146.190220008",
+   "573.685662283"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1475,
+  "name": "test_kt_kt_prime_factor",
+  "numbers": [
+   "0.999971",
+   "0.723088",
+   "0.548811",
+   "0.471068"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1520,
+  "name": "test_clearness_index",
+  "numbers": [
+   "0.714",
+   "0.714",
+   "0.725",
+   "0.714285714286"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1577,
+  "name": "test_clearness_index_zenith_independent",
+  "numbers": [
+   "0.138",
+   "1.383",
+   "0.182",
+   "1.822",
+   "0.212",
+   "0.138",
+   "0.182",
+   "0.212",
+   "0.443",
+   "0.553744437562"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1677,
+  "name": "test_louche",
+  "numbers": [
+   "130.089669",
+   "38.661938",
+   "0.405724",
+   "828.498650",
+   "184.088106",
+   "0.718133",
+   "887.407348",
+   "126.074364",
+   "0.768214"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_irradiance.py",
+  "line": 1706,
+  "name": "test_diffuse_par_spitters",
+  "numbers": [
+   "0.01290",
+   "0.01226",
+   "0.01118",
+   "0.01125",
+   "0.01189",
+   "0.01293",
+   "0.12970",
+   "0.12874",
+   "0.12239",
+   "0.11174",
+   "0.11236",
+   "0.11868",
+   "0.12905",
+   "0.12970",
+   "0.38190",
+   "0.37931",
+   "0.36201",
+   "0.33273",
+   "0.33446",
+   "0.35188",
+   "0.38014",
+   "0.38190",
+   "0.71520",
+   "0.71178",
+   "0.68859",
+   "0.64787",
+   "0.65033",
+   "0.67472",
+   "0.71288",
+   "0.71520",
+   "0.88640",
+   "0.88401",
+   "0.86755",
+   "0.83745",
+   "0.83931",
+   "0.85746",
+   "0.88478",
+   "0.88640",
+   "0.99591",
+   "0.99576",
+   "0.99472",
+   "0.99270",
+   "0.99283",
+   "0.99406",
+   "0.99581",
+   "0.99591"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 155,
+  "name": "test_get_clearsky_haurwitz",
+  "numbers": [
+   "242.30085588",
+   "559.38247117",
+   "384.6873791"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 169,
+  "name": "test_get_clearsky_simplified_solis",
+  "numbers": [
+   "70.00146271",
+   "638.01145669",
+   "236.71136245",
+   "101.69729217",
+   "852.51950946",
+   "577.1117803",
+   "86.1679965",
+   "755.98048017",
+   "385.59586091"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 184,
+  "name": "test_get_clearsky_simplified_solis_apparent_elevation",
+  "numbers": [
+   "131.3124497",
+   "1001.14754036",
+   "1108.14147919",
+   "131.3124497",
+   "1001.14754036",
+   "1108.14147919",
+   "131.3124497",
+   "1001.14754036",
+   "1108.14147919",
+   "131.3124497",
+   "1001.14754036",
+   "1108.14147919",
+   "131.3124497",
+   "1001.14754036",
+   "1108.14147919"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 202,
+  "name": "test_get_clearsky_simplified_solis_dni_extra",
+  "numbers": [
+   "67.82281485",
+   "618.15469596",
+   "229.34422063",
+   "98.53217848",
+   "825.98663808",
+   "559.15039353",
+   "83.48619937",
+   "732.45218243",
+   "373.59500313"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 218,
+  "name": "test_get_clearsky_simplified_solis_pressure",
+  "numbers": [
+   "70.20556637",
+   "635.53091983",
+   "236.17716435",
+   "102.08954904",
+   "850.49502085",
+   "576.28465815",
+   "86.46561686",
+   "753.70744638",
+   "384.90537859"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 234,
+  "name": "test_get_clearsky_simplified_solis_aod_pw",
+  "numbers": [
+   "85.77821205",
+   "374.58084365",
+   "179.48483117",
+   "143.52743364",
+   "625.91745295",
+   "490.06254157",
+   "114.63275842",
+   "506.52275195",
+   "312.24711495"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_location.py",
+  "line": 299,
+  "name": "test_get_airmass",
+  "numbers": [
+   "3.61046506",
+   "3.32072602",
+   "1.76470864",
+   "1.62309115",
+   "2.45582153",
+   "2.25874238",
+   "3.6075018",
+   "3.31800056",
+   "1.7641033",
+   "1.62253439",
+   "2.45413091",
+   "2.25718744"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 350,
+  "name": "test_run_model_with_irradiance",
+  "numbers": [
+   "187.80746494643176"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 633,
+  "name": "test_run_model_perez",
+  "numbers": [
+   "187.94295642"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 650,
+  "name": "test_run_model_gueymard_perez",
+  "numbers": [
+   "187.94317405"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 836,
+  "name": "test__prepare_temperature",
+  "numbers": [
+   "48.928025",
+   "38.080016",
+   "42.4",
+   "31.5"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 858,
+  "name": "test__prepare_temperature_len1_weather_tuple",
+  "numbers": [
+   "42.617244212941394",
+   "41.5",
+   "41.5"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 890,
+  "name": "test__prepare_temperature_arrays_weather",
+  "numbers": [
+   "48.928025",
+   "38.080016",
+   "42.4",
+   "31.5"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 971,
+  "name": "test_run_model_from_poa",
+  "numbers": [
+   "149.280238",
+   "96.678385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 1013,
+  "name": "test_run_model_from_effective_irradiance",
+  "numbers": [
+   "149.280238",
+   "96.678385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 1043,
+  "name": "test_run_model_from_effective_irradiance_no_poa_global",
+  "numbers": [
+   "149.280238",
+   "96.678385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 1055,
+  "name": "test_run_model_from_effective_irradiance_poa_global_differs",
+  "numbers": [
+   "118.302801",
+   "76.099841"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 1149,
+  "name": "test_run_model_from_poa_singleton_weather_single_array",
+  "numbers": [
+   "149.280238",
+   "96.678385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_modelchain.py",
+  "line": 1163,
+  "name": "test_run_model_from_effective_irradiance_weather_single_array",
+  "numbers": [
+   "149.280238",
+   "96.678385"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvarray.py",
+  "line": 78,
+  "name": "test_huld_params",
+  "numbers": [
+   "76.405089",
+   "77.086016",
+   "78.642762",
+   "77.649421",
+   "77.723110",
+   "77.500399"
+  ],
+  "source": "calculated by"
+ },
+ {
+  "path": "tests/test_pvarray.py",
+  "line": 120,
+  "name": "test_batzelis",
+  "numbers": [
+   "650.044",
+   "328.599",
+   "789.136",
+   "300.079",
+   "723.401",
+   "7.626",
+   "18.302",
+   "7.680",
+   "18.433",
+   "43.090",
+   "43.117",
+   "39.071",
+   "39.246",
+   "7.972",
+   "19.132",
+   "8.082",
+   "19.397",
+   "49.687",
+   "51.172",
+   "45.948",
+   "47.585"
+  ],
+  "source": "computed using"
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 238,
+  "name": "test_sapm",
+  "numbers": [
+   "5.0608322",
+   "4.65037767",
+   "4.91119927",
+   "4.16721569",
+   "2.545575",
+   "2.28773882",
+   "56.86182059",
+   "47.21121608",
+   "108.00693168",
+   "2.48357383",
+   "1.71782772",
+   "5.65584763",
+   "5.01709903",
+   "54.1943277",
+   "42.51861718",
+   "213.32011294",
+   "5.52987899",
+   "3.46796463"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 399,
+  "name": "test_sapm_effective_irradiance",
+  "numbers": [
+   "1140.0510967821877",
+   "1081.1574",
+   "1081.1574"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 562,
+  "name": "test_PVSystem_faiman_celltemp",
+  "numbers": [
+   "56.4"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 575,
+  "name": "test_PVSystem_faiman_rad_celltemp",
+  "numbers": [
+   "48.6"
+  ],
+  "source": "https://"
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 599,
+  "name": "test_PVSystem_ross_celltemp",
+  "numbers": [
+   "45.8"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 614,
+  "name": "test_PVSystem_noct_celltemp",
+  "numbers": [
+   "55.230790492",
+   "60.477703576"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 778,
+  "name": "test_PVSystem_fuentes_celltemp",
+  "numbers": [
+   "52.884",
+   "56.835",
+   "56.836"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1004,
+  "name": "test_calcparams_desoto_all_scalars",
+  "numbers": [
+   "6.036",
+   "1.94e-9",
+   "19.65",
+   "0.473"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1025,
+  "name": "test_calcparams_cec_all_scalars",
+  "numbers": [
+   "6.036",
+   "1.94e-9",
+   "19.65",
+   "0.473"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1047,
+  "name": "test_calcparams_pvsyst_all_scalars",
+  "numbers": [
+   "4.8200",
+   "1.47e-7",
+   "305.757",
+   "1.7961"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1069,
+  "name": "test_calcparams_desoto",
+  "numbers": [
+   "6.036",
+   "6.096",
+   "1.94e-9",
+   "7.419e-8",
+   "19.65",
+   "19.65",
+   "0.473",
+   "0.473",
+   "0.5127"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1101,
+  "name": "test_calcparams_cec",
+  "numbers": [
+   "6.036",
+   "6.0896",
+   "1.94e-9",
+   "7.419e-8",
+   "19.65",
+   "19.65",
+   "0.473",
+   "0.473",
+   "0.5127"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1171,
+  "name": "test_calcparams_pvsyst",
+  "numbers": [
+   "4.8200",
+   "1.47e-7",
+   "305.757",
+   "1.6186",
+   "1.7961"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1204,
+  "name": "test_calcparams_villalva",
+  "numbers": [
+   "4.163823994984727",
+   "2.1000679974923635",
+   "8.196000001605032e-10",
+   "1.671475175084771e-08",
+   "6.581579176008634e-08",
+   "8.196000001605032e-10",
+   "2.814210950863659",
+   "2.902666426295489"
+  ],
+  "source": "values archived from"
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1274,
+  "name": "test_PVSystem_calcparams_desoto",
+  "numbers": [
+   "6.036"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1304,
+  "name": "test_PVSystem_calcparams_pvsyst",
+  "numbers": [
+   "4.8200",
+   "1.47e-7",
+   "305.757",
+   "1.6186",
+   "1.7961"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1654,
+  "name": "test_mpp_floats",
+  "numbers": [
+   "6.1362673597376753",
+   "6.2243393757884284",
+   "38.194210547580511"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1698,
+  "name": "test_mpp_array",
+  "numbers": [
+   "6.1362673597376753",
+   "6.2243393757884284",
+   "38.194210547580511"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1711,
+  "name": "test_mpp_series",
+  "numbers": [
+   "6.1362673597376753",
+   "6.2243393757884284",
+   "38.194210547580511"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1745,
+  "name": "test_singlediode_array",
+  "numbers": [
+   "0.54614798740338",
+   "1.435026463529",
+   "2.3621366610078",
+   "3.2953968319952",
+   "4.2303869378787",
+   "5.1655276691892",
+   "6.1000269648604",
+   "7.0333996177802",
+   "7.9653036915959",
+   "8.8954716265647",
+   "7.0966259059555",
+   "7.9961986643428",
+   "8.2222496810656",
+   "8.3255927555753",
+   "8.3766915453915",
+   "8.3988872440242",
+   "8.4027948807891",
+   "8.3941399580559",
+   "8.3763655188855",
+   "8.3517057522791"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1777,
+  "name": "test_singlediode_floats",
+  "numbers": [
+   "4.264060478",
+   "6.136267360",
+   "8.106300147",
+   "38.19421055",
+   "6.7558815684",
+   "6.965172322",
+   "6.224339375"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1796,
+  "name": "test_singlediode_floats_expected",
+  "numbers": [
+   "4.264060478",
+   "6.136267360",
+   "8.106300147",
+   "38.19421055",
+   "6.7558815684",
+   "6.965172322",
+   "6.224339375"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1810,
+  "name": "test_singlediode_series_expected",
+  "numbers": [
+   "3.01079860",
+   "6.00726296",
+   "9.96959733",
+   "10.29603253",
+   "2.656285960",
+   "5.290525645",
+   "8.321092255",
+   "8.409413795",
+   "22.10320053",
+   "44.49021934",
+   "2.884132006",
+   "5.746202281",
+   "2.052691562",
+   "3.909673879"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1895,
+  "name": "test_PVSystem_get_ac_sandia",
+  "numbers": [
+   "132.004308"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1909,
+  "name": "test_PVSystem_get_ac_sandia_multi",
+  "numbers": [
+   "132.004308"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1952,
+  "name": "test_PVSystem_get_ac_pvwatts_multi",
+  "numbers": [
+   "48.123524",
+   "86.400000",
+   "45.893550",
+   "85.500000"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 1980,
+  "name": "test_PVSystem_get_ac_single_array_tuple_input",
+  "numbers": [
+   "1161.5745",
+   "1116.4459",
+   "382.6679",
+   "132.004308"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2013,
+  "name": "test_PVSystem_get_ac_adr",
+  "numbers": [
+   "1161.5745",
+   "1116.4459",
+   "382.6679"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2064,
+  "name": "test_PVSystem_get_aoi",
+  "numbers": [
+   "42.7408"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2070,
+  "name": "test_PVSystem_multiple_array_get_aoi",
+  "numbers": [
+   "42.7408"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2091,
+  "name": "test_PVSystem_get_irradiance",
+  "numbers": [
+   "883.65494055",
+   "745.86141676",
+   "137.79352379",
+   "126.397131",
+   "11.39639279"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2111,
+  "name": "test_PVSystem_get_irradiance_float",
+  "numbers": [
+   "884.80903423",
+   "745.84258835",
+   "138.96644588",
+   "127.57005309",
+   "11.39639279"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2128,
+  "name": "test_PVSystem_get_irradiance_albedo",
+  "numbers": [
+   "895.05134334",
+   "745.86141676",
+   "149.18992658",
+   "126.397131",
+   "22.79279558"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2268,
+  "name": "test_Array_get_irradiance",
+  "numbers": [
+   "883.65494055",
+   "745.86141676",
+   "137.79352379",
+   "126.397131",
+   "11.39639279"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2382,
+  "name": "test_pvwatts_dc_scalars",
+  "numbers": [
+   "88.65"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2388,
+  "name": "test_pvwatts_dc_arrays",
+  "numbers": [
+   "88.65",
+   "88.65",
+   "88.65",
+   "88.65"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2399,
+  "name": "test_pvwatts_dc_series",
+  "numbers": [
+   "88.65"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2407,
+  "name": "test_pvwatts_dc_scalars_with_k",
+  "numbers": [
+   "8.9125"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2413,
+  "name": "test_pvwatts_dc_arrays_with_k",
+  "numbers": [
+   "8.9125",
+   "118.45",
+   "8.9125",
+   "118.45"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2424,
+  "name": "test_pvwatts_dc_series_with_k",
+  "numbers": [
+   "8.9125",
+   "118.45"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2443,
+  "name": "test_pvwatts_dc_arrays_with_k_and_cap_adjustment",
+  "numbers": [
+   "8.9125",
+   "118.2",
+   "8.9125",
+   "118.2"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2455,
+  "name": "test_pvwatts_losses_default",
+  "numbers": [
+   "14.075660688264469"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2461,
+  "name": "test_pvwatts_losses_arrays",
+  "numbers": [
+   "14.934904"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2468,
+  "name": "test_pvwatts_losses_series",
+  "numbers": [
+   "14.934904"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2608,
+  "name": "test_combine_loss_factors",
+  "numbers": [
+   ".1621"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2660,
+  "name": "test_SingleAxisTrackerMount_get_orientation",
+  "numbers": [
+   "19.29835284",
+   "229.7643755"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2677,
+  "name": "test_dc_ohms_from_percent",
+  "numbers": [
+   ".1425"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2683,
+  "name": "test_PVSystem_dc_ohms_from_percent",
+  "numbers": [
+   ".1425"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2703,
+  "name": "test_dc_ohmic_losses",
+  "numbers": [
+   "9.12"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_pvsystem.py",
+  "line": 2709,
+  "name": "test_Array_dc_ohms_from_percent",
+  "numbers": [
+   ".1425"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_scaling.py",
+  "line": 53,
+  "name": "positions",
+  "numbers": [
+   "546433.8",
+   "547528.9",
+   "548623.9",
+   "1110838.8",
+   "1111950.8",
+   "1113062.7"
+  ],
+  "source": "manually"
+ },
+ {
+  "path": "tests/test_scaling.py",
+  "line": 90,
+  "name": "expect_cs_smooth",
+  "numbers": [
+   "1.057735",
+   "0.942265"
+  ],
+  "source": "Matlab"
+ },
+ {
+  "path": "tests/test_scaling.py",
+  "line": 96,
+  "name": "expect_vr",
+  "numbers": [
+   "2.99999999",
+   "2.99976775",
+   "2.96971249",
+   "2.67505872",
+   "2.06592527",
+   "1.5611084",
+   "1.27910582",
+   "1.13793164"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_shading.py",
+  "line": 26,
+  "name": "test__ground_angle",
+  "numbers": [
+   "5.866738789543952",
+   "9.896090638982903"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_singlediode.py",
+  "line": 265,
+  "name": "test_pvsyst_recombination_loss",
+  "numbers": [
+   "76.262",
+   "1.3868",
+   "79.292"
+  ],
+  "source": "Bishop 1988"
+ },
+ {
+  "path": "tests/test_singlediode.py",
+  "line": 357,
+  "name": "test_pvsyst_breakdown",
+  "numbers": [
+   "79.723",
+   "1.4071",
+   "79.646"
+  ],
+  "source": "Bishop 1988"
+ },
+ {
+  "path": "tests/test_snow.py",
+  "line": 131,
+  "name": "test_dc_loss_nrel",
+  "numbers": [
+   ".625"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_snow.py",
+  "line": 139,
+  "name": "test__townsend_effective_snow",
+  "numbers": [
+   "19.05",
+   "19.05",
+   "9.525"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_snow.py",
+  "line": 149,
+  "name": "test_loss_townsend",
+  "numbers": [
+   "0.07696253",
+   "0.07992262",
+   "0.06216201",
+   "0.01715392",
+   "0.02643821",
+   "0.06068194"
+  ],
+  "source": "hand"
+ },
+ {
+  "path": "tests/test_soiling.py",
+  "line": 14,
+  "name": "expected_output",
+  "numbers": [
+   "0.96998483",
+   "0.94623958",
+   "0.92468139",
+   "0.90465654",
+   "0.88589707",
+   "0.86826366",
+   "0.85167258",
+   "0.83606715",
+   "0.82140458",
+   "0.80764919",
+   "0.79476875",
+   "0.78273241",
+   "0.77150951",
+   "0.76106905",
+   "0.75137932",
+   "0.74240789",
+   "0.73412165",
+   "0.72648695",
+   "0.71946981",
+   "0.7130361",
+   "0.70715176",
+   "0.70178307",
+   "0.69689677",
+   "0.69246034"
+  ],
+  "source": "manually"
+ },
+ {
+  "path": "tests/test_soiling.py",
+  "line": 30,
+  "name": "expected_output_1",
+  "numbers": [
+   "0.98484972",
+   "0.97277367",
+   "0.96167471",
+   "0.95119603",
+   "0.98484972",
+   "0.97277367",
+   "0.96167471",
+   "0.98484972",
+   "0.97277367",
+   "0.96167471",
+   "0.95119603",
+   "0.94118234",
+   "0.93154854",
+   "0.922242",
+   "0.91322759",
+   "0.90448058",
+   "0.89598283",
+   "0.88772062",
+   "0.87968325",
+   "0.8718622",
+   "0.86425049"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_soiling.py",
+  "line": 44,
+  "name": "expected_output_2",
+  "numbers": [
+   "0.95036261",
+   "0.91178179",
+   "0.87774818",
+   "0.84732079",
+   "0.95036261",
+   "0.95036261",
+   "0.91178179",
+   "0.87774818",
+   "0.84732079",
+   "0.8201171",
+   "0.95036261",
+   "0.91178179",
+   "0.87774818"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_soiling.py",
+  "line": 58,
+  "name": "expected_output_3",
+  "numbers": [
+   "0.96576705",
+   "0.9387675",
+   "0.91437615",
+   "0.89186852",
+   "0.98093819",
+   "0.9387675",
+   "0.96576705",
+   "0.9387675",
+   "0.90291005",
+   "0.88122293",
+   "0.86104089",
+   "0.96576705",
+   "0.9387675",
+   "0.91437615",
+   "0.89186852"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 30,
+  "name": "expected_solpos_multi",
+  "numbers": [
+   "39.872046",
+   "39.505196",
+   "50.111622",
+   "50.478260",
+   "194.340241",
+   "194.311132",
+   "39.888378",
+   "39.521740"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 486,
+  "name": "test_get_solarposition_pressure",
+  "numbers": [
+   "39.88997",
+   "50.11003",
+   "194.34024",
+   "39.87205",
+   "14.64151",
+   "50.12795"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 512,
+  "name": "test_get_solarposition_altitude",
+  "numbers": [
+   "39.88788",
+   "50.11212",
+   "194.34024",
+   "39.87205",
+   "14.64151",
+   "50.12795"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 559,
+  "name": "test_spa_array_delta_t",
+  "numbers": [
+   "257.26969492",
+   "257.2701359"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 598,
+  "name": "test_nrel_earthsun_distance",
+  "numbers": [
+   "0.983289204601",
+   "1.01486146446",
+   "0.983289204601"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 721,
+  "name": "test_hour_angle",
+  "numbers": [
+   "70.682338",
+   "70.72118825000001",
+   "0.000801250"
+  ],
+  "source": "calculator"
+ },
+ {
+  "path": "tests/test_solarposition.py",
+  "line": 810,
+  "name": "test_sun_rise_set_transit_geometric",
+  "numbers": [
+   "0.07910089555555544",
+   "0.06908014805555496",
+   "0.1036246955555562",
+   "0.06983406805555603",
+   "0.011150788888889096",
+   "0.0036508177777765383"
+  ],
+  "source": "compared"
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 19,
+  "name": "test_sapm_cell",
+  "numbers": [
+   "43.509"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 25,
+  "name": "test_sapm_module",
+  "numbers": [
+   "40.809"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 37,
+  "name": "test_sapm_ndarray",
+  "numbers": [
+   "23.06066166",
+   "21.56066166"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 53,
+  "name": "test_sapm_series",
+  "numbers": [
+   "23.06066166",
+   "21.56066166"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 70,
+  "name": "test_pvsyst_cell_default",
+  "numbers": [
+   "45.137"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 75,
+  "name": "test_pvsyst_cell_kwargs",
+  "numbers": [
+   "33.315"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 81,
+  "name": "test_pvsyst_cell_ndarray",
+  "numbers": [
+   "23.965517"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 90,
+  "name": "test_pvsyst_cell_series",
+  "numbers": [
+   "23.965517"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 101,
+  "name": "test_faiman_default",
+  "numbers": [
+   "35.203"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 106,
+  "name": "test_faiman_kwargs",
+  "numbers": [
+   "37.308"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 111,
+  "name": "test_faiman_list",
+  "numbers": [
+   "18.446"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 120,
+  "name": "test_faiman_ndarray",
+  "numbers": [
+   "18.446"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 135,
+  "name": "test_faiman_rad_ir",
+  "numbers": [
+   "11.111",
+   "7.591",
+   "4.071",
+   "2.969",
+   "4.071",
+   "2.036",
+   "4.626",
+   "4.071",
+   "2.313"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 154,
+  "name": "test_ross",
+  "numbers": [
+   "67.5",
+   "56.25",
+   "62.5"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 196,
+  "name": "test_faiman_series",
+  "numbers": [
+   "18.446"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 265,
+  "name": "test_fuentes_timezone",
+  "numbers": [
+   "48.042",
+   "51.845",
+   "51.846",
+   "48.042",
+   "51.845",
+   "51.846"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 287,
+  "name": "test_noct_sam",
+  "numbers": [
+   "55.230790492"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 309,
+  "name": "test_noct_sam_against_sam",
+  "numbers": [
+   "43.0655"
+  ],
+  "source": "output from"
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 340,
+  "name": "test_noct_sam_options",
+  "numbers": [
+   "60.477703576"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_temperature.py",
+  "line": 360,
+  "name": "test_prilliman",
+  "numbers": [
+   "0.7047457",
+   "2.21176412",
+   "4.45584299",
+   "7.63635512",
+   "12.26808265",
+   "18.00305776",
+   "0.70716941",
+   "2.2199537",
+   "4.47537694",
+   "7.6676931",
+   "12.30423167",
+   "18.04215198",
+   "0.53557976",
+   "1.49270094",
+   "2.85940173",
+   "4.63914366",
+   "7.09641845",
+   "10.24899272"
+  ],
+  "source": "values calculated using"
+ },
+ {
+  "path": "tests/test_tools.py",
+  "line": 36,
+  "name": "test__golden_sect_DataFrame",
+  "numbers": [
+   "0.07230200263994839",
+   "89.14332727531685"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tools.py",
+  "line": 41,
+  "name": "test__golden_sect_DataFrame_atol",
+  "numbers": [
+   "89.14332727531685"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tools.py",
+  "line": 243,
+  "name": "test_datetime_to_djd",
+  "numbers": [
+   "27201.47934027778"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 169,
+  "name": "test_backtrack",
+  "numbers": [
+   "52.5716",
+   "27.42833",
+   "27.4283"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 198,
+  "name": "test__unit_normal",
+  "numbers": [
+   "0.8660254",
+   "0.8660254",
+   "0.8660254",
+   "0.8660254",
+   "0.8660254",
+   "0.8660254",
+   "0.8660254",
+   "0.4330127",
+   "0.4330127",
+   "0.4330127",
+   "0.4330127"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 246,
+  "name": "test_axis_tilt",
+  "numbers": [
+   "7.286245",
+   "142.65730",
+   "35.98741",
+   "20.88121",
+   "47.6632",
+   "50.96969",
+   "42.5152",
+   "31.6655"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 344,
+  "name": "test_horizon_tilted",
+  "numbers": [
+   "179."
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 360,
+  "name": "test_low_sun_angles",
+  "numbers": [
+   "80.420987",
+   "253.897886",
+   "64.341094"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 374,
+  "name": "test_calc_axis_tilt",
+  "numbers": [
+   "2.239",
+   "9.86649274360294"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 412,
+  "name": "test_slope_aware_backtracking",
+  "numbers": [
+   "2.404287",
+   "122.79177",
+   "84.440",
+   "10.899",
+   "11.263058",
+   "133.288729",
+   "72.604",
+   "25.747",
+   "18.733558",
+   "145.285552",
+   "59.861",
+   "59.861",
+   "24.109076",
+   "158.939435",
+   "45.578",
+   "45.578",
+   "26.810735",
+   "173.931802",
+   "28.764",
+   "28.764",
+   "26.482495",
+   "189.371536",
+   "8.475",
+   "8.475",
+   "23.170447",
+   "204.13681",
+   "15.120",
+   "15.120",
+   "17.296785",
+   "217.446538",
+   "39.562",
+   "39.562",
+   "9.461862",
+   "229.102218",
+   "61.587",
+   "32.339",
+   "0.524817",
+   "239.330401",
+   "79.530",
+   "5.490",
+   "9.666",
+   "2.576"
+  ],
+  "source": "https://"
+ },
+ {
+  "path": "tests/test_tracking.py",
+  "line": 519,
+  "name": "test_calc_surface_orientation_kwargs",
+  "numbers": [
+   "22.2687445",
+   "22.2687445",
+   "152.72683041",
+   "207.27316959"
+  ],
+  "source": ""
+ },
+ {
+  "path": "tests/test_transformer.py",
+  "line": 11,
+  "name": "test_simple_efficiency",
+  "numbers": [
+   "6300.10103234071",
+   "430045.854892526",
+   "1500588.39919874",
+   "1568921.77089526",
+   "1604389.62839879"
+  ],
+  "source": ""
+ }
+]

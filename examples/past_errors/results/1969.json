@@ -1,0 +1,79 @@
+{
+ "possible": 3592,
+ "tests": 1321,
+ "planted": 4,
+ "noticed": 3,
+ "wrong_answers": 0,
+ "outcomes": [
+  {
+   "mistake": {
+    "path": "pvlib/iotools/solcast.py",
+    "line": 38,
+    "start": 1222,
+    "end": 1226,
+    "before": "x*10",
+    "after": "(x / 10)",
+    "kind": "conversion",
+    "meaning": "divides where it should multiply"
+   },
+   "noticed": true,
+   "tests": 1321,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/iotools/solcast.py",
+    "line": 24,
+    "start": 562,
+    "end": 567,
+    "before": "x*100",
+    "after": "(x / 100)",
+    "kind": "conversion",
+    "meaning": "divides where it should multiply"
+   },
+   "noticed": true,
+   "tests": 1321,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/iotools/solcast.py",
+    "line": 423,
+    "start": 13121,
+    "end": 13149,
+    "before": "pd.to_timedelta(periods) / 2",
+    "after": "pd.to_timedelta(periods)",
+    "kind": "factor of two",
+    "meaning": "a factor of two is left out"
+   },
+   "noticed": false,
+   "tests": 6,
+   "change": null
+  },
+  {
+   "mistake": {
+    "path": "pvlib/iotools/solcast.py",
+    "line": 35,
+    "start": 1075,
+    "end": 1077,
+    "before": "-x",
+    "after": "x",
+    "kind": "sign",
+    "meaning": "a minus sign is lost"
+   },
+   "noticed": true,
+   "tests": 1321,
+   "change": null
+  }
+ ],
+ "unreached": [],
+ "fix": "3c7b5dae",
+ "number": 1969,
+ "error": "Solcast water vapour: millimetres to centimetres by multiplying, not dividing",
+ "wrong_lines": {
+  "pvlib/iotools/solcast.py": [
+   38
+  ]
+ },
+ "already_failing": []
+}
