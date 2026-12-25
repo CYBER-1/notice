@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from notice.run import Project
 
 FILE = "pyet/combination.py"
-# These three no longer run with today's pandas and have nothing to do with Penman.
+# These three fail in the release itself: two are given humidity as a fraction, one leaves a value out. None is about Penman.
 BROKEN = ["test_haude", "test_romanenko", "test_linacre"]
 
 

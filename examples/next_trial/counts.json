@@ -1,0 +1,19 @@
+{
+ "astropy": 39,
+ "photutils": 26,
+ "specutils": 2,
+ "sunpy": 25,
+ "obspy": 6,
+ "xclim": 4,
+ "MDAnalysis": 15,
+ "scikit-bio": 1,
+ "qutip": 12,
+ "pyproj": 0,
+ "xarray-spatial": 4,
+ "lmfit": 2,
+ "plasmapy": 6,
+ "nilearn": 4,
+ "dipy": 21,
+ "statsmodels": 36,
+ "scikit-image": 4
+}

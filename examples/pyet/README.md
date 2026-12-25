@@ -23,6 +23,20 @@ All 41 tests in release 1.3.1 pass. The correction had come without a test of it
 
 Would the tests of December 2022 have noticed? `penman_2022.py` puts every mistake the tool knows into that formula, as it was then. There are 12, and one is in the 6.43. Ten of them change the answer. No test notices any.
 
+## And today?
+
+pyet has gained a test of this formula since then. It hands in the two numbers itself, so it still never tries the ones that everybody else gets. A second test runs every formula in the package and asks only whether the answer is a table.
+
+`penman_today.py` puts the formula in release 1.5.0 right, adds the eight tests below, and makes 13 mistakes in it, one at a time:
+
+| | pyet's 41 tests | with the eight added |
+|---|---|---|
+| The tests notice | 8 | 11 |
+| A wrong answer passes | 3 | 0 |
+| No answer changes | 2 | 2 |
+
+Two of the three wrong answers that pass are the two numbers that were really lost. The third is the share of sunlight that the ground throws back: with 2.3 in place of 0.23 the year comes to 13 mm, and all 41 tests pass.
+
 ## Eight tests with a source
 
 `test_against_published.py` works out one autumn day by hand from the published equations, for eight methods that Notice listed. Five of them agree with pyet 1.5.0. The other three fail, for Penman, Kimberly-Penman and FAO-24, because they show errors that are still in that release.

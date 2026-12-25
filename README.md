@@ -2,6 +2,8 @@
 
 Puts realistic mistakes into research code, one at a time, and shows which wrong answers the tests let through.
 
+![A pool filled to the brim. A number in a formula has been made ten times too large, a year's evaporation comes to 2,139 mm in place of 915 mm, and all 41 tests pass.](docs/pool.jpg)
+
 ```
 python -m notice path/to/project package_name
 ```
@@ -89,9 +91,11 @@ This runs nothing. It lists the calculated numbers that the tests expect and say
 
 ## Tried on real errors
 
-`examples/pyet` is about pyet, a package for evaporation formulas. A correction made there in December 2022 was lost again in the next release, and every test passed. Notice, run on the release of 2022, puts twelve mistakes into that formula, one of them in the number that was later lost. The tests notice none. The folder also has eight tests worked out from published equations.
+`examples/pyet` is about pyet, a package for evaporation formulas. A correction made there in December 2022 was lost again in the next release, and every test passed. Notice, run on the release of 2022, puts twelve mistakes into that formula, one of them in the number that was later lost. The tests notice none. In the newest release, with the formula put right, they notice 8 of 13 and let three wrong answers through. Two of those are the numbers that were really lost. The folder also has eight tests worked out from published equations, which catch all three.
 
 `examples/past_errors` is a check on 16 wrong answers that were found and corrected in pvlib, a well-tested package for solar power. It is less flattering. The tool would have marked 5 of the 16. In 4 the tests had the wrong answer written down as the right one, and in 7 no test had tried the input that went wrong. That is why `notice.sources` exists.
+
+`examples/next_trial` counts how many past errors a second trial could choose from, in 17 other packages.
 
 `examples/reports` has the reports on all five packages as text: pyet before and after the corrections, HydroErr, windpowerlib, and 200 places each in pingouin and pvlib.
 
