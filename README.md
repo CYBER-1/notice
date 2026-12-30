@@ -18,6 +18,8 @@ pyet/temperature.py:267  multiplies where it should divide
 
 That is a real result. A day's evaporation came out at 63 metres of water instead of 3 millimetres, and every test passed.
 
+You can make thirteen mistakes in pyet yourself at [cyber-1.github.io/notice](https://cyber-1.github.io/notice/), and read what an AI wrote when it was asked for tests at [cyber-1.github.io/notice/all-fine](https://cyber-1.github.io/notice/all-fine/).
+
 ## What it does
 
 1. It runs your tests once to see which test runs which line, and again to record every number your package hands to a test.
