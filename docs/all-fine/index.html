@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All Fine</title>
+<meta name="claude:search" content="All Fine shows what happened when an AI agent checked 24 scientific functions with one mistake in each. Its own tool told it no in 20 runs, and one report said so. You can stamp pairs of its reports and see why nobody can tell the broken function from the paper, open every run step by step as a printout, and see the two numbers from the Sentry trace that settle it. A film of 83 seconds shows one run.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An AI agent checked 24 scientific functions with one mistake in each. Its own tool told it no in 20 runs, and one report said so. Every run can be read step by step.">
+<meta property="og:title" content="All Fine">
+<meta property="og:description" content="An AI agent checked 24 scientific functions with one mistake in each. Its own tool told it no in 20 runs, and one report said so.">
+<meta property="og:image" content="https://cyber-1.github.io/notice/all-fine/film.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<header id="desk" aria-labelledby="question">
+  <p id="top"><b>All Fine</b><button type="button" id="watch"><span class="wide">Watch the film, 1:23</span><span class="thin">Film, 1:23</span></button><a href="#told"><span class="wide">Skip to the results</span><span class="thin">Results</span></a><button type="button" id="sound" aria-pressed="true">Sound on</button></p>
+  <div id="ask"><h1 id="question"></h1><p id="task"></p></div>
+  <div id="pair"></div>
+  <div id="next" role="status"></div>
+</header>
+<main>
+  <section id="told" aria-labelledby="told-title"><h2 id="told-title"></h2><p class="lead" id="lead"></p><div id="wall"></div><p id="under"></p></section>
+  <section id="film" aria-labelledby="film-title"></section>
+  <section id="cases" aria-labelledby="ways-title"></section>
+  <section id="changes" class="paper" aria-labelledby="changes-title"></section>
+  <section id="all" class="paper" aria-labelledby="all-title"></section>
+  <section id="how" class="paper" aria-labelledby="how-title"></section>
+</main>
+<dialog id="run" aria-labelledby="run-title"></dialog>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="fine"/>
+    <feDisplacementMap in="SourceGraphic" in2="fine" scale="2.4" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".07 .05" numOctaves="3" seed="9"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -5.4 0 0 0 3.5" result="worn"/>
+    <feComposite in="rough" in2="worn" operator="in"/>
+  </filter>
+</svg>
+<script type="module" src="page.js"></script>
+</body>
+</html>

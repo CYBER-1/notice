@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Would the Tests Notice?</title>
+<meta name="claude:search" content="A pool that stands at what the Python package pyet says evaporated in a year, with a lamp for each of its tests. In 2024 a correction was lost, the answer fell by a quarter and all 41 lamps stayed green. You can break the formula yourself, see 370 planted mistakes as tiles, read tests by an AI that expect the wrong answer, and learn what the tool Notice can and cannot tell.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A correction to an evaporation formula was lost, the answer fell by a quarter, and all 41 tests passed. Break the formula yourself and see what its tests let through.">
+<meta property="og:title" content="Would the tests notice?">
+<meta property="og:description" content="A correction to an evaporation formula was lost, the answer fell by a quarter, and all 41 tests passed. Break the formula yourself.">
+<meta property="og:image" content="https://cyber-1.github.io/notice/pool.jpg">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/hammersmith-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wall" aria-hidden="true"><canvas></canvas></div>
+
+<main>
+<section id="pool" aria-labelledby="title">
+  <div id="lamps"><ol aria-hidden="true"></ol><p id="count"></p></div>
+  <h1 id="title"><span>Would the</span> <span>tests notice?</span></h1>
+
+  <div id="board" class="sign">
+    <div id="story">
+      <p>Hydrologists use a Python package called pyet to work out how much water evaporates from the land. This pool stands at its answer for one year at De Bilt in the Netherlands. The lamps are its tests.</p>
+      <fieldset id="releases"><legend>Releases of pyet</legend></fieldset>
+      <p id="said" aria-live="polite"></p>
+      <button id="open" class="main" type="button">Break it yourself</button>
+    </div>
+    <div id="breaking" hidden>
+      <p id="intro">This is the formula as it should be. Press a marked place to make a mistake there.</p>
+      <pre id="code" tabindex="0" aria-label="The Penman formula in pyet"></pre>
+      <p id="verdict" aria-live="polite"></p>
+      <label class="switch"><input type="checkbox" id="more"><span>Add 8 tests worked out by hand from the published equations</span></label>
+      <div class="row"><button id="all" class="main" type="button">Make all 13 mistakes</button><button id="mend" type="button">Put it right</button><button id="close" type="button">Back to the releases</button></div>
+    </div>
+  </div>
+
+  <p id="published">The published equation: 915 mm</p>
+  <div id="reading"><p><b id="mm">687</b> mm</p><p id="off">228 mm short</p></div>
+</section>
+
+<section id="why" aria-labelledby="why-title">
+  <h2 id="why-title">How 41 tests missed it</h2>
+  <p class="under">Two of them run this formula. This is what they look at.</p>
+  <div class="pair">
+    <div class="sign lamp-sign">
+      <h3>test_penman</h3>
+      <pre><code>pyet.penman(…, aw=2.626, bw=1.381)</code></pre>
+      <p>It brings its own two numbers along. So it never tries the ones that everybody else gets, and those were the two that went wrong.</p>
+    </div>
+    <div class="sign lamp-sign">
+      <h3>test_calculate_all</h3>
+      <pre><code>assertIsInstance(answers, DataFrame)</code></pre>
+      <p>It runs every formula in the package and asks whether the answer is a table. It does not look at a single number in it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="package" aria-labelledby="package-title">
+  <div class="sign">
+    <h2 id="package-title">Notice does this to a whole package</h2>
+    <p>Notice is a small tool. In a copy of the code it makes one realistic mistake at a time and runs the tests. When they all pass, it compares the answers they were given with the right ones. Below, every tile is one mistake.</p>
+    <div id="packages" role="group" aria-label="Packages"></div>
+    <p id="about" aria-live="polite"></p>
+  </div>
+  <div id="legend">
+    <button type="button" data-end="passed" aria-pressed="false"><i></i><b></b> A wrong answer passed</button>
+    <button type="button" data-end="noticed" aria-pressed="false"><i></i><b></b> The tests noticed</button>
+    <button type="button" data-end="same" aria-pressed="false"><i></i><b></b> No answer changed</button>
+  </div>
+  <div id="look">
+    <div id="marks"><div id="tiles" role="listbox" aria-label="Mistakes" aria-describedby="keys"></div></div>
+    <div id="one" class="sign" aria-live="polite"></div>
+  </div>
+  <p id="keys" class="sr">Use the arrow keys to go from tile to tile.</p>
+</section>
+
+<section id="real" aria-labelledby="real-title">
+  <div class="sign">
+    <h2 id="real-title">Does that find real errors? Not by itself</h2>
+    <p>pvlib works out solar power and is tested with care. By a rule written down beforehand, 16 wrong answers were picked from its release notes since 2021. Then its tests were run as they stood just before each correction.</p>
+    <p>Notice had marked five of the 16 places. Of any 16 places in pvlib it would mark about as many, so there it did no better than chance. Here is how all 16 got past the tests.</p>
+  </div>
+  <div class="three">
+    <div class="sign tags">
+      <h3><b>5</b> No test would have noticed a mistake in that line</h3>
+      <ul>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1216">1216</a>A solar cell model ignored the values it was given and used its own.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1273">1273</a>A tracker’s angle was wrong when the sun was behind the panel.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2322">2322</a>A temperature coefficient lost its minus sign.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2359">2359</a>The result of a check was thrown away, so light reached the ground after sunset.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2725">2725</a>Rain was turned from metres into centimetres by dividing.</li>
+      </ul>
+    </div>
+    <div class="sign tags held">
+      <h3><b>4</b> A test expected the wrong number</h3>
+      <ul>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1969">1969</a>Water vapour was turned from millimetres into centimetres by multiplying.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2019">2019</a>One equation of a panel model used the wrong coefficient.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2712">2712</a>The scale for latitude was used for longitude too.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2745">2745</a>Panel temperature lost its decimals when the input was whole numbers.</li>
+      </ul>
+    </div>
+    <div class="sign tags">
+      <h3><b>7</b> No test had tried that input</h3>
+      <ul>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1239">1239</a>Light from the horizon was kept from going below zero.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1242">1242</a>Clear sky was found correctly only in data taken every minute.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1349">1349</a>Light on the panel came out negative when the sun was behind it.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/1733">1733</a>Two of the values given to a power calculation were ignored.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2249">2249</a>Dates before the year 1582 were ten days out.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2550">2550</a>The search for clear sky looked at the wrong length of time.</li>
+        <li><a href="https://github.com/pvlib/pvlib-python/pull/2978">2978</a>Clear sky light lost its decimals when the input was whole numbers.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="source" aria-labelledby="source-title">
+  <canvas id="mosaic" role="img" aria-label="3.1880204359100004"></canvas>
+  <div class="sign">
+    <h2 id="source-title">Where did that number come from?</h2>
+    <p>One of pvlib’s tests expected this number. It is exactly what a wrong equation had printed. When the equation was put right, the test had to be put right too.</p>
+    <p>A test that copies down what the program prints will agree with the program even when both are wrong. So Notice has a second check. It reads the tests and asks of every expected answer whether anything says where it came from: a paper, a table, another program, a sum done by hand.</p>
+  </div>
+  <figure id="glasses">
+    <figcaption>Expected answers with nothing to say where they came from</figcaption>
+    <ul></ul>
+    <p>Most of these numbers are probably right. The point is that a reader cannot tell. pingouin names R or another program next to almost every one, so it can be done.</p>
+  </figure>
+</section>
+
+<section id="lanes" aria-labelledby="lanes-title">
+  <div class="sign">
+    <h2 id="lanes-title">When an AI writes the tests</h2>
+    <p>Every float is a short scientific function with one mistake in it. Its documentation is right. An AI agent, built on the small open model gpt-oss-20b, was asked to test all 24. Press a float to see what it did.</p>
+    <ul id="floats"><li><i class="held"></i>The tests expect the wrong answer</li><li><i class="noticed"></i>They notice the mistake</li><li><i class="neither"></i>Neither</li></ul>
+  </div>
+  <div id="ropes"></div>
+  <div id="float" class="sign" aria-live="polite"></div>
+  <p class="under">This is one small model and one run for each function. It shows that this happens, not how often. <a href="all-fine/">Every run can be read step by step.</a></p>
+</section>
+
+<section id="floor" aria-labelledby="floor-title">
+  <div class="sign">
+    <h2 id="floor-title">What Notice cannot tell you</h2>
+    <ul class="plain">
+      <li><b>Where the errors are.</b> It finds places where an error would go unseen. Whether the code there is right still takes a person and the original paper.</li>
+      <li><b>Mistakes it does not know.</b> A wrong equation copied down correctly is one of them.</li>
+      <li><b>What you forgot to test.</b> A formula can pass every check here and still go wrong at night, below zero or before 1582.</li>
+      <li><b>Whether it matters.</b> A mistake that no test noticed may be harmless.</li>
+    </ul>
+  </div>
+  <div class="sign">
+    <h2>On your own code</h2>
+    <dl>
+      <dt><code>python -m notice my/project mypackage</code></dt><dd>makes mistakes all over the package.</dd>
+      <dt><code>python -m notice . mypackage --changed main</code></dt><dd>makes them only in the lines that differ from main, such as the ones an AI assistant wrote.</dd>
+      <dt><code>python -m notice.sources my/project</code></dt><dd>lists the expected answers that do not say where they came from.</dd>
+    </dl>
+    <p>Your project is only read. The mistakes go into temporary copies. It needs Python 3.10 and pytest, and it is free to use under the MIT licence. <a href="https://github.com/CYBER-1/notice">Get it on GitHub.</a></p>
+  </div>
+  <details class="sign">
+    <summary>How these numbers were made</summary>
+    <p>The year is 2018, with the weather file that comes with pyet’s own examples and with default settings. Every release from PyPI that came with its tests was run with them. In 1.2.1 one test fails and in 1.2.2 three do, because they leave out a value or give humidity as a fraction. None of those is about this formula.</p>
+    <p>“As it should be” is pyet 1.5.0 with the two numbers put back, which gives the same 915 mm as the published equation. Each of the 13 mistakes was made in a copy, and all 49 tests were run on it.</p>
+    <div class="scroll"><table><caption>One planted mistake at a time</caption><thead><tr><th scope="col">Package</th><th scope="col">Tests</th><th scope="col">Mistakes</th><th scope="col">Tests noticed</th><th scope="col">Wrong answer passed</th><th scope="col">No answer changed</th></tr></thead><tbody id="counts"></tbody></table></div>
+    <div class="scroll"><table><caption>A year’s evaporation at De Bilt, by release</caption><thead><tr><th scope="col">Release</th><th scope="col">Month</th><th scope="col">Whole year</th><th scope="col">Tests that pass</th></tr></thead><tbody id="years"></tbody></table></div>
+  </details>
+</section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
